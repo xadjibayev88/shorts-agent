@@ -819,6 +819,27 @@
       "video_id": "Wh1sx8hM51k",
       "instagram_id": null,
       "words": 47
+    },
+    {
+      "date": "2026-11-28T13:43:39+00:00",
+      "title": "Dunyodagi eng chuqur ko'lning tubi qayerda?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "natural",
+        "transition": "fadeblack",
+        "caption": "lower_fade",
+        "hook": "white_box",
+        "bar": "bottom",
+        "sound": "hit",
+        "entrance": "flash",
+        "texture": "leak",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "qTObcfKHlfY",
+      "instagram_id": null,
+      "words": 48
     }
   ],
   "used_pexels_ids": [
@@ -1171,7 +1192,11 @@
     "pb11721",
     "pb2827",
     "pb39124",
-    "pb39270"
+    "pb39270",
+    "pb144496",
+    "pb20890",
+    "pb913",
+    "pb98724"
   ],
   "genre_index": 4,
   "looks": [
@@ -1594,6 +1619,18 @@
       "texture": "grain",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "natural",
+      "transition": "fadeblack",
+      "caption": "lower_fade",
+      "hook": "white_box",
+      "bar": "bottom",
+      "sound": "hit",
+      "entrance": "flash",
+      "texture": "leak",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
