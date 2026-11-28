@@ -162,14 +162,68 @@ def _edge(text: str, spoken: str, t: dict, out_mp3: str) -> tuple[list[dict], fl
     return timed, duration
 
 
+def _try_edge(text, spoken, t):
+    return lambda out: _edge(text, spoken, t, out)
+
+
+def _try_omni(text, spoken, o):
+    def fn(out):
+        log.info("Ovoz yozilmoqda (OmniVoice, %s qadam)...", o.get("steps", 16))
+        _omnivoice(spoken, o, out)
+        duration = ffprobe_duration(out)
+        return _weighted_words(text, duration), duration
+    return fn
+
+
+def _try_eleven(text, spoken, voice, model):
+    def fn(out):
+        log.info("Ovoz yozilmoqda (ElevenLabs %s, %s)...", voice, model)
+        timed = _elevenlabs(spoken, voice, model, out)
+        duration = ffprobe_duration(out)
+        timed = _align_to_text(timed, text) if timed else _distribute([(0.15, max(duration - 0.2, 1.0), text)])
+        return timed, duration
+    return fn
+
+
+def _candidates(text: str, spoken: str, t: dict) -> list:
+    """Mavjud ovozlar ro'yxati (tts.candidates tartibida)."""
+    o = t.get("omnivoice") or {}
+    have_omni = o.get("enabled") and os.environ.get("OMNIVOICE_BIN") and Path(os.environ["OMNIVOICE_BIN"]).exists()
+    out = []
+    for name in t.get("candidates", ["elevenlabs", "edge", "omnivoice"]):
+        if name == "edge":
+            out.append(("edge", _try_edge(text, spoken, t)))
+        elif name == "omnivoice" and have_omni:
+            out.append(("omnivoice", _try_omni(text, spoken, o)))
+        elif name == "elevenlabs" and env("ELEVENLABS_API_KEY", required=False):
+            if t.get("elevenlabs_voice"):
+                out.append(("elevenlabs", _try_eleven(text, spoken, t["elevenlabs_voice"], t.get("elevenlabs_model", "eleven_multilingual_v2"))))
+            if t.get("elevenlabs_backup_voice"):
+                out.append(("elevenlabs2", _try_eleven(text, spoken, t["elevenlabs_backup_voice"], t.get("elevenlabs_backup_model", "eleven_multilingual_v2"))))
+    return out
+
+
 @retry(times=3, delay=4)
-def synthesize(text: str, cfg: dict, out_mp3: str) -> tuple[list[dict], float]:
+def synthesize(text: str, cfg: dict, out_mp3: str, say: str | None = None) -> tuple[list[dict], float]:
+    """text — subtitr matni; say — ovozga beriladigan matn (talaffuz uchun yozilgan, bo'lmasa text)."""
     t = cfg["tts"]
+    words, dur = _synthesize(text, say or text, t, out_mp3)
+    if t.get("polish", True):
+        from .voice import polish
+        polish(out_mp3)
+    return words, dur
+
+
+def _synthesize(text: str, say: str, t: dict, out_mp3: str) -> tuple[list[dict], float]:
     o = t.get("omnivoice") or {}
     # Ovoz modellari raqamlarni tashlab ketadi: ovozga so'z bilan beramiz, subtitr (text) raqamligicha qoladi
-    spoken = spoken_numbers(text)
+    spoken = spoken_numbers(say)
     if spoken != text:
-        log.info("Ovoz matni (raqamlar so'z bilan): %s", spoken)
+        log.info("Ovoz matni: %s", spoken)
+    if t.get("engine") in ("best", "recorded"):  # recorded: egasi ovozi yo'q kunlari (ai_fallback)
+        from .voice import best
+        words, dur, _ = best(text, spoken, _candidates(text, spoken, t), out_mp3)
+        return words, dur
     if t.get("engine") == "edge":  # multfilm-studio bilan bir xil ovoz: Edge Sardor + aniq so'z vaqtlari
         try:
             return _edge(text, spoken, t, out_mp3)

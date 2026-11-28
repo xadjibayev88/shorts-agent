@@ -58,11 +58,11 @@ def next_ready(cfg: dict) -> tuple[dict, Path, Path]:
     raise NoRecording(f"{len(pending(cfg))} ta ssenariy ovoz kutmoqda")
 
 
-def finish(cfg: dict, js: Path, audio: Path) -> None:
+def finish(cfg: dict, js: Path, audio: Path | None) -> None:
     _, done = _dirs(cfg)
     done.mkdir(parents=True, exist_ok=True)
     for p in (js, js.with_suffix(".txt"), audio):
-        if p.exists():
+        if p and p.exists():
             p.rename(done / p.name)
 
 

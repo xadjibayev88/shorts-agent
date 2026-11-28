@@ -48,6 +48,11 @@ tts:
   # Ovoz bo'lmasa video chiqmaydi. Eski kompyuter ovoziga qaytish: engine: edge
   engine: recorded
   recorded_dir: ovoz_apex
+  # Egasi 2026-11-28: "tiniq ovoz beradigan agentlar" — egasi yozmagan kunlari kutayotgan ssenariy AI ovoz bilan
+  # chiqadi (ovoz-tanlovchi: avval Sardor, Whisper bilan tekshirib). O'chirish: ai_fallback: false
+  ai_fallback: true
+  candidates: [edge, elevenlabs, omnivoice]
+  polish: true
   # Egasi 2026-11-15: multfilm-studio dagi ovoz (Edge Sardor, to'g'ri o'/g' talaffuzi) — 2026-11-27 dan ishlatilmaydi.
   # Zaxira: OmniVoice (bepul, GitHub'da CPU'da). Egasi tanlagan "B" erkak ovozidan klon. Notijorat litsenziya.
   omnivoice:
