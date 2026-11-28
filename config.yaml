@@ -48,7 +48,7 @@ gemini:
 tts:
   # Egasi 2026-11-15: multfilm-studio dagi ovoz (Edge Sardor, to'g'ri o'/g' talaffuzi). "edge" ni olib tashlasangiz eski zanjir qaytadi.
   # Egasi 2026-11-28: "tiniq ovoz beradigan agentlar" — ovoz-tanlovchi. Avval Sardor (egasi tanlagan ovoz);
-  # Whisper uni 90% dan past aniqlikda eshitsa ElevenLabs/OmniVoice ham yoziladi va eng anig'i olinadi.
+  # Whisper uni 80% dan past aniqlikda eshitsa ElevenLabs/OmniVoice ham yoziladi va eng anig'i olinadi.
   # Ovoz-muhandisi (polish) tiniqlashtiradi. Eskisiga qaytish: engine: edge
   engine: best
   candidates: [edge, elevenlabs, omnivoice]

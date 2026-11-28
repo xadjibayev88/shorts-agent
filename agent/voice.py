@@ -12,7 +12,7 @@ from pathlib import Path
 
 from .utils import ffprobe_duration, log, run
 
-GOOD_ENOUGH = 0.9  # shu aniqlikdagi ovoz topilsa qolganlari yozilmaydi (limit tejaladi)
+GOOD_ENOUGH = 0.8  # Whisper-small o'zbekchani ~85% dan yuqori eshitmaydi; shundan yuqori bo'lsa qolganlari yozilmaydi (limit tejaladi)
 
 POLISH = ",".join([
     "highpass=f=70",
