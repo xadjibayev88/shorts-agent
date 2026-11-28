@@ -1,17 +1,26 @@
 {
- "fetched_at": "2026-11-28T00:14:21+00:00",
+ "fetched_at": "2026-11-28T22:36:39+00:00",
  "channels": {
   "bilarmidingiz": {
    "subscribers": 7,
-   "views": 4947,
-   "videos": 58,
+   "views": 4982,
+   "videos": 59,
    "recent": [
+    {
+     "id": "qTObcfKHlfY",
+     "title": "Dunyodagi eng chuqur ko'lning tubi qayerda? #shorts",
+     "published": "2026-11-28T13:44:12Z",
+     "duration": "PT19S",
+     "views": 4,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "Wh1sx8hM51k",
      "title": "Tanga ustiga bemalol sig'adigan umurtqali hayvon qaysi? #shorts",
      "published": "2026-11-27T14:28:35Z",
      "duration": "PT19S",
-     "views": 2,
+     "views": 9,
      "likes": 0,
      "comments": 0
     },
@@ -29,7 +38,7 @@
      "title": "Kosmosdan ko'rinadigan narsani mitti jonzotlar qurgan... #shorts",
      "published": "2026-11-25T15:04:12Z",
      "duration": "PT19S",
-     "views": 4,
+     "views": 5,
      "likes": 0,
      "comments": 0
     },
@@ -38,7 +47,7 @@
      "title": "12 xil rang retseptori bor jonzot ranglarni qanday ko'radi? #shorts",
      "published": "2026-11-24T15:24:15Z",
      "duration": "PT19S",
-     "views": 9,
+     "views": 11,
      "likes": 0,
      "comments": 0
     },
@@ -47,7 +56,7 @@
      "title": "8336 metr chuqurlikda suratga olingan baliq #shorts",
      "published": "2026-11-23T15:30:58Z",
      "duration": "PT19S",
-     "views": 15,
+     "views": 17,
      "likes": 0,
      "comments": 0
     },
@@ -56,7 +65,7 @@
      "title": "Yulduzlararo fazoga birinchi bo'lib chiqqan apparat qaysi? #shorts",
      "published": "2026-11-22T12:58:18Z",
      "duration": "PT19S",
-     "views": 8,
+     "views": 9,
      "likes": 0,
      "comments": 0
     },
@@ -65,7 +74,7 @@
      "title": "Everestdan 2,5 baravar baland tog' qayerda joylashgan? #shorts",
      "published": "2026-11-21T13:08:11Z",
      "duration": "PT19S",
-     "views": 38,
+     "views": 43,
      "likes": 0,
      "comments": 0
     },
@@ -74,7 +83,7 @@
      "title": "24 ta ko'zi bor, lekin miyasi yo'q jonzot qaysi? #shorts",
      "published": "2026-11-20T13:43:05Z",
      "duration": "PT19S",
-     "views": 8,
+     "views": 12,
      "likes": 0,
      "comments": 0
     },
@@ -119,7 +128,7 @@
      "title": "Markaziy Osiyodagi ilk metro 1977 yilda Toshkentda ochilgan #shorts",
      "published": "2026-11-15T13:49:58Z",
      "duration": "PT19S",
-     "views": 36,
+     "views": 37,
      "likes": 1,
      "comments": 0
     },
@@ -227,7 +236,7 @@
      "title": "Tuya o'rkachida suv emas, yog' saqlanadi #shorts",
      "published": "2026-11-03T18:12:50Z",
      "duration": "PT12S",
-     "views": 127,
+     "views": 134,
      "likes": 0,
      "comments": 0
     },
@@ -272,7 +281,7 @@
      "title": "Ibn Sinoning kitobi Yevropada asrlar o'qitilgan #shorts",
      "published": "2026-10-31T09:34:38Z",
      "duration": "PT27S",
-     "views": 62,
+     "views": 63,
      "likes": 1,
      "comments": 0
     },
@@ -317,7 +326,7 @@
      "title": "Chaqmoq harorati QUYOSHDAN 5 baravar issiqmi? #shorts",
      "published": "2026-10-30T09:58:06Z",
      "duration": "PT26S",
-     "views": 14,
+     "views": 15,
      "likes": 1,
      "comments": 0
     },
@@ -446,21 +455,12 @@
      "views": 19,
      "likes": 2,
      "comments": 0
-    },
-    {
-     "id": "OdBLZiQhsdI",
-     "title": "Venerada bir kun bir yildan uzunroq davom etadi! #shorts",
-     "published": "2026-10-26T21:42:07Z",
-     "duration": "PT37S",
-     "views": 9,
-     "likes": 1,
-     "comments": 0
     }
    ]
   },
   "apex_wealths": {
-   "subscribers": 12,
-   "views": 13255,
+   "subscribers": 13,
+   "views": 13407,
    "videos": 67,
    "recent": [
     {
@@ -468,7 +468,7 @@
      "title": "Oltmish ikki yoshda boshlagan tadbirkor #shorts",
      "published": "2026-11-27T17:45:03Z",
      "duration": "PT23S",
-     "views": 2,
+     "views": 9,
      "likes": 1,
      "comments": 0
     },
@@ -477,7 +477,7 @@
      "title": "Telefonni yashirish: diqqatni qaytarish usuli #shorts",
      "published": "2026-11-27T13:22:03Z",
      "duration": "PT24S",
-     "views": 0,
+     "views": 9,
      "likes": 0,
      "comments": 0
     },
@@ -486,7 +486,7 @@
      "title": "12 marta rad etish: Rowlingning sabri siri #shorts",
      "published": "2026-11-26T18:00:29Z",
      "duration": "PT29S",
-     "views": 2,
+     "views": 5,
      "likes": 0,
      "comments": 0
     },
@@ -495,7 +495,7 @@
      "title": "Kuniga 1% yaxshilanish: 38 baravar o'sish siri #shorts",
      "published": "2026-11-26T13:27:51Z",
      "duration": "PT21S",
-     "views": 1,
+     "views": 3,
      "likes": 0,
      "comments": 0
     },
@@ -504,7 +504,7 @@
      "title": "Biznes boshlashda eng katta xato: bozorni tekshirmaslik #shorts",
      "published": "2026-11-25T18:18:32Z",
      "duration": "PT22S",
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 0
     },
@@ -513,7 +513,7 @@
      "title": "Nega Stiv Jobs mahsulotlarni to'rttaga qisqartirdi #shorts",
      "published": "2026-11-25T13:47:31Z",
      "duration": "PT27S",
-     "views": 5,
+     "views": 6,
      "likes": 0,
      "comments": 0
     },
@@ -522,7 +522,7 @@
      "title": "Telefon yaqinida bo'lish diqqatni qanday o'g'irlaydi #shorts",
      "published": "2026-11-24T19:13:30Z",
      "duration": "PT27S",
-     "views": 9,
+     "views": 11,
      "likes": 0,
      "comments": 0
     },
@@ -531,8 +531,8 @@
      "title": "Sotuvda eng katta xato: gapirish emas, tinglash #shorts",
      "published": "2026-11-24T14:30:04Z",
      "duration": "PT29S",
-     "views": 1549,
-     "likes": 11,
+     "views": 1697,
+     "likes": 17,
      "comments": 0
     },
     {
@@ -540,7 +540,7 @@
      "title": "Dunyo o'ynagan o'yin muallifi 12 yil mualliflik haqi #shorts",
      "published": "2026-11-23T19:36:45Z",
      "duration": "PT29S",
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": 0
     },
@@ -549,7 +549,7 @@
      "title": "500 dollarga sotilgan patent qaysi o'yinni tug'di... #shorts",
      "published": "2026-11-23T13:50:25Z",
      "duration": "PT29S",
-     "views": 27,
+     "views": 29,
      "likes": 0,
      "comments": 0
     },
@@ -558,7 +558,7 @@
      "title": "Bankrot bo'lgan savdogar 1 yildan keyin nima chiqardi? #shorts",
      "published": "2026-11-22T15:46:31Z",
      "duration": "PT29S",
-     "views": 5,
+     "views": 6,
      "likes": 0,
      "comments": 0
     },
@@ -576,7 +576,7 @@
      "title": "Aka-uka janjallashdi, bitta shaharda nima paydo bo'ldi? #shorts",
      "published": "2026-11-21T15:44:00Z",
      "duration": "PT29S",
-     "views": 33,
+     "views": 34,
      "likes": 0,
      "comments": 0
     },
@@ -585,7 +585,7 @@
      "title": "44 yoshida yangi do'kon ochgan savdogar kim edi? #shorts",
      "published": "2026-11-21T11:58:37Z",
      "duration": "PT29S",
-     "views": 10,
+     "views": 12,
      "likes": 0,
      "comments": 0
     },
@@ -594,7 +594,7 @@
      "title": "Muvaffaqiyatsizlikdan qayta turish: Jobs misoli #shorts",
      "published": "2026-11-20T16:32:00Z",
      "duration": "PT27S",
-     "views": 8,
+     "views": 9,
      "likes": 0,
      "comments": 0
     },
@@ -765,7 +765,7 @@
      "title": "1 million dollarga ham olinmagan sayt... #shorts",
      "published": "2026-11-11T11:51:39Z",
      "duration": "PT24S",
-     "views": 3112,
+     "views": 3113,
      "likes": 10,
      "comments": 0
     },
@@ -837,7 +837,7 @@
      "title": "Fleming 1928 yilda penitsillinni bitta idishda payqagan #shorts",
      "published": "2026-11-08T14:52:10Z",
      "duration": "PT26S",
-     "views": 22,
+     "views": 26,
      "likes": 1,
      "comments": 0
     },
@@ -882,7 +882,7 @@
      "title": "Biznesni Sinash va Rejalashtirish O'rtasidagi Farq #shorts",
      "published": "2026-11-06T17:19:28Z",
      "duration": "PT22S",
-     "views": 13,
+     "views": 14,
      "likes": 1,
      "comments": 0
     },
