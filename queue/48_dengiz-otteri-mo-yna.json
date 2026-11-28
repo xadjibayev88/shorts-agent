@@ -1,0 +1,43 @@
+{
+  "title": "Yog' qatlami yo'q, lekin sovuq okeanda muzlamaydigan hayvon qaysi?",
+  "hook": "Bu hayvonda bir kvadrat dyuymda million tagacha tuk bo'lishi mumkin.",
+  "thumbnail_text": "1 MILLIONGACHA TUK",
+  "scenes": [
+    {
+      "text": "Dengiz otteri sovuq suvda yashaydi, lekin qalin yog' qatlami yo'q.",
+      "keywords": "sea otter floating ocean"
+    },
+    {
+      "text": "Uni issiq tutadigan narsa mo'yna.",
+      "keywords": "sea otter fur close up"
+    },
+    {
+      "text": "Bir kvadrat dyuymda taxminan 500 mingdan 1 milliongacha tuk bo'lishi mumkin.",
+      "keywords": "sea otter swimming"
+    },
+    {
+      "text": "Bu hayvonlar orasida eng zich mo'ynalardan biri.",
+      "keywords": "sea otter kelp ocean"
+    }
+  ],
+  "description": "Dengiz otterida yog' qatlami (blubber) yo'q, sovuq okeanda uni mo'ynasi va tez moddalar almashinuvi issiq tutadi. Mo'yna juda zich: manbalarda bir kvadrat dyuymda taxminan 500 mingdan 1 milliongacha tuk keltiriladi, tana qismiga qarab farq qiladi.\n\nSiz buni bilarmidingiz? Izohda \"ha\" yoki \"yo'q\" deb yozing.",
+  "source": "Fact-checked 2026-11-28. Seattle Aquarium page: sea otters have no blubber layer and rely on coat and high metabolism to stay warm; 500,000 to 1,000,000 hairs per square inch. NPS gives 850,000-1,000,000 and Wikipedia about 970,000 per sq inch (sources differ), so a wide approximate range is used, so script says 'taxminan 500 mingdan 1 milliongacha' and 'eng zich mo'ynalardan biri' (not an absolute superlative). https://www.seattleaquarium.org/stories/the-densest-fur-of-any-animal-on-earth-all-about-sea-otters/ ; https://www.nps.gov/chis/learn/nature/sea-otter.htm ; https://aquariumofpacific.org/onlinelearningcenter/species/southern_sea_otter ; https://en.wikipedia.org/wiki/Sea_otter",
+  "tags": [
+    "dengiz otteri",
+    "okean",
+    "hayvonlar",
+    "mo'yna",
+    "tabiat",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#hayvonlar",
+    "#uzbek"
+  ],
+  "names": {}
+}
