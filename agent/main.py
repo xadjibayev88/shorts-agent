@@ -73,9 +73,18 @@ def make_one(cfg: dict, history: dict, args) -> dict:
     # 1) Hikoya: egasining yozilgan ovozi bilan ssenariy > qo'lda berilgan fayl > queue/ navbati > model yozadi
     queued, recorded = None, None
     if cfg["tts"].get("engine") == "recorded":
-        from .recorded import next_ready
-        story, rec_json, rec_audio = next_ready(cfg)  # ovoz yo'q bo'lsa NoRecording
-        recorded = (rec_json, rec_audio)
+        from .recorded import NoRecording, next_ready, pending
+        try:
+            story, rec_json, rec_audio = next_ready(cfg)  # ovoz yo'q bo'lsa NoRecording
+            recorded = (rec_json, rec_audio)
+        except NoRecording:
+            # Egasi yozmagan kunlari: kutayotgan (fakt-tekshirilgan) ssenariy AI ovoz-tanlovchi bilan o'qiladi
+            if not cfg["tts"].get("ai_fallback") or not pending(cfg):
+                raise
+            js = pending(cfg)[0]
+            story = json.loads(js.read_text(encoding="utf-8"))
+            recorded = (js, None)
+            log.info("Egasi ovozi yo'q — %s AI ovoz bilan o'qiladi", js.name)
     elif args.story:
         story = validate(json.loads(Path(args.story).read_text(encoding="utf-8")), cfg)
     else:
@@ -86,13 +95,14 @@ def make_one(cfg: dict, history: dict, args) -> dict:
 
     # 2) Ovoz
     narration = " ".join(s["text"] for s in story["scenes"])
+    say = " ".join(s.get("say") or s["text"] for s in story["scenes"])  # talaffuz-muharriri yozgan o'qilish shakli
     voice = workdir / "voice.mp3"
-    if recorded:
+    if recorded and recorded[1]:
         from .recorded import align, clean_audio
         dur = clean_audio(recorded[1], voice)
         words = align(narration, voice, dur)
     else:
-        words, dur = synthesize(narration, cfg, str(voice))
+        words, dur = synthesize(narration, cfg, str(voice), say=say)
 
     # 3) Kadrlar
     if args.no_stock:
