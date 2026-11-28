@@ -1,0 +1,45 @@
+{
+  "title": "Bitta asalari umri davomida qancha asal yig'adi?",
+  "hook": "Bitta asalari butun umrida atigi bir choy qoshiqning o'n ikkidan bir qismicha asal yig'adi.",
+  "thumbnail_text": "1/12 CHOY QOSHIQ",
+  "scenes": [
+    {
+      "text": "Bitta ishchi asalari butun umri davomida o'rtacha bir choy qoshiqning o'n ikkidan bir qismicha asal yig'adi.",
+      "keywords": "honey bee on flower macro"
+    },
+    {
+      "text": "Ya'ni bir choy qoshiq asal uchun taxminan o'n ikkita asalari butun umrini sarflaydi.",
+      "keywords": "honey spoon dripping"
+    },
+    {
+      "text": "Yozda ishchi asalari odatda atigi bir necha hafta yashaydi.",
+      "keywords": "bees beehive frame close"
+    },
+    {
+      "text": "Bir banka asal esa minglab asalarining mehnati natijasidir.",
+      "keywords": "honey jar golden"
+    }
+  ],
+  "description": "Bitta ishchi asalari butun umri davomida o'rtacha bir choy qoshiqning taxminan o'n ikkidan bir qismicha asal yig'adi. Bu aniq o'lchangan raqam emas, balki ko'p manbalarda keltiriladigan o'rtacha taxmin. Yozda ishchi asalari odatda bir necha hafta yashaydi, shuning uchun bir banka asal minglab asalarining birgalikdagi mehnatidir.\n\nSiz buni bilarmidingiz? Izohda \"ha\" yoki \"yo'q\" deb yozing.",
+  "source": "Fact-checked 2026-11-28 (web-search summaries). TRUE as an approximate average: several extension/educational sources state a worker bee makes about 1/12 teaspoon of honey in her lifetime (about 12 bees per teaspoon); Carolina Honey Bees notes it is an approximate average because no one can measure a single bee's output, so the script says 'o'rtacha'/'taxminan'. Summer worker lifespan about 5-6 weeks (36 days in peak season), winter bees live months; script says 'bir necha hafta' for summer only. https://secure.in.gov/dnr/kids/animals/insects/honeybees ; https://carolinahoneybees.com/how-much-honey-does-a-bee-make/ ; https://beeprofessor.com/how-much-honey-does-a-bee-produce/ ; https://www.grandgeneva.com/about/green-hotel/grand-geneva-honey-bees",
+  "tags": [
+    "asalari",
+    "asal",
+    "honey bee",
+    "hasharotlar",
+    "hayvonlar",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#hayvonlar",
+    "#uzbek"
+  ],
+  "names": {
+    "Asalari": "Honey bee"
+  }
+}

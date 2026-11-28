@@ -1,0 +1,45 @@
+{
+  "title": "Suvdan yengilroq yagona sayyora qaysi?",
+  "hook": "Bu sayyora suvdan yengilroq.",
+  "thumbnail_text": "SUVDAN YENGIL",
+  "scenes": [
+    {
+      "text": "Saturnning o'rtacha zichligi taxminan 0,69 gramm/santimetr kub.",
+      "keywords": "saturn planet rings space"
+    },
+    {
+      "text": "Suvning zichligi esa taxminan 1 gramm/santimetr kub. Demak, Saturn suvdan yengilroq.",
+      "keywords": "water surface blue ripples"
+    },
+    {
+      "text": "Quyosh tizimidagi sayyoralar ichida bunday zichlik faqat Saturnda.",
+      "keywords": "solar system planets"
+    },
+    {
+      "text": "Sababi, u asosan vodorod va geliydan iborat. Aslida esa buncha katta okean yo'q, shuning uchun bu faqat fikriy tajriba.",
+      "keywords": "gas giant clouds space"
+    }
+  ],
+  "description": "Saturnning o'rtacha zichligi taxminan 0,69 g/sm3, ya'ni suvdan kam. Quyosh tizimidagi sayyoralar orasida faqat Saturn shunday. Sababi, u asosan vodorod va geliydan tuzilgan. Albatta, bu fikriy tajriba: Saturn sig'adigan okean mavjud emas.\n\nSiz buni bilarmidingiz? Izohda \"ha\" yoki \"yo'q\" deb yozing.",
+  "source": "Fact-checked 2026-11-28 (web-search summaries). TRUE as a thought experiment: Saturn mean density about 0.687 g/cm3 vs water about 1 g/cm3; the only planet in the Solar System less dense than water; composed mostly of hydrogen and helium. Caveat (IFLScience): it has no solid surface and would not literally float, so the script states it is only a thought experiment. https://coolcosmos.ipac.caltech.edu/ask/113-Can-Saturn-really-float-on-water- ; https://www.skyatnightmagazine.com/space-science/saturn-could-float-on-water ; https://www.universetoday.com/articles/density-of-saturn ; https://www.iflscience.com/is-nasas-claim-that-saturn-could-float-on-water-really-true-80053",
+  "tags": [
+    "saturn",
+    "sayyoralar",
+    "koinot",
+    "zichlik",
+    "quyosh tizimi",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#koinot",
+    "#uzbek"
+  ],
+  "names": {
+    "Saturn": "Saturn"
+  }
+}
