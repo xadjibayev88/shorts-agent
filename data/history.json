@@ -840,6 +840,27 @@
       "video_id": "qTObcfKHlfY",
       "instagram_id": null,
       "words": 48
+    },
+    {
+      "date": "2026-11-29T13:52:46+00:00",
+      "title": "Tuxumdonida 300 million tuxum topilgan baliq qaysi?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "vivid",
+        "transition": "zoomin",
+        "caption": "center_pop",
+        "hook": "black_box",
+        "bar": "top",
+        "sound": "whoosh",
+        "entrance": "blur",
+        "texture": "grain_leak",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "OqqyI6x6la4",
+      "instagram_id": null,
+      "words": 54
     }
   ],
   "used_pexels_ids": [
@@ -1196,7 +1217,12 @@
     "pb144496",
     "pb20890",
     "pb913",
-    "pb98724"
+    "pb98724",
+    "pb1085",
+    "pb110877",
+    "pb244543",
+    "pb41421",
+    "pb74891"
   ],
   "genre_index": 4,
   "looks": [
@@ -1631,6 +1657,18 @@
       "texture": "leak",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "vivid",
+      "transition": "zoomin",
+      "caption": "center_pop",
+      "hook": "black_box",
+      "bar": "top",
+      "sound": "whoosh",
+      "entrance": "blur",
+      "texture": "grain_leak",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
