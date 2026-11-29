@@ -1,0 +1,65 @@
+{
+  "title": "Besh daqiqalik qadam: murakkab foiz kuchi",
+  "hook": "KICHIK QADAM",
+  "thumbnail_text": "5 DAQIQA SIRI",
+  "scenes": [
+    {
+      "text": "Siz katta o'sishni kutasizmi. Boshlang kichik tugaldan.",
+      "keywords": "young man running sunrise"
+    },
+    {
+      "text": "Kuniga besh daqiqa o'qish g'oya yaratadi. G'oya harakatga aylanadi.",
+      "keywords": "woman working laptop cafe"
+    },
+    {
+      "text": "Bir yilda bu kichik harakat kumullanadi. Natija ko'rinmaydi, lekin ulaydi.",
+      "keywords": "mountain summit hiker"
+    },
+    {
+      "text": "Sabr kuchi pul emas, vaqt talab qiladi. Vaqt siz uchun ishlaydi.",
+      "keywords": "city skyline night drone"
+    },
+    {
+      "text": "Bugun to'xtamaydi. Ertaga ham to'xtamaydi. Bu intizomdir.",
+      "keywords": "hands counting money"
+    },
+    {
+      "text": "Kichik qadamlar yig'ilib yirik natija beradi. Bu matematikadir.",
+      "keywords": "luxury car night city"
+    },
+    {
+      "text": "Jarayonni kuzating. Natijani emas, harakatingizni baholang.",
+      "keywords": "hands typing keyboard closeup"
+    },
+    {
+      "text": "Bugun boshlashingiz kerak. Ertaga kech ekanligini bilaning.",
+      "keywords": "coffee cup morning light"
+    }
+  ],
+  "description": "Murakkab foiz faqat pulda emas, odatlarda ham ishlaydi. Kuniga besh daqiqalik kichik qadam bir yilda qanday katta farq yaratishini tushunib oling. Bugun boshlang.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "motivatsiya",
+    "biznes",
+    "odatlar",
+    "sabrkuchi",
+    "murakkabfoiz",
+    "selfimprovement",
+    "productivity",
+    "discipline",
+    "habits",
+    "biznessaboklari"
+  ],
+  "hashtags": [
+    "#motivatsiya",
+    "#biznes",
+    "#odatlar",
+    "#sabrkuchi",
+    "#murakkabfoiz"
+  ],
+  "word_count": 65,
+  "verified_by": "omniroute/auto, kilo/baidu/ernie-5.5-flash-preview:free",
+  "genre": "murakkab foiz va sabr kuchi oddiy misolda",
+  "format": "KICHIK QADAM",
+  "model": "groq/qwen/qwen3.8-27b"
+}

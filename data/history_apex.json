@@ -2008,6 +2008,27 @@
       "video_id": "wDlRpmPMt8U",
       "instagram_id": "17885257491630649",
       "words": 42
+    },
+    {
+      "date": "2026-11-29T12:51:11+00:00",
+      "title": "Kechgi tayyorgarlik ertalabki qarorni olib tashlaydi",
+      "genre": "intizom va erta turish haqida amaliy maslahat",
+      "format": "IKKI ODAM",
+      "look": {
+        "grade": "natural",
+        "transition": "dissolve",
+        "caption": "center_pop",
+        "hook": "black_box",
+        "bar": "none",
+        "sound": "whoosh_riser",
+        "entrance": "flash",
+        "texture": "grain",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "9uZyuHi7Gfs",
+      "instagram_id": "18057795113807417",
+      "words": 88
     }
   ],
   "used_pexels_ids": [
@@ -2609,22 +2630,23 @@
     "pb126924",
     "pb197698",
     "pb220480",
-    "pb253997"
+    "pb253997",
+    "pb130048",
+    "pb137546",
+    "pb151295",
+    "pb19044",
+    "pb213670",
+    "pb240283",
+    "pb26793",
+    "pb283431",
+    "pb31632",
+    "pb41121",
+    "pb43238",
+    "pb7713",
+    "pb8872"
   ],
-  "genre_index": 5,
+  "genre_index": 6,
   "looks": [
-    {
-      "grade": "natural",
-      "transition": "zoomin",
-      "caption": "center_shadow",
-      "hook": "white_box",
-      "bar": "thin",
-      "sound": "whoosh",
-      "entrance": "flash",
-      "texture": "grain_leak",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "cool",
       "transition": "smoothleft",
@@ -3092,6 +3114,18 @@
       "texture": "grain_leak",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "natural",
+      "transition": "dissolve",
+      "caption": "center_pop",
+      "hook": "black_box",
+      "bar": "none",
+      "sound": "whoosh_riser",
+      "entrance": "flash",
+      "texture": "grain",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
