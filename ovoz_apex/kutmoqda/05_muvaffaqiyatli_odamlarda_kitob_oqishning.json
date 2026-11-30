@@ -1,0 +1,69 @@
+{
+  "title": "Muvaffaqiyatli odamlarda kitob o'qishning siri",
+  "hook": "KITOB O'QISH SIRLARI",
+  "thumbnail_text": "MUTAXASIS O'QISH",
+  "scenes": [
+    {
+      "text": "Nega muvaffaqiyatli odamlar har kuni kitob o'qiydi?",
+      "keywords": "successful people reading habit"
+    },
+    {
+      "text": "XATO: Ko'p odamlar kitob o'qishni vaqtni isrof deb o'ylashadi.",
+      "keywords": "common mistake time waste reading"
+    },
+    {
+      "text": "Bu odat aqliy rivojlanishni sekinlashtiradi.",
+      "keywords": "cognitive development slowdown"
+    },
+    {
+      "text": "SABOQ: Warren Buffett har kuni besh yuz bet o'qiydi.",
+      "keywords": "Warren Buffett reading daily"
+    },
+    {
+      "text": "U kuniga bir necha soat ajratib, yangi ma'lumot yig'adi.",
+      "keywords": "daily reading routine business leaders"
+    },
+    {
+      "text": "Kichik, muntazam o'qish yillik bilim bazasini kuchaytiradi.",
+      "keywords": "knowledge accumulation effect"
+    },
+    {
+      "text": "Bugun 15 daqiqa vaqt ajrating va kitobdan bir bob o'qing.",
+      "keywords": "15 minute reading challenge"
+    },
+    {
+      "text": "Ushbu odatni har kuni takrorlang, natija sezilarli bo'ladi.",
+      "keywords": "consistent reading habit benefit"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: kitob yoki media? Izohda bir so'z yozing.",
+      "keywords": "choice poll book versus media"
+    }
+  ],
+  "description": "Bu video muvaffaqiyatli tadbirkorlarning kitob o'qish odatiga e'tibor qaratadi. Warren Buffett misoli orqali kunlik o'qishning foydasini ko'rsatadi. Siz ham 15 daqiqalik o'qish bilan boshlashingiz mumkin.\n\nManba: Berkshire Hathaway Annual Shareholder Letter, 2023",
+  "source": "Berkshire Hathaway Annual Shareholder Letter, 2023",
+  "tags": [
+    "kitob",
+    "o'qish",
+    "motivatsiya",
+    "biznes",
+    "odamlar",
+    "reading",
+    "habits",
+    "success",
+    "Warren Buffett",
+    "daily routine"
+  ],
+  "hashtags": [
+    "#kitob",
+    "#o'qish",
+    "#muvaffaqiyat",
+    "#biznes",
+    "#habits"
+  ],
+  "word_count": 75,
+  "verified_by": "kilo/baidu/ernie-5.5-flash-preview:free",
+  "genre": "muvaffaqiyatli odamlarning kitob o'qish odati",
+  "format": "XATO VA SABOQ",
+  "model": "groq/openai/gpt-oss-120b"
+}

@@ -2029,6 +2029,27 @@
       "video_id": "9uZyuHi7Gfs",
       "instagram_id": "18057795113807417",
       "words": 88
+    },
+    {
+      "date": "2026-11-30T14:45:17+00:00",
+      "title": "Bir savol orqali savdoni oshirish usuli",
+      "genre": "biznes boshlashdagi keng tarqalgan xato va undan qochish",
+      "format": "KICHIK QADAM",
+      "look": {
+        "grade": "vivid",
+        "transition": "circleopen",
+        "caption": "center_shadow",
+        "hook": "middle_zoom",
+        "bar": "thin",
+        "sound": "whoosh_hit",
+        "entrance": "blur",
+        "texture": "leak",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "L9xx4btwTbE",
+      "instagram_id": "18124808225319572",
+      "words": 88
     }
   ],
   "used_pexels_ids": [
@@ -2643,22 +2664,21 @@
     "pb41121",
     "pb43238",
     "pb7713",
-    "pb8872"
+    "pb8872",
+    "pb1196",
+    "pb137251",
+    "pb154829",
+    "pb158961",
+    "pb170258",
+    "pb19454",
+    "pb225846",
+    "pb26168",
+    "pb282995",
+    "pb4975",
+    "pb83870"
   ],
-  "genre_index": 6,
+  "genre_index": 7,
   "looks": [
-    {
-      "grade": "cool",
-      "transition": "smoothleft",
-      "caption": "lower_fade",
-      "hook": "black_box",
-      "bar": "bottom",
-      "sound": "whoosh_hit",
-      "entrance": "blur",
-      "texture": "grain",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "warm",
       "transition": "fade",
@@ -3126,6 +3146,18 @@
       "texture": "grain",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "vivid",
+      "transition": "circleopen",
+      "caption": "center_shadow",
+      "hook": "middle_zoom",
+      "bar": "thin",
+      "sound": "whoosh_hit",
+      "entrance": "blur",
+      "texture": "leak",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }
