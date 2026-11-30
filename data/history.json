@@ -861,6 +861,27 @@
       "video_id": "OqqyI6x6la4",
       "instagram_id": null,
       "words": 54
+    },
+    {
+      "date": "2026-11-30T16:19:40+00:00",
+      "title": "Bitta asalari umri davomida qancha asal yig'adi?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "warm",
+        "transition": "smoothleft",
+        "caption": "low_slide",
+        "hook": "top_slide",
+        "bar": "none",
+        "sound": "whoosh_hit",
+        "entrance": "punch",
+        "texture": "grain",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "dL1yKdcbU_g",
+      "instagram_id": null,
+      "words": 46
     }
   ],
   "used_pexels_ids": [
@@ -1222,7 +1243,11 @@
     "pb110877",
     "pb244543",
     "pb41421",
-    "pb74891"
+    "pb74891",
+    "pb1073",
+    "pb110865",
+    "pb39117",
+    "pb39121"
   ],
   "genre_index": 4,
   "looks": [
@@ -1669,6 +1694,18 @@
       "texture": "grain_leak",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "warm",
+      "transition": "smoothleft",
+      "caption": "low_slide",
+      "hook": "top_slide",
+      "bar": "none",
+      "sound": "whoosh_hit",
+      "entrance": "punch",
+      "texture": "grain",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
