@@ -2050,6 +2050,27 @@
       "video_id": "L9xx4btwTbE",
       "instagram_id": "18124808225319572",
       "words": 88
+    },
+    {
+      "date": "2026-12-01T22:10:51+00:00",
+      "title": "Vaqtni boshqarish: uchta muhim ish usuli",
+      "genre": "vaqtni boshqarish usuli (masalan, Pareto qoidasi yoki Eyzenxauer matritsasi)",
+      "format": "SAVOL-JAVOB",
+      "look": {
+        "grade": "film",
+        "transition": "smoothleft",
+        "caption": "middle_rise",
+        "hook": "white_box",
+        "bar": "none",
+        "sound": "whoosh",
+        "entrance": "flash",
+        "texture": "leak",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "nU4aCyEwAmQ",
+      "instagram_id": "17989140219089279",
+      "words": 92
     }
   ],
   "used_pexels_ids": [
@@ -2675,22 +2696,20 @@
     "pb26168",
     "pb282995",
     "pb4975",
-    "pb83870"
+    "pb83870",
+    "pb1038",
+    "pb10825",
+    "pb12897",
+    "pb218954",
+    "pb277066",
+    "pb29879",
+    "pb326739",
+    "pb36042",
+    "pb4933",
+    "pb49813"
   ],
   "genre_index": 7,
   "looks": [
-    {
-      "grade": "warm",
-      "transition": "fade",
-      "caption": "middle_rise",
-      "hook": "outline_big",
-      "bar": "none",
-      "sound": "hit",
-      "entrance": "punch",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "teal_orange",
       "transition": "slideup",
@@ -3158,6 +3177,18 @@
       "texture": "leak",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "film",
+      "transition": "smoothleft",
+      "caption": "middle_rise",
+      "hook": "white_box",
+      "bar": "none",
+      "sound": "whoosh",
+      "entrance": "flash",
+      "texture": "leak",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
