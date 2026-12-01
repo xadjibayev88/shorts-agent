@@ -882,6 +882,27 @@
       "video_id": "dL1yKdcbU_g",
       "instagram_id": null,
       "words": 46
+    },
+    {
+      "date": "2026-12-01T23:17:49+00:00",
+      "title": "Suvdan yengilroq yagona sayyora qaysi?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "moody",
+        "transition": "cut",
+        "caption": "center_shadow",
+        "hook": "middle_zoom",
+        "bar": "thin",
+        "sound": "whoosh_riser",
+        "entrance": "blur",
+        "texture": "leak",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "7Uz7MiCLla8",
+      "instagram_id": null,
+      "words": 48
     }
   ],
   "used_pexels_ids": [
@@ -1247,7 +1268,11 @@
     "pb1073",
     "pb110865",
     "pb39117",
-    "pb39121"
+    "pb39121",
+    "pb174891",
+    "pb179775",
+    "pb261763",
+    "pb389196"
   ],
   "genre_index": 4,
   "looks": [
@@ -1706,6 +1731,18 @@
       "texture": "grain",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "moody",
+      "transition": "cut",
+      "caption": "center_shadow",
+      "hook": "middle_zoom",
+      "bar": "thin",
+      "sound": "whoosh_riser",
+      "entrance": "blur",
+      "texture": "leak",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
