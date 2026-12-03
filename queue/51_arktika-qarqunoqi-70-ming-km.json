@@ -1,0 +1,51 @@
+{
+  "title": "Har yili 70 ming km uchadigan qush qaysi?",
+  "hook": "Bu qush har yili 70 ming kilometr uchadi.",
+  "thumbnail_text": "70 000 KM",
+  "scenes": [
+    {
+      "text": "Arktika qarqunoqi har yili taxminan 70 ming kilometr uchadi.",
+      "keywords": "arctic tern flying ocean"
+    },
+    {
+      "text": "Yozni shimolda, masalan Grenlandiyada o'tkazadi. Keyin Antarktida suvlarigacha uchib boradi.",
+      "keywords": "greenland coast ice"
+    },
+    {
+      "text": "2010 yilda e'lon qilingan tadqiqotda 11 ta qushga kichik qurilma taqilgan. O'rtacha yo'l 70 900 kilometr chiqdi.",
+      "keywords": "seabird flock sky"
+    },
+    {
+      "text": "Bu hayvonlarda ma'lum bo'lgan eng uzun ko'chish.",
+      "keywords": "antarctica icebergs sea"
+    },
+    {
+      "text": "Qush 30 yil yashasa, umri davomida Oyga deyarli uch marta borib kelishga teng yo'l bosadi.",
+      "keywords": "moon night sky"
+    }
+  ],
+  "description": "Arktika qarqunoqi yozni shimolda, masalan Grenlandiyada o'tkazadi, keyin Antarktida suvlarigacha uchib boradi. 2010 yilda e'lon qilingan tadqiqotda 11 ta qush kuzatilgan va o'rtacha yillik yo'l taxminan 70 900 kilometr chiqqan. Bu hayvonlarda ma'lum eng uzun ko'chish. 30 yil yashaydigan qush umri davomida 2 million kilometrdan ko'proq uchadi, bu Oyga deyarli uch marta borib kelish bilan barobar.\n\nSiz buni bilarmidingiz? Izohda \"ha\" yoki \"yo'q\" deb yozing.",
+  "source": "Fact-checked 2026-12-03. FIXED: (1) the study was published in 2010 (PNAS, Egevang et al.), birds were tagged earlier, so 'olimlar 2010 yilda kuzatdi' became 'tadqiqot 2010 yilda e'lon qilingan'; (2) lifetime line: 70,900 km x 30 years is about 2.1 million km, i.e. almost three Moon round trips (the paper's 2.4 million km uses its upper estimate), so wording is now 'deyarli uch marta' and 'more than 2 million km'; (3) Greenland only (study birds nested in Greenland and Iceland). Verified: 11 geolocator-tracked terns, average about 70,900 km (44,100 mi) a year, up to 81,600 km, title claims longest known animal migration. I could not open the PNAS page, the 70,900 figure comes from Wikipedia and a science blog; NBC gives about 44,000 miles. https://www.pnas.org/doi/10.1073/pnas.0909493107 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/ ; https://www.nbcnews.com/id/wbna34812618 ; https://www.nationalgeographic.com/animals/article/100111-worlds-longest-migration-arctic-tern-bird ; https://phys.org/news/2010-01-arctic-terns-longest-animal-migration.html ; https://en.wikipedia.org/wiki/Arctic_tern",
+  "tags": [
+    "arktika qarqunoqi",
+    "qushlar",
+    "migratsiya",
+    "okean",
+    "antarktida",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#okean",
+    "#uzbek"
+  ],
+  "names": {
+    "Arktika qarqunoqi": "Arctic tern",
+    "Grenlandiya": "Greenland",
+    "Antarktida": "Antarctica"
+  }
+}

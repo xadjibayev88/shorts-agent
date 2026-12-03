@@ -1,0 +1,52 @@
+{
+  "title": "860 volt tok chiqaradigan baliq qayerda yashaydi?",
+  "hook": "Bu baliq 860 volt tok chiqara oladi.",
+  "thumbnail_text": "860 VOLT",
+  "scenes": [
+    {
+      "text": "Elektr ilonbalig'ining bir turi 860 volt tok chiqara oladi.",
+      "keywords": "electric eel underwater"
+    },
+    {
+      "text": "Bu tur fanga 2019 yilda yangi tur sifatida tanitilgan. Nomi Electrophorus voltai.",
+      "keywords": "scientist laboratory fish"
+    },
+    {
+      "text": "U Janubiy Amerikada, Amazonka havzasining daryolarida yashaydi.",
+      "keywords": "amazon river rainforest"
+    },
+    {
+      "text": "Bungacha eng kuchli zarba 650 volt deb hisoblangan.",
+      "keywords": "lightning electricity spark"
+    },
+    {
+      "text": "860 volt hayvonlarda qayd etilgan eng kuchli elektr zarbasi.",
+      "keywords": "dark river water fish"
+    }
+  ],
+  "description": "2019 yilda olimlar elektr ilonbalig'ining yangi turini tasvirlashdi: Electrophorus voltai. U 860 voltgacha zarba bera oladi, bu hayvonlarda qayd etilgan eng kuchli elektr zarbasi. Avvalgi rekord 650 volt edi. Bu baliq Janubiy Amerikada, Amazonka havzasida yashaydi. Nomi ilonbaliq bo'lsa ham, u haqiqiy ilonbaliq emas, pichoqbaliqlar guruhiga kiradi.\n\nSiz buni bilarmidingiz? Izohda \"ha\" yoki \"yo'q\" deb yozing.",
+  "source": "Fact-checked 2026-12-03. PASS on all scenes. Description tweak: electric eels are themselves knifefishes (not 'close to' them). Verified: de Santana et al., Nature Communications, 10 Sept 2019, described E. voltai; 860 V measured in the field (one specimen, about 1.2 m long), highest recorded in any animal; earlier record 650 V (Guinness gives the earlier range as 550-650 V); lives in the Amazon basin. https://www.pbs.org/wgbh/nova/article/electric-eel-species ; https://news.cornell.edu/node/313316 ; https://cals.cornell.edu/news/2019/09/scientists-shocked-discover-two-new-species-of-electric-eel ; https://www.guinnessworldrecords.com/world-records/590369-most-electric-animal ; https://en.wikipedia.org/wiki/Electrophorus_voltai",
+  "tags": [
+    "elektr ilonbaliq",
+    "baliqlar",
+    "amazonka",
+    "860 volt",
+    "hayvonlar",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#hayvonlar",
+    "#uzbek"
+  ],
+  "names": {
+    "Electrophorus voltai": "Electrophorus voltai",
+    "elektr ilonbalig'i": "electric eel",
+    "Amazonka": "Amazon",
+    "Janubiy Amerika": "South America"
+  }
+}

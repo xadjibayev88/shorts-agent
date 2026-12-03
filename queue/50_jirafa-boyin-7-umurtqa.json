@@ -1,0 +1,45 @@
+{
+  "title": "Jirafaning uzun bo'ynida nechta umurtqa bor?",
+  "hook": "Jirafa bo'ynida atigi 7 ta umurtqa bor.",
+  "thumbnail_text": "ATIGI 7 UMURTQA",
+  "scenes": [
+    {
+      "text": "Jirafaning bo'ynida atigi 7 ta umurtqa bor.",
+      "keywords": "giraffe neck savanna"
+    },
+    {
+      "text": "Odamning bo'ynida ham xuddi shuncha, 7 ta.",
+      "keywords": "human neck anatomy"
+    },
+    {
+      "text": "Farq sonida emas, kattaligida. Jirafaning har bir bo'yin umurtqasi juda uzun.",
+      "keywords": "giraffe eating tree leaves"
+    },
+    {
+      "text": "Deyarli barcha sutemizuvchilarda bo'yin umurtqasi 7 ta. Sichqonda ham, jirafada ham.",
+      "keywords": "mouse close up animal"
+    }
+  ],
+  "description": "Jirafaning bo'ynida 7 ta umurtqa bor, odamda ham shuncha. Jirafada har bir umurtqa juda uzun bo'ladi. Deyarli barcha sutemizuvchilarda bo'yin umurtqasi 7 ta; kamdan-kam istisnolar bor, masalan ba'zi yalqovlar va lamantinlar.\n\nSiz buni bilarmidingiz? Izohda \"ha\" yoki \"yo'q\" deb yozing.",
+  "source": "Fact-checked 2026-12-03. PASS on all scenes (7 neck vertebrae in giraffe, human and nearly all mammals). Description tweak: 'dengiz sigirlari' is ambiguous in Uzbek (dugongs have 7), so changed to 'ba'zi yalqovlar va lamantinlar' (manatees have 6; two-toed sloths 5-6, three-toed 8-10). https://www.britannica.com/one-good-fact/how-are-the-necks-of-giraffes-and-mice-similar ; https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3120709 ; https://en.wikipedia.org/wiki/Giraffe",
+  "tags": [
+    "jirafa",
+    "umurtqa",
+    "hayvonlar",
+    "sutemizuvchilar",
+    "anatomiya",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#hayvonlar",
+    "#uzbek"
+  ],
+  "names": {
+    "jirafa": "giraffe"
+  }
+}
