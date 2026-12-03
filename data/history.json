@@ -903,6 +903,27 @@
       "video_id": "7Uz7MiCLla8",
       "instagram_id": null,
       "words": 48
+    },
+    {
+      "date": "2026-12-03T04:29:16+00:00",
+      "title": "Yog' qatlami yo'q, lekin sovuq okeanda muzlamaydigan hayvon",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "film",
+        "transition": "circleopen",
+        "caption": "middle_rise",
+        "hook": "black_box",
+        "bar": "none",
+        "sound": "whoosh",
+        "entrance": "punch",
+        "texture": "leak",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "fykaZbILFJU",
+      "instagram_id": null,
+      "words": 33
     }
   ],
   "used_pexels_ids": [
@@ -1272,7 +1293,11 @@
     "pb174891",
     "pb179775",
     "pb261763",
-    "pb389196"
+    "pb389196",
+    "pb10835",
+    "pb2119",
+    "pb26168",
+    "pb4006"
   ],
   "genre_index": 4,
   "looks": [
@@ -1743,6 +1768,18 @@
       "texture": "leak",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "film",
+      "transition": "circleopen",
+      "caption": "middle_rise",
+      "hook": "black_box",
+      "bar": "none",
+      "sound": "whoosh",
+      "entrance": "punch",
+      "texture": "leak",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
