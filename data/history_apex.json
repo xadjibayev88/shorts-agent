@@ -2071,6 +2071,27 @@
       "video_id": "nU4aCyEwAmQ",
       "instagram_id": "17989140219089279",
       "words": 92
+    },
+    {
+      "date": "2026-12-03T03:22:44+00:00",
+      "title": "Besh daqiqalik qadam: murakkab foiz kuchi",
+      "genre": "murakkab foiz va sabr kuchi oddiy misolda",
+      "format": "KICHIK QADAM",
+      "look": {
+        "grade": "teal_orange",
+        "transition": "hblur",
+        "caption": "lower_fade",
+        "hook": "top_slide",
+        "bar": "top",
+        "sound": "hit",
+        "entrance": "blur",
+        "texture": "grain",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "deewJaxcxZk",
+      "instagram_id": "18381072313214793",
+      "words": 65
     }
   ],
   "used_pexels_ids": [
@@ -2706,22 +2727,18 @@
     "pb326739",
     "pb36042",
     "pb4933",
-    "pb49813"
+    "pb49813",
+    "pb13030",
+    "pb139362",
+    "pb172350",
+    "pb199127",
+    "pb47140",
+    "pb50622",
+    "pb6455",
+    "pb93269"
   ],
-  "genre_index": 7,
+  "genre_index": 9,
   "looks": [
-    {
-      "grade": "teal_orange",
-      "transition": "slideup",
-      "caption": "center_pop",
-      "hook": "white_box",
-      "bar": "top",
-      "sound": "whoosh",
-      "entrance": "blur",
-      "texture": "grain_leak",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "film",
       "transition": "circleopen",
@@ -3189,6 +3206,18 @@
       "texture": "leak",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "teal_orange",
+      "transition": "hblur",
+      "caption": "lower_fade",
+      "hook": "top_slide",
+      "bar": "top",
+      "sound": "hit",
+      "entrance": "blur",
+      "texture": "grain",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }

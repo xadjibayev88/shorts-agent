@@ -1,0 +1,84 @@
+{
+  "title": "Sony birinchi qurilmadan keyin qanday qaytdi",
+  "hook": "NOLDAN BOSHLAMANG",
+  "thumbnail_text": "MAHARATNI SAQLANG",
+  "scenes": [
+    {
+      "text": "Yiqilgan mahsulotdan keyin noldan boshlash shartmi?",
+      "keywords": "man closing laptop box"
+    },
+    {
+      "text": "Ko'pchilik xatosi bir mahsulot yiqilganda noldan boshlashdir.",
+      "keywords": "sunrise city office desk"
+    },
+    {
+      "text": "Bu yo'l tajribani va mahoratni butunlay yo'qotadi.",
+      "keywords": "hands turning gears workshop"
+    },
+    {
+      "text": "To'g'ri yo'l tajribani saqlab, mahsulotni o'zgartirishdir.",
+      "keywords": "product swap tabletop close up"
+    },
+    {
+      "text": "Sonyning asoschilari dastlab guruch pishirgich yasagan.",
+      "keywords": "vintage rice cooker factory"
+    },
+    {
+      "text": "U ishonchli bo'lmadi va bozorda ketmadi.",
+      "keywords": "warehouse boxes unsold products"
+    },
+    {
+      "text": "Ko'p odam shu yerda butunlay to'xtaydi.",
+      "keywords": "person sitting alone office"
+    },
+    {
+      "text": "Firma tajribani butunlay saqlab qoldi.",
+      "keywords": "engineers blueprint table lamp"
+    },
+    {
+      "text": "Ular ovoz yozgichni takomillashtirdi, keyin tranzistorli radio chiqdi.",
+      "keywords": "hands adjusting tape recorder"
+    },
+    {
+      "text": "Mahorat o'zgarmadi, mahsulot va bozor o'zgardi.",
+      "keywords": "before after transition light"
+    },
+    {
+      "text": "Bugun yiqilgan mahsulotingizni uchta xatoda yozing.",
+      "keywords": "notebook three lines pen"
+    },
+    {
+      "text": "Keyin shu mahorat bilan bir yangi muammoni tanlang.",
+      "keywords": "person choosing path forest"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: noldan boshlash yoki mahoratni saqlash? Izohda bitta so'z yozing.",
+      "keywords": "couple walking city dawn"
+    }
+  ],
+  "description": "Muvaffaqiyatsizlikdan keyin kasbni tashlash o'rniga tajribani saqlab, mahsulotni o'zgartirish haqida qisqa saboq. Sonyning dastlabki urinishi va keyingi yo'liga qisqa misol. Bugun mahsulotingizni tahlil qilib, bitta yangi muammoni tanlang.\n\nManba: Sony Global Corporate History (1946-1955), Sonyning dastlabki qurilmalari va tranzistorli radio tarixi",
+  "source": "Sony Global Corporate History (1946-1955), Sonyning dastlabki qurilmalari va tranzistorli radio tarixi",
+  "tags": [
+    "muvaffaqiyatsizlik",
+    "qaytish",
+    "biznes saboqi",
+    "mahorat",
+    "mahsulot",
+    "motivatsiya",
+    "success comeback",
+    "business lesson",
+    "failure recovery",
+    "Sony"
+  ],
+  "hashtags": [
+    "#Muvaffaqiyatsizlik",
+    "#BiznesSaboqi",
+    "#Mahorat",
+    "#Sony"
+  ],
+  "word_count": 90,
+  "verified_by": "groq/openai/gpt-oss-120b, mistral/ministral-14b-2512",
+  "genre": "muvaffaqiyatsizlikdan keyin qayta turish haqida haqiqiy misol",
+  "format": "XATO VA SABOQ",
+  "model": "kilo/baidu/ernie-5.5-flash-preview:free"
+}

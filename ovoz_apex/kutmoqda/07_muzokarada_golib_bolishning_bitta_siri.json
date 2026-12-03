@@ -1,0 +1,73 @@
+{
+  "title": "Muzokarada g'olib bo'lishning bitta siri",
+  "hook": "TINGLASH KUCHI",
+  "thumbnail_text": "SUKUNAT G'ALABA",
+  "scenes": [
+    {
+      "text": "Bir xil ishda ishlaydigan ikki odam tasavvur qiling.",
+      "keywords": "two silhouettes contrasting style"
+    },
+    {
+      "text": "Biri gapirishga ulgurmasdan, boshqasi kutadi.",
+      "keywords": "man waiting patiently cafe"
+    },
+    {
+      "text": "Odatiy buzuvchi gaplarni tinglab uchib ketadi.",
+      "keywords": "noise static visual glitch"
+    },
+    {
+      "text": "Strateg esa savol ortidagi ehtiyojni eshitadi.",
+      "keywords": "close up eye listening"
+    },
+    {
+      "text": "Toshlar ostidan bug' chiqqani kabi ehtiyoj paydo bo'ladi.",
+      "keywords": "steam rising from hot stone"
+    },
+    {
+      "text": "Strateg aniq javob beradi, savdogar emas.",
+      "keywords": "hands shaking deal agreement"
+    },
+    {
+      "text": "Farq shu: kim ko'proq gapirsa, kamroq oladi.",
+      "keywords": "person walking away back view"
+    },
+    {
+      "text": "Bugun bir marta gapirishdan oldin ikki soniya kuting.",
+      "keywords": "clock ticking close up shot"
+    },
+    {
+      "text": "Bu oddiy pauza sizning sarhagingizdan oshiradi.",
+      "keywords": "balance scale gold tips"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: gapirish yoki kutish?",
+      "keywords": "split screen man speaking woman listening"
+    }
+  ],
+  "description": "Muzokarada ko'p gapirishning foydasi yo'q. Eng katta natijani bitta oddiy odat keltirib chiqaradi: effektiv tinglash.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "muzokara",
+    "sotuv",
+    "biznes",
+    "psixologiya",
+    "odati",
+    "samara",
+    "negotiation",
+    "sales",
+    "business",
+    "softskills"
+  ],
+  "hashtags": [
+    "#muzokara",
+    "#biznes",
+    "#odati",
+    "#motivatsiya",
+    "#apex"
+  ],
+  "word_count": 67,
+  "verified_by": "mistral/ministral-14b-2512, kilo/baidu/ernie-5.5-flash-preview:free",
+  "genre": "sotuv va muzokara bo'yicha oddiy maslahat",
+  "format": "IKKI ODAM",
+  "model": "omniroute/auto"
+}
