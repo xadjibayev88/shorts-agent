@@ -924,6 +924,27 @@
       "video_id": "fykaZbILFJU",
       "instagram_id": null,
       "words": 33
+    },
+    {
+      "date": "2026-12-04T05:39:55+00:00",
+      "title": "Tanangiz har soniyada necha qizil qon hujayrasi yaratadi?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "teal_orange",
+        "transition": "wipeup",
+        "caption": "center_pop",
+        "hook": "outline_big",
+        "bar": "bottom",
+        "sound": "hit",
+        "entrance": "blur",
+        "texture": "grain_leak",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "TgIVK809yv0",
+      "instagram_id": null,
+      "words": 30
     }
   ],
   "used_pexels_ids": [
@@ -1297,22 +1318,14 @@
     "pb10835",
     "pb2119",
     "pb26168",
-    "pb4006"
+    "pb4006",
+    "pb21617",
+    "pb22139",
+    "pb44580",
+    "pb54033"
   ],
   "genre_index": 4,
   "looks": [
-    {
-      "grade": "natural",
-      "transition": "circleopen",
-      "caption": "center_pop",
-      "hook": "white_box",
-      "bar": "none",
-      "sound": "whoosh_hit",
-      "entrance": "punch",
-      "texture": "grain",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
     {
       "grade": "film",
       "transition": "cut",
@@ -1780,6 +1793,18 @@
       "texture": "leak",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "teal_orange",
+      "transition": "wipeup",
+      "caption": "center_pop",
+      "hook": "outline_big",
+      "bar": "bottom",
+      "sound": "hit",
+      "entrance": "blur",
+      "texture": "grain_leak",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
