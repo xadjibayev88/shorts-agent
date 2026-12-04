@@ -2092,6 +2092,27 @@
       "video_id": "deewJaxcxZk",
       "instagram_id": "18381072313214793",
       "words": 65
+    },
+    {
+      "date": "2026-12-04T04:59:00+00:00",
+      "title": "Muvaffaqiyatli odamlarda kitob o'qishning siri",
+      "genre": "muvaffaqiyatli odamlarning kitob o'qish odati",
+      "format": "XATO VA SABOQ",
+      "look": {
+        "grade": "natural",
+        "transition": "fadeblack",
+        "caption": "low_slide",
+        "hook": "outline_big",
+        "bar": "thin",
+        "sound": "whoosh_hit",
+        "entrance": "flash",
+        "texture": "breathe",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "t8rTylLSa-o",
+      "instagram_id": "18122642215997351",
+      "words": 75
     }
   ],
   "used_pexels_ids": [
@@ -2735,22 +2756,19 @@
     "pb47140",
     "pb50622",
     "pb6455",
-    "pb93269"
+    "pb93269",
+    "pb111281",
+    "pb169951",
+    "pb215474",
+    "pb26452",
+    "pb3992",
+    "pb425",
+    "pb4878",
+    "pb51843",
+    "pb70216"
   ],
   "genre_index": 9,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "circleopen",
-      "caption": "low_slide",
-      "hook": "black_box",
-      "bar": "bottom",
-      "sound": "whoosh_hit",
-      "entrance": "punch",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "natural",
       "transition": "smoothup",
@@ -3218,6 +3236,18 @@
       "texture": "grain",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "natural",
+      "transition": "fadeblack",
+      "caption": "low_slide",
+      "hook": "outline_big",
+      "bar": "thin",
+      "sound": "whoosh_hit",
+      "entrance": "flash",
+      "texture": "breathe",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
