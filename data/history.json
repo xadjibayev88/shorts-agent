@@ -945,6 +945,27 @@
       "video_id": "TgIVK809yv0",
       "instagram_id": null,
       "words": 30
+    },
+    {
+      "date": "2026-12-05T13:54:15+00:00",
+      "title": "Jirafaning uzun bo'ynida nechta umurtqa bor?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "warm",
+        "transition": "dissolve",
+        "caption": "low_slide",
+        "hook": "white_box",
+        "bar": "top",
+        "sound": "whoosh_hit",
+        "entrance": "flash",
+        "texture": "grain",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "NcIRAzMZMtg",
+      "instagram_id": null,
+      "words": 36
     }
   ],
   "used_pexels_ids": [
@@ -1322,23 +1343,15 @@
     "pb21617",
     "pb22139",
     "pb44580",
-    "pb54033"
+    "pb54033",
+    "pb127810",
+    "pb24547",
+    "pb341430",
+    "pb4038"
   ],
   "genre_index": 4,
   "looks": [
     {
-      "grade": "film",
-      "transition": "cut",
-      "caption": "lower_fade",
-      "hook": "top_slide",
-      "bar": "bottom",
-      "sound": "hit",
-      "entrance": "blur",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "none"
-    },
-    {
       "grade": "teal_orange",
       "transition": "smoothup",
       "caption": "low_slide",
@@ -1805,6 +1818,18 @@
       "texture": "grain_leak",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "warm",
+      "transition": "dissolve",
+      "caption": "low_slide",
+      "hook": "white_box",
+      "bar": "top",
+      "sound": "whoosh_hit",
+      "entrance": "flash",
+      "texture": "grain",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
