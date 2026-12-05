@@ -2113,6 +2113,27 @@
       "video_id": "t8rTylLSa-o",
       "instagram_id": "18122642215997351",
       "words": 75
+    },
+    {
+      "date": "2026-12-05T12:50:56+00:00",
+      "title": "Sony birinchi qurilmadan keyin qanday qaytdi",
+      "genre": "muvaffaqiyatsizlikdan keyin qayta turish haqida haqiqiy misol",
+      "format": "XATO VA SABOQ",
+      "look": {
+        "grade": "moody",
+        "transition": "cut",
+        "caption": "center_pop",
+        "hook": "middle_zoom",
+        "bar": "none",
+        "sound": "whoosh",
+        "entrance": "blur",
+        "texture": "grain_leak",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "LqbzeNc3dUs",
+      "instagram_id": "17908431714672391",
+      "words": 90
     }
   ],
   "used_pexels_ids": [
@@ -2765,22 +2786,23 @@
     "pb425",
     "pb4878",
     "pb51843",
-    "pb70216"
+    "pb70216",
+    "pb107140",
+    "pb11750",
+    "pb126837",
+    "pb131993",
+    "pb137566",
+    "pb172667",
+    "pb181376",
+    "pb19607",
+    "pb197209",
+    "pb1973",
+    "pb2337",
+    "pb39120",
+    "pb9830"
   ],
   "genre_index": 9,
   "looks": [
-    {
-      "grade": "natural",
-      "transition": "smoothup",
-      "caption": "center_shadow",
-      "hook": "outline_big",
-      "bar": "top",
-      "sound": "whoosh_riser",
-      "entrance": "blur",
-      "texture": "grain",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "moody",
       "transition": "fadeblack",
@@ -3248,6 +3270,18 @@
       "texture": "breathe",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "moody",
+      "transition": "cut",
+      "caption": "center_pop",
+      "hook": "middle_zoom",
+      "bar": "none",
+      "sound": "whoosh",
+      "entrance": "blur",
+      "texture": "grain_leak",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }

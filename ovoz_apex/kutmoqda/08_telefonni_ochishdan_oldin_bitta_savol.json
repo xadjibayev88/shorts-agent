@@ -1,0 +1,85 @@
+{
+  "title": "Telefonni ochishdan oldin bitta savol",
+  "hook": "NIMANI IZLAYAPSIZ",
+  "thumbnail_text": "JAVOB ANIQMI",
+  "scenes": [
+    {
+      "text": "Telefonni ochishdan oldin nimani izlayapsiz?",
+      "keywords": "hand reaching smartphone closeup"
+    },
+    {
+      "text": "Bu savolni ovoz chiqarmasdan ayting.",
+      "keywords": "woman thinking window light"
+    },
+    {
+      "text": "Agar javob aniq bo'lmasa, telefonni darhol yoping.",
+      "keywords": "man closing laptop slow"
+    },
+    {
+      "text": "Nega buni qilamiz, chunki e'tibor juda tarqaladi.",
+      "keywords": "busy street timelapse people"
+    },
+    {
+      "text": "Bir daqiqa telefonni chetda saqlash yordam beradi.",
+      "keywords": "smartphone face down desk"
+    },
+    {
+      "text": "Bugun telefonni boshqa xonaga qo'ying.",
+      "keywords": "woman walking hallway door"
+    },
+    {
+      "text": "Ekranni o'chiring va bir daqiqa nafas oling.",
+      "keywords": "hand switching off lamp"
+    },
+    {
+      "text": "Nafas olishda faqat bir narsani his qiling.",
+      "keywords": "person deep breath closeup"
+    },
+    {
+      "text": "Keyin o'sha ishga qayting.",
+      "keywords": "hands typing laptop cafe"
+    },
+    {
+      "text": "Qayta ishtaha bo'lsa, uch daqiqa o'tib sinang.",
+      "keywords": "man sipping water glass"
+    },
+    {
+      "text": "Bu vaqtda suv iching yoki yuring.",
+      "keywords": "man walking park path"
+    },
+    {
+      "text": "Ertaga shu tartibni yana bir marta takrorlang.",
+      "keywords": "sunrise city skyline drone"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: kutish yoki darhol ochish? Izohda bitta so'z yozing.",
+      "keywords": "man choosing corridor doors"
+    }
+  ],
+  "description": "Bu qisqa video telefonni ochishdan oldin o'zingizga bitta savol berishni taklif qiladi. Kadrlar sokin, aniq va e'tiborni jamlashga yo'naltirilgan.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "diqqat",
+    "telefon qaramligi",
+    "e'tibor",
+    "odatlar",
+    "motivatsiya",
+    "biznes",
+    "focus",
+    "phone addiction",
+    "deep work",
+    "habits"
+  ],
+  "hashtags": [
+    "#diqqat",
+    "#telefon",
+    "#odatlar",
+    "#motivatsiya",
+    "#focus"
+  ],
+  "word_count": 86,
+  "verified_by": "groq/openai/gpt-oss-120b, ovh/Meta-Llama-3_3-70B-Instruct",
+  "genre": "diqqatni jamlash va telefon qaramligidan qutulish",
+  "format": "SAVOL-JAVOB",
+  "model": "kilo/baidu/ernie-5.5-flash-preview:free"
+}
