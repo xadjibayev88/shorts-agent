@@ -2134,6 +2134,27 @@
       "video_id": "LqbzeNc3dUs",
       "instagram_id": "17908431714672391",
       "words": 90
+    },
+    {
+      "date": "2026-12-06T12:46:55+00:00",
+      "title": "Muzokarada g'olib bo'lishning bitta siri",
+      "genre": "sotuv va muzokara bo'yicha oddiy maslahat",
+      "format": "IKKI ODAM",
+      "look": {
+        "grade": "cool",
+        "transition": "smoothup",
+        "caption": "middle_rise",
+        "hook": "black_box",
+        "bar": "bottom",
+        "sound": "hit",
+        "entrance": "flash",
+        "texture": "leak",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "hrVVV9U0ZCs",
+      "instagram_id": null,
+      "words": 67
     }
   ],
   "used_pexels_ids": [
@@ -2799,22 +2820,20 @@
     "pb1973",
     "pb2337",
     "pb39120",
-    "pb9830"
+    "pb9830",
+    "pb1271",
+    "pb15615",
+    "pb199623",
+    "pb2302",
+    "pb233867",
+    "pb27228",
+    "pb277067",
+    "pb61702",
+    "pb62216",
+    "pb9219"
   ],
-  "genre_index": 9,
+  "genre_index": 1,
   "looks": [
-    {
-      "grade": "moody",
-      "transition": "fadeblack",
-      "caption": "lower_fade",
-      "hook": "white_box",
-      "bar": "bottom",
-      "sound": "hit",
-      "entrance": "flash",
-      "texture": "grain",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "cool",
       "transition": "cut",
@@ -3282,6 +3301,18 @@
       "texture": "grain_leak",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "cool",
+      "transition": "smoothup",
+      "caption": "middle_rise",
+      "hook": "black_box",
+      "bar": "bottom",
+      "sound": "hit",
+      "entrance": "flash",
+      "texture": "leak",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }

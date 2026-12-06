@@ -1,0 +1,74 @@
+{
+  "title": "Telefonni teskari qo'yganingiz diqqatni saqlamaydi",
+  "hook": "BIR QARASH QANCHA TURADI",
+  "thumbnail_text": "YIGIRMA UCH DAQIQA",
+  "scenes": [
+    {
+      "text": "Telefonni teskari qo'yish diqqatni saqlamaydi.",
+      "keywords": "phone face down"
+    },
+    {
+      "text": "Ko'pchilik telefonni yuzini pastga qilib yoniga qo'yadi. Ko'rinmasa, xavotir yo'q, deb o'ylaydi.",
+      "keywords": "woman phone beside laptop"
+    },
+    {
+      "text": "Xato shu yerda: uzoq emas, qo'l yetadigan joyda turibdi.",
+      "keywords": "hand reaching phone table"
+    },
+    {
+      "text": "Kaliforniya universiteti professori Gloria Mark buni o'lchagan. Ustdan uzilishdan keyin asosiy ishga qaytish o'rtacha yigirma uch daqiqa ketadi.",
+      "keywords": "professor university classroom"
+    },
+    {
+      "text": "Shuning uchun bitta qarash bir daqiqalik emas, chorak soatlik to'lov.",
+      "keywords": "clock ticking close up"
+    },
+    {
+      "text": "To'g'ri yo'l oddiy: telefonni boshqa xonaga qo'ying. Masofa ishonchdan kuchliroq.",
+      "keywords": "phone charging hallway shelf"
+    },
+    {
+      "text": "Misol: bugun bir yarim soatlik ish tanlang, telefon boshqa xonada, eshik yopiq.",
+      "keywords": "focused man home office"
+    },
+    {
+      "text": "Vaqt tugagach qo'lingiz necha marta unga tortilganini eslang.",
+      "keywords": "notebook window light"
+    },
+    {
+      "text": "Diqqat sizning eng qimmat resursingiz, uni bo'laklab tarqatmang.",
+      "keywords": "city crowd time lapse"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: ishonch yoki masofa? Izohda bitta so'z yozing.",
+      "keywords": "crossroads drone sunrise"
+    }
+  ],
+  "description": "Telefonni yuzini pastga qilib yoniga qo'yish ko'rinishdagi intizom aslida diqqatni bo'laklarga bo'lib tashlaydi. Professori Gloria Markning o'lchoviga ko'ra, uzilishdan keyin ishga to'liq qaytish o'rtacha yigirma uch daqiqa ketadi. Yechim murakkab emas: telefonni qo'l yetmaydigan xonaga qo'yib, bir yarim soatlik toza blok bilan ishlash.\n\nManba: Gloria Mark, professor, University of California, Irvine — Attention Span kitobi (2023)",
+  "source": "Gloria Mark, professor, University of California, Irvine — Attention Span kitobi (2023)",
+  "tags": [
+    "diqqat",
+    "telefon qaramligi",
+    "fokus",
+    "intizom",
+    "odatlar",
+    "vaqtni boshqarish",
+    "attention span",
+    "deep work",
+    "phone addiction",
+    "self discipline",
+    "motivatsiya"
+  ],
+  "hashtags": [
+    "#diqqat",
+    "#fokus",
+    "#odatlar",
+    "#motivatsiya",
+    "#shorts"
+  ],
+  "word_count": 103,
+  "verified_by": "groq/openai/gpt-oss-120b",
+  "genre": "diqqatni jamlash va telefon qaramligidan qutulish",
+  "format": "XATO VA SABOQ",
+  "model": "kilo/baidu/ernie-5.5-flash-preview:free"
+}
