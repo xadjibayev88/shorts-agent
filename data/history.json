@@ -966,6 +966,27 @@
       "video_id": "NcIRAzMZMtg",
       "instagram_id": null,
       "words": 36
+    },
+    {
+      "date": "2026-12-06T14:06:14+00:00",
+      "title": "Har yili 70 ming km uchadigan qush qaysi?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "natural",
+        "transition": "smoothleft",
+        "caption": "center_shadow",
+        "hook": "black_box",
+        "bar": "none",
+        "sound": "whoosh_riser",
+        "entrance": "punch",
+        "texture": "leak",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "rAtz72NoVJE",
+      "instagram_id": null,
+      "words": 58
     }
   ],
   "used_pexels_ids": [
@@ -1347,23 +1368,16 @@
     "pb127810",
     "pb24547",
     "pb341430",
-    "pb4038"
+    "pb4038",
+    "pb143565",
+    "pb203196",
+    "pb207978",
+    "pb220444",
+    "pb53906"
   ],
   "genre_index": 4,
   "looks": [
     {
-      "grade": "teal_orange",
-      "transition": "smoothup",
-      "caption": "low_slide",
-      "hook": "black_box",
-      "bar": "none",
-      "sound": "whoosh_riser",
-      "entrance": "flash",
-      "texture": "breathe",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
-    {
       "grade": "vivid",
       "transition": "zoomin",
       "caption": "middle_rise",
@@ -1830,6 +1844,18 @@
       "texture": "grain",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "natural",
+      "transition": "smoothleft",
+      "caption": "center_shadow",
+      "hook": "black_box",
+      "bar": "none",
+      "sound": "whoosh_riser",
+      "entrance": "punch",
+      "texture": "leak",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
