@@ -49,7 +49,7 @@ tts:
   engine: recorded
   recorded_dir: ovoz_apex
   # Egasi 2026-11-28: "tiniq ovoz beradigan agentlar" — egasi yozmagan kunlari kutayotgan ssenariy AI ovoz bilan
-  # chiqadi (ovoz-tanlovchi: avval Sardor, Whisper bilan tekshirib). O'chirish: ai_fallback: false
+  # chiqadi (ovoz-tanlovchi: avval Sardor, GigaAM bilan tekshirib). O'chirish: ai_fallback: false
   ai_fallback: true
   candidates: [edge, elevenlabs, omnivoice]
   polish: true
