@@ -5,43 +5,53 @@
   "scenes": [
     {
       "text": "1930-yillarning o'rtalarida Yaponiyada Soichiro Honda piston halqalari yasay boshladi.",
-      "keywords": "old japan mechanic workshop"
+      "keywords": "old japan mechanic workshop",
+      "say": "Ming to'qqiz yuz o'ttizinchi yillarning o'rtalarida Yaponiyada Soychiro Honda piston halqalari yasay boshladi."
     },
     {
       "text": "Kunduzi u Art Shokai ustaxonasida ishlardi, kechasi esa o'z halqalarini yasardi.",
-      "keywords": "man working night garage tools"
+      "keywords": "man working night garage tools",
+      "say": "Kunduzi u Art Shokay ustaxonasida ishlardi, kechasi esa o'z halqalarini yasardi."
     },
     {
       "text": "Toyota uchun tayyorlagan birinchi buyurtmasi rad etildi.",
-      "keywords": "rejected stamp factory inspection"
+      "keywords": "rejected stamp factory inspection",
+      "say": "Toyota uchun tayyorlagan birinchi buyurtmasi rad etildi."
     },
     {
       "text": "Honda taslim bo'lmadi. U usulni takomillashtirishda davom etdi.",
-      "keywords": "engineer metal parts workbench"
+      "keywords": "engineer metal parts workbench",
+      "say": "Honda taslim bo'lmadi. U usulni takomillashtirishda davom etdi."
     },
     {
       "text": "Keyin kompaniya Toyota va boshqa buyurtmachilarga qism yetkazib, taxminan 2000 xodimga yetdi.",
-      "keywords": "vintage factory workers assembly"
+      "keywords": "vintage factory workers assembly",
+      "say": "Keyin kompaniya Toyota va boshqa buyurtmachilarga qism yetkazdi, taxminan 2000 xodimga yetdi."
     },
     {
       "text": "Urushdan keyin esa piston halqalariga talab keskin tushib ketdi.",
-      "keywords": "ruined city postwar japan"
+      "keywords": "ruined city postwar japan",
+      "say": "Urushdan keyin esa piston halqalariga talab keskin tushib ketdi."
     },
     {
       "text": "Honda kompaniyaning qolgan qismini Toyotaga 450 ming yenaga sotdi.",
-      "keywords": "businessman handshake old office"
+      "keywords": "businessman handshake old office",
+      "say": "Honda kompaniyaning qolgan qismini Toyotaga 450 ming yenaga sotdi."
     },
     {
       "text": "1946 yil oktyabrida shu pulga Honda texnik tadqiqot institutini ochdi.",
-      "keywords": "small workshop engine tinkering"
+      "keywords": "small workshop engine tinkering",
+      "say": "1946 yil oktyabrida shu pulga Honda texnik tadqiqot institutini ochdi."
     },
     {
       "text": "1948 yil 24 sentyabrda Honda Motor rasman tuzildi. Unda Hondaning o'zi bilan 34 kishi ishlardi.",
-      "keywords": "vintage motorcycle workshop team"
+      "keywords": "vintage motorcycle workshop team",
+      "say": "1948 yil 24 sentyabrda Honda Motor rasman tuzildi. Unda Hondaning o'zi bilan 34 kishi ishlardi."
     },
     {
       "text": "Rad javobi hikoyaning oxiri bo'lmadi, faqat boshqa yo'lning boshlanishi bo'ldi.",
-      "keywords": "road sunrise motorcycle rider"
+      "keywords": "road sunrise motorcycle rider",
+      "say": "Rad javobi hikoyaning oxiri bo'lmadi, faqat boshqa yo'lning boshlanishi bo'ldi."
     }
   ],
   "description": "Soichiro Honda 1930-yillarning o'rtalarida piston halqalari ishlab chiqarishni boshlagan. Toyota uchun tayyorlagan birinchi buyurtmasi rad etilgan, keyin u usulni takomillashtirgan va kompaniyasi taxminan 2000 xodimga yetgan. Urushdan keyin kompaniyaning qolgan qismini Toyotaga 450 ming yenaga sotib, 1946 yilda Honda texnik tadqiqot institutini ochgan; Honda Motor 1948 yil 24 sentyabrda tuzilgan.\n\nSizga qaysi rad javobi yangi yo'l ochdi? Izohda yozing.",

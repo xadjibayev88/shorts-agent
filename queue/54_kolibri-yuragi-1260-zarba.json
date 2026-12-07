@@ -5,19 +5,23 @@
   "scenes": [
     {
       "text": "Kolibri yuragi daqiqasiga 1260 martagacha uradi.",
-      "keywords": "hummingbird flying close up"
+      "keywords": "hummingbird flying close up",
+      "say": "Kolibri yuragi daqiqasiga 1260 martagacha uradi."
     },
     {
       "text": "Odam yuragi esa daqiqasiga taxminan 70 marta uradi.",
-      "keywords": "heartbeat monitor hospital"
+      "keywords": "heartbeat monitor hospital",
+      "say": "Odam yuragi esa daqiqasiga taxminan 70 marta uradi."
     },
     {
       "text": "Kolibri qanotlarini bir soniyada 50 martadan ko'proq qoqishi mumkin.",
-      "keywords": "hummingbird wings slow motion"
+      "keywords": "hummingbird wings slow motion",
+      "say": "Kolibri qanotlarini bir soniyada 50 martadan ko'proq qoqishi mumkin."
     },
     {
       "text": "Shuning uchun u har necha daqiqada gul nektarini ichib turadi.",
-      "keywords": "hummingbird drinking nectar flower"
+      "keywords": "hummingbird drinking nectar flower",
+      "say": "Shuning uchun u har necha daqiqada gul nektarini ichib turadi."
     }
   ],
   "description": "Kolibri yuragi daqiqasiga 1260 martagacha uradi. Odam yuragi esa daqiqasiga taxminan 70 marta uradi. Bunday tez yurak va tez qanotlar ko'p kuch talab qiladi, shuning uchun kolibri tez-tez oziqlanadi.\n\nSiz kolibrini jonli ko'rganmisiz? Izohda yozing.",

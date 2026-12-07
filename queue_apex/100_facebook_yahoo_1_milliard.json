@@ -5,43 +5,53 @@
   "scenes": [
     {
       "text": "2006 yilda Yahoo 22 yoshli Mark Sukerbergga 1 milliard dollar taklif qildi.",
-      "keywords": "young man laptop dorm"
+      "keywords": "young man laptop dorm",
+      "say": "2006 yilda Yahu 22 yoshli Mark Sukerbergga 1 milliard dollar taklif qildi."
     },
     {
       "text": "Yahoo uning 2004 yilda ochilgan saytini, ya'ni Facebookni sotib olmoqchi edi.",
-      "keywords": "college campus students"
+      "keywords": "college campus students",
+      "say": "Yahu uning 2004 yilda ochilgan saytini, ya'ni Feysbukni sotib olmoqchi edi."
     },
     {
       "text": "O'shanda Facebookdan asosan talabalar va maktab o'quvchilari foydalanardi.",
-      "keywords": "students using computers"
+      "keywords": "students using computers",
+      "say": "O'shanda Feysbukdan asosan talabalar va maktab o'quvchilari foydalanardi."
     },
     {
       "text": "Xodimlarning ba'zilari taklifni qabul qilish tarafdori edi.",
-      "keywords": "office meeting serious"
+      "keywords": "office meeting serious",
+      "say": "Xodimlarning ba'zilari taklifni qabul qilish tarafdori edi."
     },
     {
       "text": "Ammo Sukerberg rad etdi.",
-      "keywords": "man walking away office"
+      "keywords": "man walking away office",
+      "say": "Ammo Sukerberg rad etdi."
     },
     {
       "text": "2006 yil sentyabrida Facebook 13 yoshdan katta har qanday odam uchun ochildi.",
-      "keywords": "people smartphones social media"
+      "keywords": "people smartphones social media",
+      "say": "2006 yil sentyabrida Feysbuk 13 yoshdan katta har qanday odam uchun ochildi."
     },
     {
       "text": "2012 yil may oyida kompaniya birjaga chiqdi.",
-      "keywords": "stock exchange screen"
+      "keywords": "stock exchange screen",
+      "say": "2012 yil may oyida kompaniya birjaga chiqdi."
     },
     {
       "text": "O'sha kuni uning qiymati taxminan 104 milliard dollar deb baholandi.",
-      "keywords": "stock market chart rising"
+      "keywords": "stock market chart rising",
+      "say": "O'sha kuni uning qiymati taxminan 104 milliard dollar deb baholandi."
     },
     {
       "text": "Yahooning asosiy biznesi esa 2017 yilda Verizonga taxminan 4,5 milliard dollarga sotildi.",
-      "keywords": "empty office building"
+      "keywords": "empty office building",
+      "say": "Yahuning asosiy biznesi esa 2017 yilda Verayzonga taxminan 4,5 milliard dollarga sotildi."
     },
     {
       "text": "Bir milliardlik taklifga aytilgan yo'q yuz milliardlik kompaniyaning boshlanishi bo'ldi.",
-      "keywords": "city skyline sunrise"
+      "keywords": "city skyline sunrise",
+      "say": "Bir milliardlik taklifga aytilgan yo'q yuz milliardlik kompaniyaning boshlanishi bo'ldi."
     }
   ],
   "description": "2006 yilda Yahoo Facebookni 1 milliard dollarga sotib olishni taklif qilgan, 22 yoshli Mark Sukerberg rad etgan. Shu yil sentyabrda Facebook 13 yoshdan katta hamma uchun ochilgan. 2012 yil mayda kompaniya birjaga chiqqanda qiymati taxminan 104 milliard dollar bo'lgan. Yahooning asosiy biznesi 2017 yilda Verizonga taxminan 4,5 milliard dollarga sotilgan.\n\nSiz o'rnida bo'lganingizda pulni olarmidingiz? Izohda yozing.",

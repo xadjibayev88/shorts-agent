@@ -5,43 +5,53 @@
   "scenes": [
     {
       "text": "1978 yil 5 may kuni Vermontning Berlington shahrida eski yoqilg'i shoxobchasi muzqaymoq do'koniga aylandi.",
-      "keywords": "old gas station ice cream shop vermont"
+      "keywords": "old gas station ice cream shop vermont",
+      "say": "1978 yil 5 may kuni Vermontning Berlington shahrida eski yoqilg'i shoxobchasi muzqaymoq do'koniga aylandi."
     },
     {
       "text": "Uni ikki do'st, Ben Koen va Jerri Grinfild ochgan.",
-      "keywords": "two friends smiling small business"
+      "keywords": "two friends smiling small business",
+      "say": "Uni ikki do'st, Ben Koen va Jerri Grinfild ochgan."
     },
     {
       "text": "Ular yettinchi sinfdan beri bir-birini tanigan.",
-      "keywords": "two boys school friends vintage"
+      "keywords": "two boys school friends vintage",
+      "say": "Ular yettinchi sinfdan beri bir-birini tanigan."
     },
     {
       "text": "Muzqaymoq tayyorlashni ular Penn State universitetining 5 dollarlik pochta kursidan o'rgangan.",
-      "keywords": "correspondence course lessons letter desk"
+      "keywords": "correspondence course lessons letter desk",
+      "say": "Muzqaymoq tayyorlashni ular Pen Steyt universitetining 5 dollarlik pochta kursidan o'rgangan."
     },
     {
       "text": "Boshlang'ich sarmoya 12 000 dollar bo'lgan.",
-      "keywords": "counting cash small savings table"
+      "keywords": "counting cash small savings table",
+      "say": "Boshlang'ich sarmoya 12 000 dollar bo'lgan."
     },
     {
       "text": "Ular katta bino emas, ta'mirlangan eski shoxobchani tanlagan.",
-      "keywords": "renovated small shop storefront"
+      "keywords": "renovated small shop storefront",
+      "say": "Ular katta bino emas, ta'mirlangan eski shoxobchani tanlagan."
     },
     {
       "text": "Ular avval o'rganishni, keyin ochishni tanlagan.",
-      "keywords": "man studying notebook kitchen"
+      "keywords": "man studying notebook kitchen",
+      "say": "Ular avval o'rganishni, keyin ochishni tanlagan."
     },
     {
       "text": "Yo'l oddiy edi: avval kichik kurs, keyin kichik joy, keyin birinchi mijoz.",
-      "keywords": "customer ice cream cone counter"
+      "keywords": "customer ice cream cone counter",
+      "say": "Yo'l oddiy edi: avval kichik kurs, keyin kichik joy, keyin birinchi mijoz."
     },
     {
       "text": "Bugun Ben & Jerry's nomi ko'p mamlakatlarda tanilgan.",
-      "keywords": "ice cream pints freezer shelf"
+      "keywords": "ice cream pints freezer shelf",
+      "say": "Bugun Ben end Jerris nomi ko'p mamlakatlarda tanilgan."
     },
     {
       "text": "Mukammal sharoitni kutmasdan, bor imkoniyat bilan boshlash ham yo'l.",
-      "keywords": "sunrise road walking forward"
+      "keywords": "sunrise road walking forward",
+      "say": "Mukammal sharoitni kutmasdan, bor imkoniyat bilan boshlash ham yo'l."
     }
   ],
   "description": "Ben Koen va Jerri Grinfild 1978 yil 5 mayda Vermontning Berlington shahrida eski yoqilg'i shoxobchasini muzqaymoq do'koniga aylantirgan. Manbalarga ko'ra, ular muzqaymoq tayyorlashni Penn State universitetining 5 dollarlik pochta kursidan o'rgangan, boshlang'ich sarmoya esa 12 000 dollar bo'lgan.\n\nSiz nimani avval o'rganib, keyin boshlamoqchisiz? Izohda yozing.",

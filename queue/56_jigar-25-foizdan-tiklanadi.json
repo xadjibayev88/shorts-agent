@@ -5,19 +5,23 @@
   "scenes": [
     {
       "text": "Jigarning atigi 25 foizi qolsa ham, u qayta o'sa oladi.",
-      "keywords": "human liver anatomy 3d"
+      "keywords": "human liver anatomy 3d",
+      "say": "Jigarning atigi 25 foizi qolsa ham, u qayta o'sa oladi."
     },
     {
       "text": "Bunday tiklanish tanadagi a'zolarda juda kam uchraydi.",
-      "keywords": "human body organs animation"
+      "keywords": "human body organs animation",
+      "say": "Bunday tiklanish tanadagi a'zolarda juda kam uchraydi."
     },
     {
       "text": "Shu sababli tirik odam jigarining bir qismini boshqa odamga bera oladi.",
-      "keywords": "surgeons operating room"
+      "keywords": "surgeons operating room",
+      "say": "Shu sababli tirik odam jigarining bir qismini boshqa odamga bera oladi."
     },
     {
       "text": "Bir necha oy ichida jigar hajmining katta qismi qayta tiklanadi.",
-      "keywords": "doctor patient hospital recovery"
+      "keywords": "doctor patient hospital recovery",
+      "say": "Bir necha oy ichida jigar hajmining katta qismi qayta tiklanadi."
     }
   ],
   "description": "Jigarning atigi 25 foizi qolsa ham, u qayta o'sa oladi. Shu sababli tirik odam jigarining bir qismini boshqa odamga bera oladi. Bir necha oy ichida jigar hajmining katta qismi qayta tiklanadi.\n\nTanamizning qaysi a'zosi sizni ko'proq qiziqtiradi? Izohda yozing.",

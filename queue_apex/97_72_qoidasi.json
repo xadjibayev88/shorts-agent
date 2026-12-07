@@ -5,43 +5,53 @@
   "scenes": [
     {
       "text": "72 ni foiz stavkasiga bo'ling. Natija taxminan pul ikki baravar bo'ladigan yillar sonini beradi.",
-      "keywords": "calculator numbers notebook desk"
+      "keywords": "calculator numbers notebook desk",
+      "say": "72 ni foiz stavkasiga bo'ling. Natija taxminan pul ikki baravar bo'ladigan yillar sonini beradi."
     },
     {
       "text": "Masalan, yillik 6 foizda 72 ni 6 ga bo'lsak, 12 yil chiqadi.",
-      "keywords": "writing math on paper"
+      "keywords": "writing math on paper",
+      "say": "Masalan, yillik 6 foizda 72 ni 6 ga bo'lsak, 12 yil chiqadi."
     },
     {
       "text": "Aniq hisob 11,9 yilga yaqin, ya'ni farq juda kichik.",
-      "keywords": "calculator close up hand"
+      "keywords": "calculator close up hand",
+      "say": "Aniq hisob 11,9 yilga yaqin, ya'ni farq juda kichik."
     },
     {
       "text": "8 foizda 72 ni 8 ga bo'lsak, 9 yil chiqadi.",
-      "keywords": "calendar pages years passing"
+      "keywords": "calendar pages years passing",
+      "say": "8 foizda 72 ni 8 ga bo'lsak, 9 yil chiqadi."
     },
     {
       "text": "Bu qoida murakkab foizga, ya'ni foiz ustiga foiz yig'ilishiga asoslangan.",
-      "keywords": "growing coins stack time lapse"
+      "keywords": "growing coins stack time lapse",
+      "say": "Bu qoida murakkab foizga, ya'ni foiz ustiga foiz yig'ilishiga asoslangan."
     },
     {
       "text": "Italiyalik matematik Luka Pachioli 1494 yilgi kitobida bu qoidani keltirgan.",
-      "keywords": "old book manuscript renaissance"
+      "keywords": "old book manuscript renaissance",
+      "say": "Italiyalik matematik Luka Pacholi 1494 yilgi kitobida bu qoidani keltirgan."
     },
     {
       "text": "U taxminiy usul bo'lib, 6 dan 10 foizgacha eng aniq ishlaydi.",
-      "keywords": "chart graph paper pencil"
+      "keywords": "chart graph paper pencil",
+      "say": "U taxminiy usul bo'lib, 6 dan 10 foizgacha eng aniq ishlaydi."
     },
     {
       "text": "Stavka juda katta yoki juda kichik bo'lsa, farq kattalashadi.",
-      "keywords": "graph line rising screen"
+      "keywords": "graph line rising screen",
+      "say": "Stavka juda katta yoki juda kichik bo'lsa, farq kattalashadi."
     },
     {
       "text": "Bu faqat hisob usuli, moliyaviy maslahat emas.",
-      "keywords": "person thinking notebook calculation"
+      "keywords": "person thinking notebook calculation",
+      "say": "Bu faqat hisob usuli, moliyaviy maslahat emas."
     },
     {
       "text": "Vaqt va foiz birgalikda ishlaganda, sabr raqamda ko'rinadi.",
-      "keywords": "sunrise hourglass sand"
+      "keywords": "sunrise hourglass sand",
+      "say": "Vaqt va foiz birgalikda ishlaganda, sabr raqamda ko'rinadi."
     }
   ],
   "description": "72 qoidasi: 72 ni yillik foiz stavkasiga bo'lsangiz, pul taxminan necha yilda ikki baravar bo'lishini topasiz. 6 foizda taxminan 12 yil, 8 foizda 9 yil. Qoida taxminiy, 6 dan 10 foizgacha eng aniq. Bu hisob usuli, moliyaviy maslahat emas.\n\nSiz bu qoidani oldin bilarmidingiz? Izohda yozing.",

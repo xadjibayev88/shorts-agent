@@ -5,19 +5,23 @@
   "scenes": [
     {
       "text": "Katta kashalotning miyasi taxminan 8 kilogramm keladi.",
-      "keywords": "sperm whale underwater"
+      "keywords": "sperm whale underwater",
+      "say": "Katta kashalotning miyasi taxminan 8 kilogramm keladi."
     },
     {
       "text": "Odam miyasi esa taxminan 1,4 kilogramm.",
-      "keywords": "human brain model"
+      "keywords": "human brain model",
+      "say": "Odam miyasi esa taxminan 1,4 kilogramm."
     },
     {
       "text": "Bu bizga ma'lum barcha hayvonlar orasidagi eng katta miya.",
-      "keywords": "whale swimming deep ocean"
+      "keywords": "whale swimming deep ocean",
+      "say": "Bu bizga ma'lum barcha hayvonlar orasidagi eng katta miya."
     },
     {
       "text": "Kashalot ovqat izlab 2000 metrgacha chuqurlikka sho'ng'iy oladi.",
-      "keywords": "deep ocean dark blue"
+      "keywords": "deep ocean dark blue",
+      "say": "Kashalot ovqat izlab 2000 metrgacha chuqurlikka sho'ng'iy oladi."
     }
   ],
   "description": "Katta kashalotning miyasi taxminan 8 kilogramm keladi. Odam miyasi esa taxminan 1,4 kilogramm. Bu bizga ma'lum barcha hayvonlar orasidagi eng katta miya. Kashalot ovqat izlab 2000 metrgacha chuqurlikka sho'ng'iy oladi.\n\nOkean tubidagi qaysi hayvon haqida eshitishni xohlaysiz? Izohda yozing.",

@@ -5,19 +5,23 @@
   "scenes": [
     {
       "text": "Venera o'z o'qi atrofida 243 Yer kunida bir marta aylanadi.",
-      "keywords": "venus planet space"
+      "keywords": "venus planet space",
+      "say": "Venera o'z o'qi atrofida 243 Yer kunida bir marta aylanadi."
     },
     {
       "text": "Quyosh atrofini esa 225 kunda aylanib chiqadi.",
-      "keywords": "solar system orbit animation"
+      "keywords": "solar system orbit animation",
+      "say": "Quyosh atrofini esa 225 kunda aylanib chiqadi."
     },
     {
       "text": "Demak, u yerda bir aylanish bir yildan uzunroq davom etadi.",
-      "keywords": "planet rotating slowly"
+      "keywords": "planet rotating slowly",
+      "say": "Demak, u yerda bir aylanish bir yildan uzunroq davom etadi."
     },
     {
       "text": "Venera ko'pchilik sayyoralarga teskari tomonga aylanadi.",
-      "keywords": "sun rising space planet"
+      "keywords": "sun rising space planet",
+      "say": "Venera ko'pchilik sayyoralarga teskari tomonga aylanadi."
     }
   ],
   "description": "Venera o'z o'qi atrofida 243 Yer kunida bir marta aylanadi. Quyosh atrofini esa 225 kunda aylanib chiqadi. Shuning uchun u yerda bir aylanish bir yildan uzunroq. Venera ko'pchilik sayyoralarga teskari tomonga aylanadi.\n\nQaysi sayyora haqida bilishni xohlaysiz? Izohda yozing.",

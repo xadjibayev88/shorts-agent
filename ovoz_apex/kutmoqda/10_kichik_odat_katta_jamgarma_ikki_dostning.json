@@ -5,43 +5,53 @@
   "scenes": [
     {
       "text": "Ikki do'st, bir xil ish sharoiti.",
-      "keywords": "split screen office contrast"
+      "keywords": "split screen office contrast",
+      "say": "Ikki do'st, bir xil ish sharoiti."
     },
     {
       "text": "Ali har kuni kofe o'rniga uyda choy ichadi.",
-      "keywords": "woman making tea home"
+      "keywords": "woman making tea home",
+      "say": "Ali har kuni kofe o'rniga uyda choy ichadi."
     },
     {
       "text": "Rustam har kuni qahva sotib oladi, narxi o'n ming so'm.",
-      "keywords": "man buying coffee cafe"
+      "keywords": "man buying coffee cafe",
+      "say": "Rustam har kuni qahva sotib oladi, narxi o'n ming so'm."
     },
     {
       "text": "Kofe narxi bir oyda 300 ming so'mga yetadi.",
-      "keywords": "coffee price monthly chart"
+      "keywords": "coffee price monthly chart",
+      "say": "Kofe narxi bir oyda 300 ming so'mga yetadi."
     },
     {
       "text": "Ali esa o'sha pulni kichik jamg'armaga qo'shadi.",
-      "keywords": "hands putting coins jar"
+      "keywords": "hands putting coins jar",
+      "say": "Ali esa o'sha pulni kichik jamg'armaga qo'shadi."
     },
     {
       "text": "Bir oyda u 300 ming so'mni jamlaydi.",
-      "keywords": "calendar pages flipping fast"
+      "keywords": "calendar pages flipping fast",
+      "say": "Bir oyda u 300 ming so'mni jamlaydi."
     },
     {
       "text": "Yiliga bu 3,6 million so'm bo'ladi.",
-      "keywords": "growing stack of banknotes"
+      "keywords": "growing stack of banknotes",
+      "say": "Yiliga bu 3,6 million so'm bo'ladi."
     },
     {
       "text": "Kichik odat katta farq yaratadi.",
-      "keywords": "seedling growing time lapse"
+      "keywords": "seedling growing time lapse",
+      "say": "Kichik odat katta farq yaratadi."
     },
     {
       "text": "Bugun choy tayyorlab, bir kofe pulini jamg'armaga qo'ying.",
-      "keywords": "pouring tea kitchen closeup"
+      "keywords": "pouring tea kitchen closeup",
+      "say": "Bugun choy tayyorlab, bir kofe pulini jamg'armaga qo'ying."
     },
     {
       "text": "Siz qaysi yo'lni tanlaysiz: choy yoki qahva? Javob bitta so'z.",
-      "keywords": "fork road decision silhouette"
+      "keywords": "fork road decision silhouette",
+      "say": "Siz qaysi yo'lni tanlaysiz: choy yoki qahva? Javob bitta so'z."
     }
   ],
   "description": "Bu video ikki odamning oddiy ichimlik tanlovi qanday katta moliyaviy farqga olib kelishini ko'rsatadi. Kichik odatni bugun sinab ko'ring va natijani his eting. Har bir sahna real statistik ma'lumotlarga asoslangan.\n\nManba: Uzbekistan State Statistics Committee, 2023, average coffee price",

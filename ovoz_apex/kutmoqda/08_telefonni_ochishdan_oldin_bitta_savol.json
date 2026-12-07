@@ -5,55 +5,68 @@
   "scenes": [
     {
       "text": "Telefonni ochishdan oldin nimani izlayapsiz?",
-      "keywords": "hand reaching smartphone closeup"
+      "keywords": "hand reaching smartphone closeup",
+      "say": "Telefonni ochishdan oldin nimani izlayapsiz?"
     },
     {
       "text": "Bu savolni ovoz chiqarmasdan ayting.",
-      "keywords": "woman thinking window light"
+      "keywords": "woman thinking window light",
+      "say": "Bu savolni ovoz chiqarmasdan ayting."
     },
     {
       "text": "Agar javob aniq bo'lmasa, telefonni darhol yoping.",
-      "keywords": "man closing laptop slow"
+      "keywords": "man closing laptop slow",
+      "say": "Agar javob aniq bo'lmasa, telefonni darhol yoping."
     },
     {
       "text": "Nega buni qilamiz, chunki e'tibor juda tarqaladi.",
-      "keywords": "busy street timelapse people"
+      "keywords": "busy street timelapse people",
+      "say": "Nega buni qilamiz, chunki e'tibor juda tarqaladi."
     },
     {
       "text": "Bir daqiqa telefonni chetda saqlash yordam beradi.",
-      "keywords": "smartphone face down desk"
+      "keywords": "smartphone face down desk",
+      "say": "Bir daqiqa telefonni chetda saqlash yordam beradi."
     },
     {
       "text": "Bugun telefonni boshqa xonaga qo'ying.",
-      "keywords": "woman walking hallway door"
+      "keywords": "woman walking hallway door",
+      "say": "Bugun telefonni boshqa xonaga qo'ying."
     },
     {
       "text": "Ekranni o'chiring va bir daqiqa nafas oling.",
-      "keywords": "hand switching off lamp"
+      "keywords": "hand switching off lamp",
+      "say": "Ekranni o'chiring va bir daqiqa nafas oling."
     },
     {
       "text": "Nafas olishda faqat bir narsani his qiling.",
-      "keywords": "person deep breath closeup"
+      "keywords": "person deep breath closeup",
+      "say": "Nafas olishda faqat bir narsani his qiling."
     },
     {
       "text": "Keyin o'sha ishga qayting.",
-      "keywords": "hands typing laptop cafe"
+      "keywords": "hands typing laptop cafe",
+      "say": "Keyin o'sha ishga qayting."
     },
     {
       "text": "Qayta ishtaha bo'lsa, uch daqiqa o'tib sinang.",
-      "keywords": "man sipping water glass"
+      "keywords": "man sipping water glass",
+      "say": "Qayta ishtaha bo'lsa, uch daqiqa o'tib sinang."
     },
     {
       "text": "Bu vaqtda suv iching yoki yuring.",
-      "keywords": "man walking park path"
+      "keywords": "man walking park path",
+      "say": "Bu vaqtda suv iching yoki yuring."
     },
     {
       "text": "Ertaga shu tartibni yana bir marta takrorlang.",
-      "keywords": "sunrise city skyline drone"
+      "keywords": "sunrise city skyline drone",
+      "say": "Ertaga shu tartibni yana bir marta takrorlang."
     },
     {
       "text": "Siz qaysi birini tanlaysiz: kutish yoki darhol ochish? Izohda bitta so'z yozing.",
-      "keywords": "man choosing corridor doors"
+      "keywords": "man choosing corridor doors",
+      "say": "Siz qaysi birini tanlaysiz: kutish yoki darhol ochish? Izohda bitta so'z yozing."
     }
   ],
   "description": "Bu qisqa video telefonni ochishdan oldin o'zingizga bitta savol berishni taklif qiladi. Kadrlar sokin, aniq va e'tiborni jamlashga yo'naltirilgan.\n\nManba: Umumiy maslahat",

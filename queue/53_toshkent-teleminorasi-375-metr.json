@@ -5,19 +5,23 @@
   "scenes": [
     {
       "text": "Toshkent teleminorasining balandligi 375 metr.",
-      "keywords": "tashkent tv tower"
+      "keywords": "tashkent tv tower",
+      "say": "Toshkent teleminorasining balandligi 375 metr."
     },
     {
       "text": "Uni qurish 1978 yilda boshlangan.",
-      "keywords": "tower construction crane"
+      "keywords": "tower construction crane",
+      "say": "Uni qurish 1978 yilda boshlangan."
     },
     {
       "text": "Minora 1985 yilda ishga tushgan.",
-      "keywords": "tashkent city skyline"
+      "keywords": "tashkent city skyline",
+      "say": "Minora 1985 yilda ishga tushgan."
     },
     {
       "text": "Bugun ham u Markaziy Osiyodagi eng baland minora hisoblanadi.",
-      "keywords": "tall tower night lights"
+      "keywords": "tall tower night lights",
+      "say": "Bugun ham u Markaziy Osiyodagi eng baland minora hisoblanadi."
     }
   ],
   "description": "Toshkent teleminorasining balandligi 375 metr. Uni qurish 1978 yilda boshlangan va minora 1985 yilda ishga tushgan. U Markaziy Osiyodagi eng baland minora hisoblanadi.\n\nSiz minoraga chiqib ko'rganmisiz? Izohda yozing.",

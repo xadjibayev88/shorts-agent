@@ -5,43 +5,53 @@
   "scenes": [
     {
       "text": "1900 yilda Fransiyada 35 ming nusxa bepul kitobcha tarqatildi.",
-      "keywords": "old book vintage paris"
+      "keywords": "old book vintage paris",
+      "say": "1900 yilda Fransiyada 35 ming nusxa bepul kitobcha tarqatildi."
     },
     {
       "text": "Uni shina ishlab chiqaradigan aka-uka Andre va Eduard Mishlen chiqargan.",
-      "keywords": "vintage tire factory"
+      "keywords": "vintage tire factory",
+      "say": "Uni shina ishlab chiqaradigan aka-uka Andre va Eduar Mishlen chiqargan."
     },
     {
       "text": "O'shanda Fransiya yo'llarida 3 mingga yetmaydigan avtomobil bor edi.",
-      "keywords": "antique car old road"
+      "keywords": "antique car old road",
+      "say": "O'shanda Fransiya yo'llarida 3 mingga yetmaydigan avtomobil bor edi."
     },
     {
       "text": "Kitobchada xaritalar, shina almashtirish yo'riqnomasi, mehmonxonalar va yoqilg'i quyish joylari bor edi.",
-      "keywords": "old road map travel"
+      "keywords": "old road map travel",
+      "say": "Kitobchada xaritalar, shina almashtirish yo'riqnomasi, mehmonxonalar va yoqilg'i quyish joylari bor edi."
     },
     {
       "text": "Hisob oddiy edi: odamlar ko'proq yo'l yursa, ko'proq shina sotib oladi.",
-      "keywords": "vintage car driving countryside"
+      "keywords": "vintage car driving countryside",
+      "say": "Hisob oddiy edi: odamlar ko'proq yo'l yursa, ko'proq shina sotib oladi."
     },
     {
       "text": "1920 yilda aka-uka kitobchani 7 frankdan sota boshlashdi.",
-      "keywords": "old bookshop shelf"
+      "keywords": "old bookshop shelf",
+      "say": "1920 yilda aka-uka kitobchani 7 frankdan sota boshlashdi."
     },
     {
       "text": "Ichiga restoranlar ham toifalar bo'yicha kiritildi.",
-      "keywords": "restaurant street"
+      "keywords": "restaurant street",
+      "say": "Ichiga restoranlar ham toifalar bo'yicha kiritildi."
     },
     {
       "text": "1926 yilda gid yaxshi restoranlarga yulduz bera boshladi.",
-      "keywords": "chef plating fine dining"
+      "keywords": "chef plating fine dining",
+      "say": "1926 yilda gid yaxshi restoranlarga yulduz bera boshladi."
     },
     {
       "text": "1931 yilda uch yulduzli tizim paydo bo'ldi. U bugun ham ishlatiladi.",
-      "keywords": "restaurant kitchen chefs"
+      "keywords": "restaurant kitchen chefs",
+      "say": "1931 yilda uch yulduzli tizim paydo bo'ldi. U bugun ham ishlatiladi."
     },
     {
       "text": "Shina sotish uchun qilingan bepul kitobcha eng nufuzli restoran mukofotlaridan biriga aylandi.",
-      "keywords": "elegant restaurant table"
+      "keywords": "elegant restaurant table",
+      "say": "Shina sotish uchun qilingan bepul kitobcha eng nufuzli restoran mukofotlaridan biriga aylandi."
     }
   ],
   "description": "1900 yilda aka-uka Andre va Eduard Mishlen haydovchilar uchun bepul gid chiqarishgan: 35 ming nusxa, xaritalar, shina almashtirish yo'riqnomasi, mehmonxonalar va yoqilg'i quyish joylari. O'shanda Fransiyada 3 mingga yetmaydigan avtomobil bor edi. 1920 yilda gid pullik bo'lgan va restoranlar toifalar bo'yicha kiritilgan, 1926 yilda yulduzlar, 1931 yilda uch yulduzli tizim paydo bo'lgan.\n\nSizningcha, kichik yordam qachon katta brendga aylanadi? Izohda yozing.",

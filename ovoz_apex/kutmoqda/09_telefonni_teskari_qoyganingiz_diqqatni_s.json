@@ -5,43 +5,53 @@
   "scenes": [
     {
       "text": "Telefonni teskari qo'yish diqqatni saqlamaydi.",
-      "keywords": "phone face down"
+      "keywords": "phone face down",
+      "say": "Telefonni teskari qo'yish diqqatni saqlamaydi."
     },
     {
       "text": "Ko'pchilik telefonni yuzini pastga qilib yoniga qo'yadi. Ko'rinmasa, xavotir yo'q, deb o'ylaydi.",
-      "keywords": "woman phone beside laptop"
+      "keywords": "woman phone beside laptop",
+      "say": "Ko'pchilik telefonni yuzini pastga qilib yoniga qo'yadi. Ko'rinmasa, xavotir yo'q, deb o'ylaydi."
     },
     {
       "text": "Xato shu yerda: uzoq emas, qo'l yetadigan joyda turibdi.",
-      "keywords": "hand reaching phone table"
+      "keywords": "hand reaching phone table",
+      "say": "Xato shu yerda: uzoq emas, qo'l yetadigan joyda turibdi."
     },
     {
       "text": "Kaliforniya universiteti professori Gloria Mark buni o'lchagan. Ustdan uzilishdan keyin asosiy ishga qaytish o'rtacha yigirma uch daqiqa ketadi.",
-      "keywords": "professor university classroom"
+      "keywords": "professor university classroom",
+      "say": "Kaliforniya universiteti professori Gloriya Mark buni o'lchagan. Ustdan uzilishdan keyin asosiy ishga qaytish o'rtacha yigirma uch daqiqa ketadi."
     },
     {
       "text": "Shuning uchun bitta qarash bir daqiqalik emas, chorak soatlik to'lov.",
-      "keywords": "clock ticking close up"
+      "keywords": "clock ticking close up",
+      "say": "Shuning uchun bitta qarash bir daqiqalik emas, chorak soatlik to'lov."
     },
     {
       "text": "To'g'ri yo'l oddiy: telefonni boshqa xonaga qo'ying. Masofa ishonchdan kuchliroq.",
-      "keywords": "phone charging hallway shelf"
+      "keywords": "phone charging hallway shelf",
+      "say": "To'g'ri yo'l oddiy: telefonni boshqa xonaga qo'ying. Masofa ishonchdan kuchliroq."
     },
     {
       "text": "Misol: bugun bir yarim soatlik ish tanlang, telefon boshqa xonada, eshik yopiq.",
-      "keywords": "focused man home office"
+      "keywords": "focused man home office",
+      "say": "Misol: bugun bir yarim soatlik ish tanlang, telefon boshqa xonada, eshik yopiq."
     },
     {
       "text": "Vaqt tugagach qo'lingiz necha marta unga tortilganini eslang.",
-      "keywords": "notebook window light"
+      "keywords": "notebook window light",
+      "say": "Vaqt tugagach qo'lingiz necha marta unga tortilganini eslang."
     },
     {
       "text": "Diqqat sizning eng qimmat resursingiz, uni bo'laklab tarqatmang.",
-      "keywords": "city crowd time lapse"
+      "keywords": "city crowd time lapse",
+      "say": "Diqqat sizning eng qimmat resursingiz, uni bo'laklab tarqatmang."
     },
     {
       "text": "Siz qaysi birini tanlaysiz: ishonch yoki masofa? Izohda bitta so'z yozing.",
-      "keywords": "crossroads drone sunrise"
+      "keywords": "crossroads drone sunrise",
+      "say": "Siz qaysi birini tanlaysiz: ishonch yoki masofa? Izohda bitta so'z yozing."
     }
   ],
   "description": "Telefonni yuzini pastga qilib yoniga qo'yish ko'rinishdagi intizom aslida diqqatni bo'laklarga bo'lib tashlaydi. Professori Gloria Markning o'lchoviga ko'ra, uzilishdan keyin ishga to'liq qaytish o'rtacha yigirma uch daqiqa ketadi. Yechim murakkab emas: telefonni qo'l yetmaydigan xonaga qo'yib, bir yarim soatlik toza blok bilan ishlash.\n\nManba: Gloria Mark, professor, University of California, Irvine — Attention Span kitobi (2023)",
