@@ -987,6 +987,27 @@
       "video_id": "rAtz72NoVJE",
       "instagram_id": null,
       "words": 58
+    },
+    {
+      "date": "2026-12-07T16:26:54+00:00",
+      "title": "860 volt tok chiqaradigan baliq qayerda yashaydi?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "cool",
+        "transition": "hblur",
+        "caption": "lower_fade",
+        "hook": "top_slide",
+        "bar": "bottom",
+        "sound": "whoosh",
+        "entrance": "blur",
+        "texture": "grain_leak",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "dUrByfKKe8w",
+      "instagram_id": null,
+      "words": 45
     }
   ],
   "used_pexels_ids": [
@@ -1373,23 +1394,16 @@
     "pb203196",
     "pb207978",
     "pb220444",
-    "pb53906"
+    "pb53906",
+    "pb190183",
+    "pb219676",
+    "pb267371",
+    "pb3522",
+    "pb81241"
   ],
   "genre_index": 4,
   "looks": [
     {
-      "grade": "vivid",
-      "transition": "zoomin",
-      "caption": "middle_rise",
-      "hook": "outline_big",
-      "bar": "thin",
-      "sound": "whoosh_hit",
-      "entrance": "blur",
-      "texture": "grain_leak",
-      "emphasis": "spring",
-      "ending": "none"
-    },
-    {
       "grade": "warm",
       "transition": "smoothleft",
       "caption": "center_pop",
@@ -1856,6 +1870,18 @@
       "texture": "leak",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "cool",
+      "transition": "hblur",
+      "caption": "lower_fade",
+      "hook": "top_slide",
+      "bar": "bottom",
+      "sound": "whoosh",
+      "entrance": "blur",
+      "texture": "grain_leak",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
