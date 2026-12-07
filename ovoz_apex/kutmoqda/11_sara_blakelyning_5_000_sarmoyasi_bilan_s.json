@@ -1,0 +1,75 @@
+{
+  "title": "Sara Blakelyning $5 000 sarmoyasi bilan Spanx muvaffaqiyati",
+  "hook": "KICHIK BOSHQARISH",
+  "thumbnail_text": "PROTOTIP SIR",
+  "scenes": [
+    {
+      "text": "Nega ba'zi $5 000 sarmoyali startaplar milliardga yetadi?",
+      "keywords": "young entrepreneur question"
+    },
+    {
+      "text": "Sara Blakely 2000‑yilda $5 000 qarz olgan holda Spanxni uyda yaratdi.",
+      "keywords": "woman startup garage"
+    },
+    {
+      "text": "Uning birinchi prototipi oddiy po‘shta matosidan tayyorlandi va bir hafta ichida tayyor bo‘ldi.",
+      "keywords": "prototype design fast"
+    },
+    {
+      "text": "Neiman Marcus savdo menejeri bu prototipni ko‘rib, birinchi buyurtma sifatida besh ming juftlikni tasdiqladi.",
+      "keywords": "buyer order meeting"
+    },
+    {
+      "text": "Birinchi yil ichida Spanx $1 million daromadga yetdi, bu kichik sarmoyaning katta natijasi edi.",
+      "keywords": "revenue growth chart"
+    },
+    {
+      "text": "Bu misol shuni ko‘rsatadi: aniq muammo, tez prototip, mijozga yo‘naltirilgan test – muvaffaqiyat kaliti.",
+      "keywords": "success key concept"
+    },
+    {
+      "text": "Bugun 10 daqiqa ajrating: bir kichik muammo aniqlang, qog‘ozda chizib, oddiy materialdan prototip yarating.",
+      "keywords": "paper sketch idea"
+    },
+    {
+      "text": "Prototipni bir do‘stingizga ko‘rsating, ularning fikrini yozib oling – bu birinchi bozor tekshiruvi.",
+      "keywords": "feedback conversation"
+    },
+    {
+      "text": "Ushbu oddiy qadam sizga bozorni tushunishga va birinchi savdoni boshlashga yordam beradi.",
+      "keywords": "market validation step"
+    },
+    {
+      "text": "Siz qaysi yo‘nalishni tanlaysiz: prototip yaratish yoki rejalashtirish? Bitta so‘z yozing.",
+      "keywords": "choice decision poll"
+    }
+  ],
+  "description": "Sara Blakelyning $5 000 sarmoyasi bilan Spanxni qanday yaratganini ko‘rib, kichik sarmoya, tez prototip va mijozga yo‘naltirilgan testning kuchini o‘rganasiz. Bugun o‘zingiz ham oddiy prototip bilan bozorni sinab ko‘ring.\n\nManba: Business Insider, \"How Sara Blakely Built Spanx From a $5,000 Investment\", 2019",
+  "source": "Business Insider, \"How Sara Blakely Built Spanx From a $5,000 Investment\", 2019",
+  "tags": [
+    "Sara Blakely",
+    "Spanx",
+    "startap",
+    "sarmoya",
+    "prototip",
+    "biznes",
+    "motivatsiya",
+    "entrepreneurship",
+    "startup",
+    "success",
+    "innovation",
+    "uzbek"
+  ],
+  "hashtags": [
+    "#SaraBlakely",
+    "#Spanx",
+    "#Startap",
+    "#Muvaffaqiyat",
+    "#Biznes"
+  ],
+  "word_count": 133,
+  "verified_by": "mistral/ministral-14b-2512, ovh/Meta-Llama-3_3-70B-Instruct",
+  "genre": "mashhur tadbirkorning haqiqiy hayotidan bitta saboq",
+  "format": "SAVOL-JAVOB",
+  "model": "groq/openai/gpt-oss-120b"
+}

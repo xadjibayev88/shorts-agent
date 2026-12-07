@@ -2155,6 +2155,27 @@
       "video_id": "hrVVV9U0ZCs",
       "instagram_id": null,
       "words": 67
+    },
+    {
+      "date": "2026-12-07T14:26:21+00:00",
+      "title": "Telefonni ochishdan oldin bitta savol",
+      "genre": "diqqatni jamlash va telefon qaramligidan qutulish",
+      "format": "SAVOL-JAVOB",
+      "look": {
+        "grade": "warm",
+        "transition": "fade",
+        "caption": "lower_fade",
+        "hook": "top_slide",
+        "bar": "top",
+        "sound": "whoosh_hit",
+        "entrance": "punch",
+        "texture": "grain",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "Q-7KY72VSZk",
+      "instagram_id": null,
+      "words": 86
     }
   ],
   "used_pexels_ids": [
@@ -2830,22 +2851,23 @@
     "pb277067",
     "pb61702",
     "pb62216",
-    "pb9219"
+    "pb9219",
+    "pb11186",
+    "pb202134",
+    "pb202743",
+    "pb21557",
+    "pb26774",
+    "pb27794",
+    "pb302098",
+    "pb31822",
+    "pb335740",
+    "pb3681",
+    "pb73531",
+    "pb751",
+    "pb83866"
   ],
-  "genre_index": 1,
+  "genre_index": 2,
   "looks": [
-    {
-      "grade": "cool",
-      "transition": "cut",
-      "caption": "center_pop",
-      "hook": "top_slide",
-      "bar": "thin",
-      "sound": "whoosh",
-      "entrance": "blur",
-      "texture": "breathe",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "film",
       "transition": "radial",
@@ -3313,6 +3335,18 @@
       "texture": "leak",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "warm",
+      "transition": "fade",
+      "caption": "lower_fade",
+      "hook": "top_slide",
+      "bar": "top",
+      "sound": "whoosh_hit",
+      "entrance": "punch",
+      "texture": "grain",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }
