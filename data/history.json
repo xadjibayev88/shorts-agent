@@ -1008,6 +1008,27 @@
       "video_id": "dUrByfKKe8w",
       "instagram_id": null,
       "words": 45
+    },
+    {
+      "date": "2026-12-08T16:04:58+00:00",
+      "title": "Markaziy Osiyodagi eng baland teleminora qayerda?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "moody",
+        "transition": "slideup",
+        "caption": "center_pop",
+        "hook": "middle_zoom",
+        "bar": "none",
+        "sound": "whoosh_hit",
+        "entrance": "flash",
+        "texture": "grain",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "BlG6x4Hb5ys",
+      "instagram_id": null,
+      "words": 24
     }
   ],
   "used_pexels_ids": [
@@ -1399,23 +1420,15 @@
     "pb219676",
     "pb267371",
     "pb3522",
-    "pb81241"
+    "pb81241",
+    "pb19627",
+    "pb19657",
+    "pb200933",
+    "pb238465"
   ],
   "genre_index": 4,
   "looks": [
     {
-      "grade": "warm",
-      "transition": "smoothleft",
-      "caption": "center_pop",
-      "hook": "middle_zoom",
-      "bar": "top",
-      "sound": "whoosh",
-      "entrance": "punch",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
-    {
       "grade": "moody",
       "transition": "hblur",
       "caption": "upper_bounce",
@@ -1882,6 +1895,18 @@
       "texture": "grain_leak",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "moody",
+      "transition": "slideup",
+      "caption": "center_pop",
+      "hook": "middle_zoom",
+      "bar": "none",
+      "sound": "whoosh_hit",
+      "entrance": "flash",
+      "texture": "grain",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
