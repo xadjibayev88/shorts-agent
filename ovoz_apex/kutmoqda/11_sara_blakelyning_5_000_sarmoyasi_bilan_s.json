@@ -5,43 +5,53 @@
   "scenes": [
     {
       "text": "Nega ba'zi $5 000 sarmoyali startaplar milliardga yetadi?",
-      "keywords": "young entrepreneur question"
+      "keywords": "young entrepreneur question",
+      "say": "Nega ba'zi besh ming dollar sarmoyali startaplar milliardga yetadi?"
     },
     {
       "text": "Sara Blakely 2000‑yilda $5 000 qarz olgan holda Spanxni uyda yaratdi.",
-      "keywords": "woman startup garage"
+      "keywords": "woman startup garage",
+      "say": "Sara Bleykli 2000 yilda besh ming dollar qarz olgan holda Spenksni uyda yaratdi."
     },
     {
       "text": "Uning birinchi prototipi oddiy po‘shta matosidan tayyorlandi va bir hafta ichida tayyor bo‘ldi.",
-      "keywords": "prototype design fast"
+      "keywords": "prototype design fast",
+      "say": "Uning birinchi prototipi oddiy po'shta matosidan tayyorlandi va bir hafta ichida tayyor bo'ldi."
     },
     {
       "text": "Neiman Marcus savdo menejeri bu prototipni ko‘rib, birinchi buyurtma sifatida besh ming juftlikni tasdiqladi.",
-      "keywords": "buyer order meeting"
+      "keywords": "buyer order meeting",
+      "say": "Neyman Markus savdo menejeri bu prototipni ko'rib, birinchi buyurtma sifatida besh ming juftlikni tasdiqladi."
     },
     {
       "text": "Birinchi yil ichida Spanx $1 million daromadga yetdi, bu kichik sarmoyaning katta natijasi edi.",
-      "keywords": "revenue growth chart"
+      "keywords": "revenue growth chart",
+      "say": "Birinchi yil ichida Spenks 1 million dollar daromadga yetdi, bu kichik sarmoyaning katta natijasi edi."
     },
     {
       "text": "Bu misol shuni ko‘rsatadi: aniq muammo, tez prototip, mijozga yo‘naltirilgan test – muvaffaqiyat kaliti.",
-      "keywords": "success key concept"
+      "keywords": "success key concept",
+      "say": "Bu misol shuni ko'rsatadi: aniq muammo, tez prototip, mijozga yo'naltirilgan test – muvaffaqiyat kaliti."
     },
     {
       "text": "Bugun 10 daqiqa ajrating: bir kichik muammo aniqlang, qog‘ozda chizib, oddiy materialdan prototip yarating.",
-      "keywords": "paper sketch idea"
+      "keywords": "paper sketch idea",
+      "say": "Bugun 10 daqiqa ajrating: bir kichik muammo aniqlang, qog'ozda chizib, oddiy materialdan prototip yarating."
     },
     {
       "text": "Prototipni bir do‘stingizga ko‘rsating, ularning fikrini yozib oling – bu birinchi bozor tekshiruvi.",
-      "keywords": "feedback conversation"
+      "keywords": "feedback conversation",
+      "say": "Prototipni bir do'stingizga ko'rsating, ularning fikrini yozib oling – bu birinchi bozor tekshiruvi."
     },
     {
       "text": "Ushbu oddiy qadam sizga bozorni tushunishga va birinchi savdoni boshlashga yordam beradi.",
-      "keywords": "market validation step"
+      "keywords": "market validation step",
+      "say": "Ushbu oddiy qadam sizga bozorni tushunishga va birinchi savdoni boshlashga yordam beradi."
     },
     {
       "text": "Siz qaysi yo‘nalishni tanlaysiz: prototip yaratish yoki rejalashtirish? Bitta so‘z yozing.",
-      "keywords": "choice decision poll"
+      "keywords": "choice decision poll",
+      "say": "Siz qaysi yo'nalishni tanlaysiz: prototip yaratish yoki rejalashtirish? Bitta so'z yozing."
     }
   ],
   "description": "Sara Blakelyning $5 000 sarmoyasi bilan Spanxni qanday yaratganini ko‘rib, kichik sarmoya, tez prototip va mijozga yo‘naltirilgan testning kuchini o‘rganasiz. Bugun o‘zingiz ham oddiy prototip bilan bozorni sinab ko‘ring.\n\nManba: Business Insider, \"How Sara Blakely Built Spanx From a $5,000 Investment\", 2019",
