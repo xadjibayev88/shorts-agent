@@ -2176,6 +2176,27 @@
       "video_id": "Q-7KY72VSZk",
       "instagram_id": null,
       "words": 86
+    },
+    {
+      "date": "2026-12-08T15:07:25+00:00",
+      "title": "Telefonni teskari qo'yganingiz diqqatni saqlamaydi",
+      "genre": "diqqatni jamlash va telefon qaramligidan qutulish",
+      "format": "XATO VA SABOQ",
+      "look": {
+        "grade": "film",
+        "transition": "smoothleft",
+        "caption": "lower_fade",
+        "hook": "middle_zoom",
+        "bar": "bottom",
+        "sound": "whoosh_riser",
+        "entrance": "flash",
+        "texture": "leak",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "FF7tP4vdWAw",
+      "instagram_id": null,
+      "words": 103
     }
   ],
   "used_pexels_ids": [
@@ -2864,22 +2885,20 @@
     "pb3681",
     "pb73531",
     "pb751",
-    "pb83866"
+    "pb83866",
+    "pb14394",
+    "pb174003",
+    "pb179458",
+    "pb187050",
+    "pb22515",
+    "pb23848",
+    "pb34592",
+    "pb37006",
+    "pb536",
+    "pb8501"
   ],
   "genre_index": 2,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "radial",
-      "caption": "upper_bounce",
-      "hook": "black_box",
-      "bar": "none",
-      "sound": "whoosh_riser",
-      "entrance": "flash",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "teal_orange",
       "transition": "dissolve",
@@ -3347,6 +3366,18 @@
       "texture": "grain",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "film",
+      "transition": "smoothleft",
+      "caption": "lower_fade",
+      "hook": "middle_zoom",
+      "bar": "bottom",
+      "sound": "whoosh_riser",
+      "entrance": "flash",
+      "texture": "leak",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
