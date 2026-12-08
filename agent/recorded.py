@@ -6,7 +6,7 @@ Ish tartibi:
   2. Egasi .txt dagi matnni telefonda o'qib yozadi va faylni o'sha papkaga `NN.m4a` (yoki `NN_nom.m4a`,
      mp3/ogg/opus/wav/aac/webm ham bo'ladi) nomi bilan yuklaydi.
   3. Kunlik ishga tushishda ovozi tayyor birinchi ssenariy olinadi: ovoz tozalanadi (shovqin, balandlik,
-     uzun pauzalar), so'z vaqtlari GigaAM bilan ovozning o'zidan olinadi, video yig'iladi va joylanadi.
+     uzun pauzalar), so'z vaqtlari Whisper bilan ovozning o'zidan olinadi, video yig'iladi va joylanadi.
      Ovoz yo'q bo'lsa hech narsa joylanmaydi (kompyuter ovoziga qaytilmaydi).
 """
 import difflib
@@ -134,10 +134,20 @@ def _norm(w: str) -> str:
 
 
 def _whisper_words(audio: Path, prompt: str) -> list[tuple[str, float, float]]:
-    """Ovozdagi so'zlar va vaqtlari: GigaAM (yo'q bo'lsa Whisper) — agent/asr.py."""
-    from .asr import words
+    from faster_whisper import WhisperModel  # ixtiyoriy kutubxona: yo'q bo'lsa ImportError
 
-    return [(_norm(w), s, e) for w, s, e in words(audio, prompt) if _norm(w)]
+    import subprocess
+
+    import numpy as np
+
+    # Ovozni o'zimiz ffmpeg bilan 16 kHz ga o'giramiz: faster-whisper ichidagi PyAV yangi versiyalarda buziladi
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(audio), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout
+    pcm = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
+    model = WhisperModel(os.environ.get("WHISPER_MODEL", "small"), device="cpu", compute_type="int8")
+    segs, _ = model.transcribe(pcm, language="uz", word_timestamps=True,
+                               initial_prompt=prompt[:400], vad_filter=False)
+    return [(_norm(w.word), w.start, w.end) for s in segs for w in (s.words or []) if _norm(w.word)]
 
 
 def _fill(toks: list[str], times: list, dur: float) -> list[dict]:
@@ -170,7 +180,7 @@ def align(text: str, audio: Path, dur: float) -> list[dict]:
     try:
         heard = _whisper_words(audio, text)
     except Exception as e:  # noqa: BLE001 — Whisper bo'lmasa ham video chiqsin
-        log.warning("ASR ishlamadi (%s) — so'z vaqtlari taxminiy", e)
+        log.warning("Whisper ishlamadi (%s) — so'z vaqtlari taxminiy", e)
         return _weighted_words(text, dur)
     sm = difflib.SequenceMatcher(None, [_norm(t) for t in toks], [h[0] for h in heard], autojunk=False)
     times = [None] * len(toks)
@@ -179,7 +189,7 @@ def align(text: str, audio: Path, dur: float) -> list[dict]:
             _, s, e = heard[blk.b + k]
             times[blk.a + k] = (s, e)
     hit = sum(t is not None for t in times)
-    log.info("ASR: %d so'z eshitildi, ssenariyning %d/%d so'zi moslandi", len(heard), hit, len(toks))
+    log.info("Whisper: %d so'z eshitildi, ssenariyning %d/%d so'zi moslandi", len(heard), hit, len(toks))
     if hit < max(3, len(toks) * 0.25):
         if heard:  # matn yozuvdan farq qiladi: hech bo'lmasa nutq boshlanish/tugashini olamiz
             return [{**w, "start": heard[0][1] + w["start"] * (heard[-1][2] - heard[0][1]) / dur,

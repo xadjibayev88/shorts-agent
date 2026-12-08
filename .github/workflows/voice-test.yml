@@ -20,16 +20,11 @@ jobs:
           cache: pip
       - name: ffmpeg
         run: command -v ffmpeg || (timeout 180 sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg)
-      - run: pip install -r requirements.txt pytest
+      - run: pip install -r requirements.txt faster-whisper pytest
       - uses: actions/cache@v4
         with:
-          path: ~/.cache/gigaam
-          key: gigaam-multilingual-v2-rnnt
-      - name: GigaAM
-        run: |
-          pip install -q -U setuptools wheel
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "git+https://github.com/salute-developers/GigaAM.git@323ca6982c2238f9a7dd728e769dce09e1bcb908"
+          path: ~/.cache/huggingface
+          key: whisper-small-v1
       - run: python -m pytest -q tests
       - name: Ovoz yozish
         env:

@@ -44,14 +44,14 @@ def polish(mp3: str) -> None:
 
 
 def score(mp3: str, spoken: str) -> float | None:
-    """ASR (GigaAM, zaxira — Whisper) eshitgan matn ssenariyga qanchalik mos (0..1). ASR bo'lmasa None."""
+    """Whisper eshitgan matn ssenariyga qanchalik mos (0..1). Whisper bo'lmasa None."""
     from .numbers_uz import spoken_numbers
     from .recorded import _norm, _whisper_words
 
     try:
         heard = [h[0] for h in _whisper_words(Path(mp3), spoken)]
     except Exception as e:  # noqa: BLE001
-        log.warning("Ovoz-nazoratchi: ASR ishlamadi (%s)", e)
+        log.warning("Ovoz-nazoratchi: Whisper ishlamadi (%s)", e)
         return None
     # Whisper raqamni raqam bilan yozishi mumkin — ikkala tomonni so'zga aylantiramiz
     want = [_norm(w) for w in spoken_numbers(spoken).split() if _norm(w)]

@@ -92,19 +92,16 @@ jobs:
         timeout-minutes: 12
         uses: ./.github/actions/omnivoice
 
-      # Ovoz-nazoratchi: yozilgan ovozni GigaAM bilan qayta eshitib aniqligini o'lchaydi
-      - name: GigaAM modeli (kesh)
+      # Ovoz-nazoratchi: yozilgan ovozni Whisper bilan qayta eshitib aniqligini o'lchaydi
+      - name: Whisper modeli (kesh)
         uses: actions/cache@v4
         with:
-          path: ~/.cache/gigaam
-          key: gigaam-multilingual-v2-rnnt
+          path: ~/.cache/huggingface
+          key: whisper-small-v1
 
-      - name: GigaAM (o'zbekcha nutqni aniq eshitadi)
+      - name: Whisper (faster-whisper)
         continue-on-error: true
-        run: |
-          pip install -q -U setuptools wheel
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "git+https://github.com/salute-developers/GigaAM.git@323ca6982c2238f9a7dd728e769dce09e1bcb908"
+        run: pip install faster-whisper
 
       - name: Shorts yaratish va joylash
         env:
