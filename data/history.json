@@ -1029,6 +1029,27 @@
       "video_id": "BlG6x4Hb5ys",
       "instagram_id": null,
       "words": 24
+    },
+    {
+      "date": "2026-12-09T18:34:23+00:00",
+      "title": "Kolibri yuragi daqiqasiga 1260 martagacha uradi",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "teal_orange",
+        "transition": "zoomin",
+        "caption": "low_slide",
+        "hook": "outline_big",
+        "bar": "bottom",
+        "sound": "whoosh_riser",
+        "entrance": "blur",
+        "texture": "breathe",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "qg2fjBFn4nM",
+      "instagram_id": null,
+      "words": 33
     }
   ],
   "used_pexels_ids": [
@@ -1424,23 +1445,15 @@
     "pb19627",
     "pb19657",
     "pb200933",
-    "pb238465"
+    "pb238465",
+    "pb17507",
+    "pb26973",
+    "pb56128",
+    "pb66598"
   ],
   "genre_index": 4,
   "looks": [
     {
-      "grade": "moody",
-      "transition": "hblur",
-      "caption": "upper_bounce",
-      "hook": "top_slide",
-      "bar": "thin",
-      "sound": "whoosh_riser",
-      "entrance": "flash",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "none"
-    },
-    {
       "grade": "teal_orange",
       "transition": "circleopen",
       "caption": "low_slide",
@@ -1907,6 +1920,18 @@
       "texture": "grain",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "teal_orange",
+      "transition": "zoomin",
+      "caption": "low_slide",
+      "hook": "outline_big",
+      "bar": "bottom",
+      "sound": "whoosh_riser",
+      "entrance": "blur",
+      "texture": "breathe",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
