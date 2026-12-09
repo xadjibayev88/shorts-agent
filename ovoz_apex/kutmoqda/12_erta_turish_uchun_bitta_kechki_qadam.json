@@ -1,0 +1,85 @@
+{
+  "title": "Erta turish uchun bitta kechki qadam",
+  "hook": "ERTA TURISH SIRI",
+  "thumbnail_text": "TELEFON UZOQDA",
+  "scenes": [
+    {
+      "text": "Ertalab nega tur olmayapman?",
+      "keywords": "alarm clock sunrise"
+    },
+    {
+      "text": "Sabab ko'pincha iroda emas, kechki tartib va charchoq.",
+      "keywords": "man sleeping bed"
+    },
+    {
+      "text": "Telefon yonida qolsa, uxlash kechikadi.",
+      "keywords": "phone night table"
+    },
+    {
+      "text": "Ertalab esa tanlov ko'payadi: turish yoki yotish.",
+      "keywords": "sunrise window curtains"
+    },
+    {
+      "text": "Avval bitta sababni yo'q qiling.",
+      "keywords": "young man stretching bed"
+    },
+    {
+      "text": "Yotishdan oldin telefonni boshqa xonaga qo'ying.",
+      "keywords": "hand placing phone drawer"
+    },
+    {
+      "text": "Budilnikni ham o'sha yerga olib o'ting.",
+      "keywords": "alarm clock kitchen counter"
+    },
+    {
+      "text": "Shunda uni o'chirish uchun turishingizga to'g'ri keladi.",
+      "keywords": "man walking hallway morning"
+    },
+    {
+      "text": "Telefon uzoqda bo'lsa, qo'l unga cho'zilmaydi.",
+      "keywords": "empty desk phone"
+    },
+    {
+      "text": "Bu kichik qadam ertalabgi qarorni yengillashtiradi.",
+      "keywords": "morning routine bathroom"
+    },
+    {
+      "text": "Bir hafta davomida shu tartibni saqlang. Bugun kechqurun shu qadamni bajaring.",
+      "keywords": "calendar habit tracking"
+    },
+    {
+      "text": "Qaytib yotish oson, lekin birinchi qadam muhim.",
+      "keywords": "man choosing morning routine"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: yotish yoki yuvinish? Izohda bitta so'z yozing.",
+      "keywords": "close up typing phone"
+    }
+  ],
+  "description": "Erta turishni faqat iroda bilan emas, kechki tartib bilan boshlang. Telefon va budilnikni boshqa xonaga qo'ysangiz, ertalabgi tanlov kamayadi. Bir hafta sinab ko'ring.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "erta turish",
+    "intizom",
+    "odat",
+    "uyqu",
+    "telefon",
+    "morning routine",
+    "discipline",
+    "habit",
+    "sleep",
+    "productivity"
+  ],
+  "hashtags": [
+    "#ertaturish",
+    "#intizom",
+    "#odat",
+    "#uyqu",
+    "#motivatsiya"
+  ],
+  "word_count": 89,
+  "verified_by": "groq/openai/gpt-oss-120b, kilo/meta/muse-ember-1.1:free",
+  "genre": "intizom va erta turish haqida amaliy maslahat",
+  "format": "SAVOL-JAVOB",
+  "model": "omniroute/auto"
+}

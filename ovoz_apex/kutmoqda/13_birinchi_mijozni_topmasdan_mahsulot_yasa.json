@@ -1,0 +1,85 @@
+{
+  "title": "Birinchi mijozni topmasdan mahsulot yasamang",
+  "hook": "KIMGA SOTASIZ",
+  "thumbnail_text": "MIJOZ BORMI",
+  "scenes": [
+    {
+      "text": "Yangi biznesda eng qimmat xato nima?",
+      "keywords": "young entrepreneur thinking window"
+    },
+    {
+      "text": "Ko'pchilik avval mahsulot yasaydi, keyin mijoz qidiradi. Bu qimmatga tushadi.",
+      "keywords": "designer working late studio"
+    },
+    {
+      "text": "O'zingizga savol bering: kimga sotaman?",
+      "keywords": "business owner writing notebook"
+    },
+    {
+      "text": "Javobni taxmin qilmang, uch kishi bilan gaplashing.",
+      "keywords": "people talking coffee meeting"
+    },
+    {
+      "text": "Ularga bitta savol bering: bu muammo sizda bormi?",
+      "keywords": "customer interview close up"
+    },
+    {
+      "text": "Agar yo'q desa, mahsulotni o'zgartiring.",
+      "keywords": "team adjusting prototype workshop"
+    },
+    {
+      "text": "Uzoq vaqt yasagan mahsulot keraksiz chiqishi mumkin.",
+      "keywords": "developer coding laptop night"
+    },
+    {
+      "text": "Bu vaqt va kuchni oladi.",
+      "keywords": "man disappointed laptop night"
+    },
+    {
+      "text": "Buning oldini olish uchun bugun o'n daqiqa ajrating.",
+      "keywords": "clock hands close up"
+    },
+    {
+      "text": "Uch kishiga qo'ng'iroq qiling.",
+      "keywords": "phone call city window"
+    },
+    {
+      "text": "Ularning haqiqiy muammosini yozib oling.",
+      "keywords": "hands writing notes desk"
+    },
+    {
+      "text": "Faqat shundan keyin birinchi versiyani yasang.",
+      "keywords": "craftsman building first model"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: taxmin yoki suhbat? Izohda bitta so'z yozing.",
+      "keywords": "two options crossroads choice"
+    }
+  ],
+  "description": "Yangi biznesda mahsulotni mijozdan oldin yaratish qimmatga tushadi. Video bitta savol va uchta suhbat orqali talabni tekshirishni ko'rsatadi. Bugun uch kishiga qo'ng'iroq qilib, ularning muammosini yozib oling.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "biznes boshlash",
+    "birinchi mijoz",
+    "tadbirkorlik",
+    "startup xatolari",
+    "mijoz bilan suhbat",
+    "biznes saboqlari",
+    "small business tips",
+    "customer discovery",
+    "startup mistakes",
+    "business uzbek"
+  ],
+  "hashtags": [
+    "#biznes",
+    "#tadbirkorlik",
+    "#startup",
+    "#mijoz",
+    "#saboq"
+  ],
+  "word_count": 87,
+  "verified_by": "mistral/ministral-14b-2512, ovh/Mistral-Small-3.2-24B-Instruct-2506",
+  "genre": "biznes boshlashdagi keng tarqalgan xato va undan qochish",
+  "format": "SAVOL-JAVOB",
+  "model": "omniroute/auto"
+}

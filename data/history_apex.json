@@ -2197,6 +2197,27 @@
       "video_id": "FF7tP4vdWAw",
       "instagram_id": null,
       "words": 103
+    },
+    {
+      "date": "2026-12-09T17:31:48+00:00",
+      "title": "Kichik odat, katta jamg'arma: ikki do'stning farqi",
+      "genre": "pul bilan bog'liq foydali odat (tejash, xarajatni nazorat qilish, jamg'arma)",
+      "format": "IKKI ODAM",
+      "look": {
+        "grade": "natural",
+        "transition": "dissolve",
+        "caption": "upper_bounce",
+        "hook": "white_box",
+        "bar": "top",
+        "sound": "hit",
+        "entrance": "blur",
+        "texture": "breathe",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "5RaCL7NPFLA",
+      "instagram_id": null,
+      "words": 76
     }
   ],
   "used_pexels_ids": [
@@ -2895,22 +2916,20 @@
     "pb34592",
     "pb37006",
     "pb536",
-    "pb8501"
+    "pb8501",
+    "pb107635",
+    "pb209424",
+    "pb2144",
+    "pb216597",
+    "pb22983",
+    "pb23955",
+    "pb28268",
+    "pb2988",
+    "pb34971",
+    "pb39117"
   ],
-  "genre_index": 2,
+  "genre_index": 4,
   "looks": [
-    {
-      "grade": "teal_orange",
-      "transition": "dissolve",
-      "caption": "low_slide",
-      "hook": "middle_zoom",
-      "bar": "bottom",
-      "sound": "hit",
-      "entrance": "blur",
-      "texture": "grain_leak",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "warm",
       "transition": "hblur",
@@ -3378,6 +3397,18 @@
       "texture": "leak",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "natural",
+      "transition": "dissolve",
+      "caption": "upper_bounce",
+      "hook": "white_box",
+      "bar": "top",
+      "sound": "hit",
+      "entrance": "blur",
+      "texture": "breathe",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }
