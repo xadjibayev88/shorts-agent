@@ -1050,6 +1050,27 @@
       "video_id": "qg2fjBFn4nM",
       "instagram_id": null,
       "words": 33
+    },
+    {
+      "date": "2026-12-10T20:22:29+00:00",
+      "title": "Bu hayvon kub shaklidagi axlat chiqaradi",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "vivid",
+        "transition": "fadeblack",
+        "caption": "middle_rise",
+        "hook": "white_box",
+        "bar": "none",
+        "sound": "hit",
+        "entrance": "punch",
+        "texture": "leak",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "G-fP-iGR9mQ",
+      "instagram_id": null,
+      "words": 46
     }
   ],
   "used_pexels_ids": [
@@ -1449,23 +1470,16 @@
     "pb17507",
     "pb26973",
     "pb56128",
-    "pb66598"
+    "pb66598",
+    "pb161739",
+    "pb170617",
+    "pb214669",
+    "pb258799",
+    "pb37088"
   ],
   "genre_index": 4,
   "looks": [
     {
-      "grade": "teal_orange",
-      "transition": "circleopen",
-      "caption": "low_slide",
-      "hook": "black_box",
-      "bar": "bottom",
-      "sound": "whoosh_hit",
-      "entrance": "punch",
-      "texture": "grain_leak",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
-    {
       "grade": "vivid",
       "transition": "slideup",
       "caption": "middle_rise",
@@ -1932,6 +1946,18 @@
       "texture": "breathe",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "vivid",
+      "transition": "fadeblack",
+      "caption": "middle_rise",
+      "hook": "white_box",
+      "bar": "none",
+      "sound": "hit",
+      "entrance": "punch",
+      "texture": "leak",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
