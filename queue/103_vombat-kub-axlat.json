@@ -1,0 +1,52 @@
+{
+  "title": "Bu hayvon kub shaklidagi axlat chiqaradi",
+  "hook": "Tabiatda faqat bitta hayvon kub shaklidagi axlat chiqaradi.",
+  "thumbnail_text": "KUB AXLAT",
+  "scenes": [
+    {
+      "text": "Vombat — Avstraliyada yashaydigan kichik xaltali hayvon.",
+      "keywords": "wombat animal",
+      "say": "Vombat — Avstraliyada yashaydigan kichik xaltali hayvon."
+    },
+    {
+      "text": "U yagona hayvon bo'lib, kub shaklidagi axlat chiqaradi.",
+      "keywords": "wombat walking",
+      "say": "U yagona hayvon bo'lib, kub shaklidagi axlat chiqaradi."
+    },
+    {
+      "text": "Olimlar buning sababini topishdi: ichak devori hamma joyda bir xil cho'zilmaydi.",
+      "keywords": "scientist laboratory",
+      "say": "Olimlar buning sababini topishdi: ichak devori hamma joyda bir xil cho'zilmaydi."
+    },
+    {
+      "text": "Ichakning yumshoq va qattiq qismlari axlatni kub shakliga keltiradi.",
+      "keywords": "wombat grass",
+      "say": "Ichakning yumshoq va qattiq qismlari axlatni kub shakliga keltiradi."
+    },
+    {
+      "text": "Vombat axlatini tosh va yog'och ustiga qo'yadi, shunda hididan boshqalar uni topadi.",
+      "keywords": "wombat rock",
+      "say": "Vombat axlatini tosh va yog'och ustiga qo'yadi, shunda hididan boshqalar uni topadi."
+    }
+  ],
+  "description": "Vombat kub shaklidagi axlat chiqaradi. Olimlar ichak devorining notekis cho'zilishi shakl berishini aniqlashgan.\n\nQaysi hayvon haqida keyingi hikoyani xohlaysiz? Izohda yozing.",
+  "source": "Tekshiruv 2026-12-10 (fakt-tekshiruvchi: kub shakli TRUE; sabab TRUE, ehtiyot bilan; kunlik soni tasdiqlanmagani uchun yozilmadi). Yang va Hu, Soft Matter 2021. https://www.sciencenews.org/article/how-wombats-poop-cubes ; https://physicsworld.com/a/biophysicists-strain-to-reveal-why-wombats-have-cube-shaped-poo/ ; https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/",
+  "tags": [
+    "vombat",
+    "avstraliya",
+    "hayvonlar",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#hayvonlar",
+    "#uzbek"
+  ],
+  "names": {
+    "Avstraliya": "Australia"
+  }
+}
