@@ -1,0 +1,80 @@
+{
+  "title": "Pareto qoidasi: bitta muhim ishni tanlang",
+  "hook": "BITTA MUHIM ISH",
+  "thumbnail_text": "NATIJA QAYERDA",
+  "scenes": [
+    {
+      "text": "Nega kun oxirida muhim ishlar qolib ketadi?",
+      "keywords": "man thinking sunrise"
+    },
+    {
+      "text": "O'zingizga savol bering: bugun qaysi bitta ish eng katta natija beradi?",
+      "keywords": "woman journaling morning light"
+    },
+    {
+      "text": "Pareto qoidasiga ko'ra, natijaning katta qismi harakatning kichik qismidan keladi.",
+      "keywords": "chess pieces slow motion"
+    },
+    {
+      "text": "Vilfredo Pareto taqsimotdagi nomutanosiblikni kuzatgan.",
+      "keywords": "vintage book pages turning"
+    },
+    {
+      "text": "Jozef Juran bu g'oyani muhim ozchilik deb ommalashtirgan.",
+      "keywords": "businessman writing notes office"
+    },
+    {
+      "text": "Shuning uchun hamma ishni teng ko'rmang.",
+      "keywords": "cluttered desk time lapse"
+    },
+    {
+      "text": "Qog'ozga bugungi o'nta vazifani yozing.",
+      "keywords": "hands writing notebook cafe"
+    },
+    {
+      "text": "Eng katta natija beradigan ikkitasini belgilang.",
+      "keywords": "pen marking paper closeup"
+    },
+    {
+      "text": "Birinchi ishni telefonga qarashdan oldin boshlang.",
+      "keywords": "man placing phone away"
+    },
+    {
+      "text": "Yigirma daqiqa faqat shu ishga e'tibor bering.",
+      "keywords": "focused man working laptop"
+    },
+    {
+      "text": "Qolgan ishlar keyin ham bajariladi.",
+      "keywords": "office sunset window drone"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: muhim yoki shoshilinch? Izohda bitta so'z yozing.",
+      "keywords": "crossroad forest drone"
+    }
+  ],
+  "description": "Bugun eng katta natija beradigan bitta ishni tanlash haqida qisqa yo'riqnoma. Telefonni chetga surib, yigirma daqiqa faqat shu ishga e'tibor bering.\n\nManba: Pareto prinsipi: Vilfredo Pareto kuzatuvlari; Jozef Juran tomonidan ommalashtirilgan 80/20 qoidasi.",
+  "source": "Pareto prinsipi: Vilfredo Pareto kuzatuvlari; Jozef Juran tomonidan ommalashtirilgan 80/20 qoidasi.",
+  "tags": [
+    "vaqtni boshqarish",
+    "Pareto qoidasi",
+    "samaradorlik",
+    "diqqat",
+    "bitta muhim ish",
+    "time management",
+    "Pareto principle",
+    "productivity",
+    "focus",
+    "priority"
+  ],
+  "hashtags": [
+    "#vaqtni_boshqarish",
+    "#Pareto",
+    "#samaradorlik",
+    "#diqqat"
+  ],
+  "word_count": 87,
+  "verified_by": "groq/openai/gpt-oss-120b, kilo/meta/muse-ember-1.1:free",
+  "genre": "vaqtni boshqarish usuli (masalan, Pareto qoidasi yoki Eyzenxauer matritsasi)",
+  "format": "SAVOL-JAVOB",
+  "model": "omniroute/auto"
+}
