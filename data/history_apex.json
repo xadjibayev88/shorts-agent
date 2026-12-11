@@ -2239,6 +2239,27 @@
       "video_id": "AjfPVFXSIHA",
       "instagram_id": null,
       "words": 133
+    },
+    {
+      "date": "2026-12-11T20:23:24+00:00",
+      "title": "Erta turish uchun bitta kechki qadam",
+      "genre": "intizom va erta turish haqida amaliy maslahat",
+      "format": "SAVOL-JAVOB",
+      "look": {
+        "grade": "warm",
+        "transition": "wipeup",
+        "caption": "center_shadow",
+        "hook": "black_box",
+        "bar": "none",
+        "sound": "whoosh",
+        "entrance": "blur",
+        "texture": "leak",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "Sr1rLhuyE6A",
+      "instagram_id": null,
+      "words": 89
     }
   ],
   "used_pexels_ids": [
@@ -2957,22 +2978,23 @@
     "pb3191",
     "pb36098",
     "pb46384",
-    "pb95126"
+    "pb95126",
+    "pb113902",
+    "pb13186",
+    "pb183448",
+    "pb21223",
+    "pb220341",
+    "pb233399",
+    "pb25029",
+    "pb260318",
+    "pb34329",
+    "pb34473",
+    "pb50352",
+    "pb79155",
+    "pb85430"
   ],
-  "genre_index": 5,
+  "genre_index": 6,
   "looks": [
-    {
-      "grade": "natural",
-      "transition": "wipeup",
-      "caption": "middle_rise",
-      "hook": "black_box",
-      "bar": "thin",
-      "sound": "whoosh_hit",
-      "entrance": "blur",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "moody",
       "transition": "zoomin",
@@ -3440,6 +3462,18 @@
       "texture": "grain_leak",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "warm",
+      "transition": "wipeup",
+      "caption": "center_shadow",
+      "hook": "black_box",
+      "bar": "none",
+      "sound": "whoosh",
+      "entrance": "blur",
+      "texture": "leak",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }

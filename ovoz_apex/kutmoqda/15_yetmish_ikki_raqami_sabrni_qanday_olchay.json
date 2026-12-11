@@ -1,0 +1,79 @@
+{
+  "title": "Yetmish ikki raqami sabrni qanday o'lchaydi",
+  "hook": "YETMISH IKKI",
+  "thumbnail_text": "SABR KALITI",
+  "scenes": [
+    {
+      "text": "Yetmish ikki raqami nimani ochadi? Bu murakkab o'sishning oddiy taxmini.",
+      "keywords": "golden number rotating"
+    },
+    {
+      "text": "Qoida shunday: yetmish ikkini o'sish sur'atiga bo'lasiz.",
+      "keywords": "hand writing math closeup"
+    },
+    {
+      "text": "Masalan, yillik olti foizda natija taxminan o'n ikki yilda ikki baravar bo'ladi.",
+      "keywords": "calendar pages flipping"
+    },
+    {
+      "text": "Bu sehr emas, vaqt va izchillikning natijasi.",
+      "keywords": "hourglass sand closeup"
+    },
+    {
+      "text": "Kundalik hayotda kichik yaxshilanish ham xuddi shunday ishlaydi.",
+      "keywords": "young man running sunrise"
+    },
+    {
+      "text": "Har kuni o'n daqiqa o'qish bir oyda besh soat vaqt yig'adi.",
+      "keywords": "hands turning book pages"
+    },
+    {
+      "text": "Besh soat birdan ko'rinmaydi, lekin yil oxirida sezilarli farq qiladi.",
+      "keywords": "library sunlight walking"
+    },
+    {
+      "text": "Sabr shu yerda kerak: natija darhol emas, keyin ko'rinadi.",
+      "keywords": "mountain summit hiker"
+    },
+    {
+      "text": "Bugun bitta kichik odat tanlang va har kuni bajarilganini yozib boring.",
+      "keywords": "notebook pen writing closeup"
+    },
+    {
+      "text": "Har kuni takrorlansa, o'sish asta emas, zanjir bo'lib ketadi.",
+      "keywords": "time lapse city sunrise"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: sabr yoki shoshilish? Izohda bitta so'z yozing.",
+      "keywords": "crossroad aerial sunset"
+    }
+  ],
+  "description": "Yetmish ikki qoidasi murakkab o'sishni tushunishga yordam beradi. Video bitta kichik odatning vaqt bilan qanday kattalashishini oddiy misolda ko'rsatadi.\n\nManba: Matematik qoida: 72 qoidasi - murakkab foizning taxminiy hisobi",
+  "source": "Matematik qoida: 72 qoidasi - murakkab foizning taxminiy hisobi",
+  "tags": [
+    "murakkab foiz",
+    "sabr",
+    "odat",
+    "intizom",
+    "72 qoidasi",
+    "compound interest",
+    "patience",
+    "habits",
+    "discipline",
+    "self improvement",
+    "motivation",
+    "business lessons"
+  ],
+  "hashtags": [
+    "#sabr",
+    "#odat",
+    "#murakkabfoiz",
+    "#intizom",
+    "#biznes"
+  ],
+  "word_count": 105,
+  "verified_by": "groq/openai/gpt-oss-120b, kilo/meta/muse-ember-1.1:free",
+  "genre": "murakkab foiz va sabr kuchi oddiy misolda",
+  "format": "BITTA RAQAM",
+  "model": "omniroute/auto"
+}
