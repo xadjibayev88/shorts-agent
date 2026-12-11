@@ -5,55 +5,68 @@
   "scenes": [
     {
       "text": "Yangi biznesda eng qimmat xato nima?",
-      "keywords": "young entrepreneur thinking window"
+      "keywords": "young entrepreneur thinking window",
+      "say": "Yangi biznesda, eng qimmat xato nima?"
     },
     {
       "text": "Ko'pchilik avval mahsulot yasaydi, keyin mijoz qidiradi. Bu qimmatga tushadi.",
-      "keywords": "designer working late studio"
+      "keywords": "designer working late studio",
+      "say": "Ko'pchilik avval mahsulot yasaydi, keyin mijoz qidiradi. Bu qimmatga tushadi."
     },
     {
       "text": "O'zingizga savol bering: kimga sotaman?",
-      "keywords": "business owner writing notebook"
+      "keywords": "business owner writing notebook",
+      "say": "O'zingizga savol bering, kimga sotaman?"
     },
     {
       "text": "Javobni taxmin qilmang, uch kishi bilan gaplashing.",
-      "keywords": "people talking coffee meeting"
+      "keywords": "people talking coffee meeting",
+      "say": "Javobni taxmin qilmang, uch kishi bilan gaplashing."
     },
     {
       "text": "Ularga bitta savol bering: bu muammo sizda bormi?",
-      "keywords": "customer interview close up"
+      "keywords": "customer interview close up",
+      "say": "Ularga bitta savol bering, bu muammo sizda bormi?"
     },
     {
       "text": "Agar yo'q desa, mahsulotni o'zgartiring.",
-      "keywords": "team adjusting prototype workshop"
+      "keywords": "team adjusting prototype workshop",
+      "say": "Agar yo'q desa, mahsulotni o'zgartiring."
     },
     {
       "text": "Uzoq vaqt yasagan mahsulot keraksiz chiqishi mumkin.",
-      "keywords": "developer coding laptop night"
+      "keywords": "developer coding laptop night",
+      "say": "Uzoq vaqt yasagan mahsulot, keraksiz chiqishi mumkin."
     },
     {
       "text": "Bu vaqt va kuchni oladi.",
-      "keywords": "man disappointed laptop night"
+      "keywords": "man disappointed laptop night",
+      "say": "Bu vaqt va kuchni oladi."
     },
     {
       "text": "Buning oldini olish uchun bugun o'n daqiqa ajrating.",
-      "keywords": "clock hands close up"
+      "keywords": "clock hands close up",
+      "say": "Buning oldini olish uchun, bugun o'n daqiqa ajrating."
     },
     {
       "text": "Uch kishiga qo'ng'iroq qiling.",
-      "keywords": "phone call city window"
+      "keywords": "phone call city window",
+      "say": "Uch kishiga qo'ng'iroq qiling."
     },
     {
       "text": "Ularning haqiqiy muammosini yozib oling.",
-      "keywords": "hands writing notes desk"
+      "keywords": "hands writing notes desk",
+      "say": "Ularning haqiqiy muammosini yozib oling."
     },
     {
       "text": "Faqat shundan keyin birinchi versiyani yasang.",
-      "keywords": "craftsman building first model"
+      "keywords": "craftsman building first model",
+      "say": "Faqat shundan keyin, birinchi versiyani yasang."
     },
     {
       "text": "Siz qaysi birini tanlaysiz: taxmin yoki suhbat? Izohda bitta so'z yozing.",
-      "keywords": "two options crossroads choice"
+      "keywords": "two options crossroads choice",
+      "say": "Siz qaysi birini tanlaysiz, taxmin yoki suhbat? Izohda bitta so'z yozing."
     }
   ],
   "description": "Yangi biznesda mahsulotni mijozdan oldin yaratish qimmatga tushadi. Video bitta savol va uchta suhbat orqali talabni tekshirishni ko'rsatadi. Bugun uch kishiga qo'ng'iroq qilib, ularning muammosini yozib oling.\n\nManba: Umumiy maslahat",

@@ -5,55 +5,68 @@
   "scenes": [
     {
       "text": "Ertalab nega tur olmayapman?",
-      "keywords": "alarm clock sunrise"
+      "keywords": "alarm clock sunrise",
+      "say": "Ertalab nega tura olmayapman?"
     },
     {
       "text": "Sabab ko'pincha iroda emas, kechki tartib va charchoq.",
-      "keywords": "man sleeping bed"
+      "keywords": "man sleeping bed",
+      "say": "Sabab ko'pincha iroda emas, kechki tartib va charchoq."
     },
     {
       "text": "Telefon yonida qolsa, uxlash kechikadi.",
-      "keywords": "phone night table"
+      "keywords": "phone night table",
+      "say": "Telefon yonida qolsa, uxlash kechikadi."
     },
     {
       "text": "Ertalab esa tanlov ko'payadi: turish yoki yotish.",
-      "keywords": "sunrise window curtains"
+      "keywords": "sunrise window curtains",
+      "say": "Ertalab esa tanlov ko'payadi, turish yoki yotish."
     },
     {
       "text": "Avval bitta sababni yo'q qiling.",
-      "keywords": "young man stretching bed"
+      "keywords": "young man stretching bed",
+      "say": "Avval bitta sababni yo'q qiling."
     },
     {
       "text": "Yotishdan oldin telefonni boshqa xonaga qo'ying.",
-      "keywords": "hand placing phone drawer"
+      "keywords": "hand placing phone drawer",
+      "say": "Yotishdan oldin, telefonni boshqa xonaga qo'ying."
     },
     {
       "text": "Budilnikni ham o'sha yerga olib o'ting.",
-      "keywords": "alarm clock kitchen counter"
+      "keywords": "alarm clock kitchen counter",
+      "say": "Budilnikni ham o'sha yerga olib o'ting."
     },
     {
       "text": "Shunda uni o'chirish uchun turishingizga to'g'ri keladi.",
-      "keywords": "man walking hallway morning"
+      "keywords": "man walking hallway morning",
+      "say": "Shunda uni o'chirish uchun, turishingizga to'g'ri keladi."
     },
     {
       "text": "Telefon uzoqda bo'lsa, qo'l unga cho'zilmaydi.",
-      "keywords": "empty desk phone"
+      "keywords": "empty desk phone",
+      "say": "Telefon uzoqda bo'lsa, qo'l unga cho'zilmaydi."
     },
     {
       "text": "Bu kichik qadam ertalabgi qarorni yengillashtiradi.",
-      "keywords": "morning routine bathroom"
+      "keywords": "morning routine bathroom",
+      "say": "Bu kichik qadam, ertalabgi qarorni yengillashtiradi."
     },
     {
       "text": "Bir hafta davomida shu tartibni saqlang. Bugun kechqurun shu qadamni bajaring.",
-      "keywords": "calendar habit tracking"
+      "keywords": "calendar habit tracking",
+      "say": "Bir hafta davomida shu tartibni saqlang. Bugun kechqurun, shu qadamni bajaring."
     },
     {
       "text": "Qaytib yotish oson, lekin birinchi qadam muhim.",
-      "keywords": "man choosing morning routine"
+      "keywords": "man choosing morning routine",
+      "say": "Qaytib yotish oson, lekin birinchi qadam muhim."
     },
     {
       "text": "Siz qaysi birini tanlaysiz: yotish yoki yuvinish? Izohda bitta so'z yozing.",
-      "keywords": "close up typing phone"
+      "keywords": "close up typing phone",
+      "say": "Siz qaysi birini tanlaysiz, yotish yoki yuvinish? Izohda bitta so'z yozing."
     }
   ],
   "description": "Erta turishni faqat iroda bilan emas, kechki tartib bilan boshlang. Telefon va budilnikni boshqa xonaga qo'ysangiz, ertalabgi tanlov kamayadi. Bir hafta sinab ko'ring.\n\nManba: Umumiy maslahat",

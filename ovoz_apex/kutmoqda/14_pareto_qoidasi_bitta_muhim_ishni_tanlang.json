@@ -5,51 +5,63 @@
   "scenes": [
     {
       "text": "Nega kun oxirida muhim ishlar qolib ketadi?",
-      "keywords": "man thinking sunrise"
+      "keywords": "man thinking sunrise",
+      "say": "Nega kun oxirida, muhim ishlar qolib ketadi?"
     },
     {
       "text": "O'zingizga savol bering: bugun qaysi bitta ish eng katta natija beradi?",
-      "keywords": "woman journaling morning light"
+      "keywords": "woman journaling morning light",
+      "say": "O'zingizga savol bering, bugun qaysi bitta ish eng katta natija beradi?"
     },
     {
       "text": "Pareto qoidasiga ko'ra, natijaning katta qismi harakatning kichik qismidan keladi.",
-      "keywords": "chess pieces slow motion"
+      "keywords": "chess pieces slow motion",
+      "say": "Pareto qoidasiga ko'ra, natijaning katta qismi, harakatning kichik qismidan keladi."
     },
     {
       "text": "Vilfredo Pareto taqsimotdagi nomutanosiblikni kuzatgan.",
-      "keywords": "vintage book pages turning"
+      "keywords": "vintage book pages turning",
+      "say": "Vilfredo Pareto, taqsimotdagi nomutanosiblikni kuzatgan."
     },
     {
       "text": "Jozef Juran bu g'oyani muhim ozchilik deb ommalashtirgan.",
-      "keywords": "businessman writing notes office"
+      "keywords": "businessman writing notes office",
+      "say": "Jozef Juran, bu g'oyani muhim ozchilik deb ommalashtirgan."
     },
     {
       "text": "Shuning uchun hamma ishni teng ko'rmang.",
-      "keywords": "cluttered desk time lapse"
+      "keywords": "cluttered desk time lapse",
+      "say": "Shuning uchun, hamma ishni teng ko'rmang."
     },
     {
       "text": "Qog'ozga bugungi o'nta vazifani yozing.",
-      "keywords": "hands writing notebook cafe"
+      "keywords": "hands writing notebook cafe",
+      "say": "Qog'ozga bugungi o'nta vazifani yozing."
     },
     {
       "text": "Eng katta natija beradigan ikkitasini belgilang.",
-      "keywords": "pen marking paper closeup"
+      "keywords": "pen marking paper closeup",
+      "say": "Eng katta natija beradigan ikkitasini belgilang."
     },
     {
       "text": "Birinchi ishni telefonga qarashdan oldin boshlang.",
-      "keywords": "man placing phone away"
+      "keywords": "man placing phone away",
+      "say": "Birinchi ishni, telefonga qarashdan oldin boshlang."
     },
     {
       "text": "Yigirma daqiqa faqat shu ishga e'tibor bering.",
-      "keywords": "focused man working laptop"
+      "keywords": "focused man working laptop",
+      "say": "Yigirma daqiqa, faqat shu ishga e'tibor bering."
     },
     {
       "text": "Qolgan ishlar keyin ham bajariladi.",
-      "keywords": "office sunset window drone"
+      "keywords": "office sunset window drone",
+      "say": "Qolgan ishlar keyin ham bajariladi."
     },
     {
       "text": "Siz qaysi birini tanlaysiz: muhim yoki shoshilinch? Izohda bitta so'z yozing.",
-      "keywords": "crossroad forest drone"
+      "keywords": "crossroad forest drone",
+      "say": "Siz qaysi birini tanlaysiz, muhim yoki shoshilinch? Izohda bitta so'z yozing."
     }
   ],
   "description": "Bugun eng katta natija beradigan bitta ishni tanlash haqida qisqa yo'riqnoma. Telefonni chetga surib, yigirma daqiqa faqat shu ishga e'tibor bering.\n\nManba: Pareto prinsipi: Vilfredo Pareto kuzatuvlari; Jozef Juran tomonidan ommalashtirilgan 80/20 qoidasi.",
