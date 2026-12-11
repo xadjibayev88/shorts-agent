@@ -1071,6 +1071,27 @@
       "video_id": "G-fP-iGR9mQ",
       "instagram_id": null,
       "words": 46
+    },
+    {
+      "date": "2026-12-11T21:37:07+00:00",
+      "title": "Flamingo nega pushti?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "warm",
+        "transition": "smoothup",
+        "caption": "upper_bounce",
+        "hook": "black_box",
+        "bar": "bottom",
+        "sound": "whoosh_hit",
+        "entrance": "flash",
+        "texture": "grain_leak",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "tAkNdNmAtkg",
+      "instagram_id": null,
+      "words": 39
     }
   ],
   "used_pexels_ids": [
@@ -1475,23 +1496,16 @@
     "pb170617",
     "pb214669",
     "pb258799",
-    "pb37088"
+    "pb37088",
+    "pb113004",
+    "pb176715",
+    "pb265501",
+    "pb80024",
+    "pb80438"
   ],
   "genre_index": 4,
   "looks": [
     {
-      "grade": "vivid",
-      "transition": "slideup",
-      "caption": "middle_rise",
-      "hook": "white_box",
-      "bar": "thin",
-      "sound": "whoosh",
-      "entrance": "flash",
-      "texture": "breathe",
-      "emphasis": "spring",
-      "ending": "none"
-    },
-    {
       "grade": "natural",
       "transition": "radial",
       "caption": "center_pop",
@@ -1958,6 +1972,18 @@
       "texture": "leak",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "warm",
+      "transition": "smoothup",
+      "caption": "upper_bounce",
+      "hook": "black_box",
+      "bar": "bottom",
+      "sound": "whoosh_hit",
+      "entrance": "flash",
+      "texture": "grain_leak",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
