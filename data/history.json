@@ -1092,6 +1092,27 @@
       "video_id": "tAkNdNmAtkg",
       "instagram_id": null,
       "words": 39
+    },
+    {
+      "date": "2026-12-12T20:13:43+00:00",
+      "title": "Akulasimon baliqlar daraxtlardan qadimiymi?",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "moody",
+        "transition": "fade",
+        "caption": "lower_fade",
+        "hook": "outline_big",
+        "bar": "top",
+        "sound": "whoosh_riser",
+        "entrance": "punch",
+        "texture": "grain",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "nvXQtV_fU-4",
+      "instagram_id": null,
+      "words": 51
     }
   ],
   "used_pexels_ids": [
@@ -1501,23 +1522,16 @@
     "pb176715",
     "pb265501",
     "pb80024",
-    "pb80438"
+    "pb80438",
+    "pb151490",
+    "pb206139",
+    "pb261113",
+    "pb284629",
+    "pb338283"
   ],
   "genre_index": 4,
   "looks": [
     {
-      "grade": "natural",
-      "transition": "radial",
-      "caption": "center_pop",
-      "hook": "outline_big",
-      "bar": "bottom",
-      "sound": "whoosh_riser",
-      "entrance": "blur",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
-    {
       "grade": "warm",
       "transition": "cut",
       "caption": "upper_bounce",
@@ -1984,6 +1998,18 @@
       "texture": "grain_leak",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "moody",
+      "transition": "fade",
+      "caption": "lower_fade",
+      "hook": "outline_big",
+      "bar": "top",
+      "sound": "whoosh_riser",
+      "entrance": "punch",
+      "texture": "grain",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
