@@ -2260,6 +2260,27 @@
       "video_id": "Sr1rLhuyE6A",
       "instagram_id": null,
       "words": 89
+    },
+    {
+      "date": "2026-12-12T19:06:41+00:00",
+      "title": "Birinchi mijozni topmasdan mahsulot yasamang",
+      "genre": "biznes boshlashdagi keng tarqalgan xato va undan qochish",
+      "format": "SAVOL-JAVOB",
+      "look": {
+        "grade": "moody",
+        "transition": "smoothup",
+        "caption": "low_slide",
+        "hook": "outline_big",
+        "bar": "thin",
+        "sound": "whoosh_riser",
+        "entrance": "flash",
+        "texture": "leak",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "VLE18NIiMk4",
+      "instagram_id": null,
+      "words": 87
     }
   ],
   "used_pexels_ids": [
@@ -2991,22 +3012,23 @@
     "pb34473",
     "pb50352",
     "pb79155",
-    "pb85430"
+    "pb85430",
+    "pb119787",
+    "pb12543",
+    "pb151",
+    "pb156373",
+    "pb15810",
+    "pb215189",
+    "pb225633",
+    "pb37056",
+    "pb39892",
+    "pb50803",
+    "pb69625",
+    "pb73711",
+    "pb83874"
   ],
   "genre_index": 6,
   "looks": [
-    {
-      "grade": "moody",
-      "transition": "zoomin",
-      "caption": "upper_bounce",
-      "hook": "white_box",
-      "bar": "top",
-      "sound": "whoosh_riser",
-      "entrance": "punch",
-      "texture": "grain",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "teal_orange",
       "transition": "smoothleft",
@@ -3474,6 +3496,18 @@
       "texture": "leak",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "moody",
+      "transition": "smoothup",
+      "caption": "low_slide",
+      "hook": "outline_big",
+      "bar": "thin",
+      "sound": "whoosh_riser",
+      "entrance": "flash",
+      "texture": "leak",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
