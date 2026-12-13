@@ -1,0 +1,58 @@
+{
+  "title": "Bir qush 200 kun qo'nmay uchgan bo'lishi mumkin",
+  "hook": "Bir qush 200 kun yerga qo'nmagan bo'lishi mumkin.",
+  "thumbnail_text": "200 KUN",
+  "scenes": [
+    {
+      "text": "Bu alp sharrosi: Shveytsariyada uya quradigan qush.",
+      "keywords": "alpine swift bird flying",
+      "say": "Bu alp sharrosi: Shveytsariyada uya quradigan qush."
+    },
+    {
+      "text": "2011-yilda olimlar oltita qushga yorug'lik va harakatni o'lchaydigan kichik datchik o'rnatdi.",
+      "keywords": "scientist bird tracking sensor",
+      "say": "2011-yilda olimlar oltita qushga yorug'lik va harakatni o'lchaydigan kichik datchik o'rnatdi."
+    },
+    {
+      "text": "Uchtasi qaytib tutildi. Datchik ma'lumotiga ko'ra, ular Afrikada qishlagan paytda taxminan 200 kun havoda bo'lgan bo'lishi mumkin.",
+      "keywords": "bird migration africa sky",
+      "say": "Uchtasi qaytib tutildi. Datchik ma'lumotiga ko'ra, ular Afrikada qishlagan paytda taxminan 200 kun havoda bo'lgan bo'lishi mumkin."
+    },
+    {
+      "text": "Ular havodagi mayda hasharotlar bilan oziqlanadi. Datchik har 4 daqiqada yozgani uchun juda qisqa qo'nishlarni inkor qilib bo'lmaydi.",
+      "keywords": "insects swarm sky",
+      "say": "Ular havodagi mayda hasharotlar bilan oziqlanadi. Datchik har 4 daqiqada yozgani uchun juda qisqa qo'nishlarni inkor qilib bo'lmaydi."
+    },
+    {
+      "text": "Ular qanday uxlashi hali to'liq aniq emas.",
+      "keywords": "bird gliding clouds sunset",
+      "say": "Ular qanday uxlashi esa hali to'liq aniq emas."
+    }
+  ],
+  "description": "2011-yilda Shveytsariyada oltita alp sharrosiga (alpine swift) datchik o'rnatildi; tadqiqot 2013-yilda e'lon qilindi. Qaytib tutilgan uchta qushning datchik ma'lumotiga ko'ra, ular Afrikada qishlagan paytda taxminan 200 kun havoda bo'lgan bo'lishi mumkin. Qushlar havodagi mayda hasharotlar bilan oziqlanadi. Ularning uyqusi haqida olimlar hali bir fikrga kelmagan.\n\nQaysi hayvon haqida keyingi hikoyani xohlaysiz? Izohda yozing.",
+  "source": "Tekshiruv 2026-12-13 (WebSearch + WebFetch; fakt-tekshiruvchi: O'TMADI, tuzatildi (2011 datchik, 2013 nashr; 200 kun manbalarda ~200/>200 farq qiladi; datchik har 4 daqiqada yozgan; Nature to'liq matni o'qilmagan)). Xulosa: Liechti va hamkasblari, Nature Communications, 2013-yil oktabr, 'First evidence of a 200-day non-stop flight in a bird' (alpine swift, Tachymarptis melba): Shveytsariyada oltita qushga yorug'lik/tezlanish datchigi o'rnatilgan, uchtasi qaytib tutilgan, taxminan 200 kun to'xtovsiz uchgan (National Geographic 'probably' deb yozgan, shuning uchun matnda 'bo'lishi mumkin'); havodagi mayda hasharotlar bilan oziqlanadi; uyqu isbotlanmagan. O'zbekcha nom tavsifiy tarjima. https://phys.org/news/2013-10-alpine-swift-aloft-days.html ; https://www.nationalgeographic.com/science/phenomena/2013/10/08/three-swifts-probably-flew-non-stop-for-200-days/ ; https://ideas.repec.org/a/nat/natcom/v4y2013i1d10.1038_ncomms3554.html",
+  "tags": [
+    "alp sharrosi",
+    "qush",
+    "migratsiya",
+    "Shveytsariya",
+    "Afrika",
+    "hayvonlar",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#qushlar",
+    "#uzbek"
+  ],
+  "names": {
+    "Shveytsariya": "Switzerland",
+    "Shveytsariyada": "Switzerland",
+    "Afrika": "Africa",
+    "Afrikada": "Africa"
+  }
+}
