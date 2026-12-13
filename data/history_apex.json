@@ -2281,6 +2281,27 @@
       "video_id": "VLE18NIiMk4",
       "instagram_id": null,
       "words": 87
+    },
+    {
+      "date": "2026-12-13T18:40:09+00:00",
+      "title": "Pareto qoidasi: bitta muhim ishni tanlang",
+      "genre": "vaqtni boshqarish usuli (masalan, Pareto qoidasi yoki Eyzenxauer matritsasi)",
+      "format": "SAVOL-JAVOB",
+      "look": {
+        "grade": "vivid",
+        "transition": "fade",
+        "caption": "lower_fade",
+        "hook": "middle_zoom",
+        "bar": "bottom",
+        "sound": "whoosh_hit",
+        "entrance": "punch",
+        "texture": "grain_leak",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "BtB9V4nqJNQ",
+      "instagram_id": null,
+      "words": 87
     }
   ],
   "used_pexels_ids": [
@@ -3025,22 +3046,22 @@
     "pb50803",
     "pb69625",
     "pb73711",
-    "pb83874"
+    "pb83874",
+    "pb129716",
+    "pb131989",
+    "pb131990",
+    "pb1335",
+    "pb153976",
+    "pb220350",
+    "pb23879",
+    "pb366843",
+    "pb44645",
+    "pb53891",
+    "pb85465",
+    "pb91069"
   ],
   "genre_index": 6,
   "looks": [
-    {
-      "grade": "teal_orange",
-      "transition": "smoothleft",
-      "caption": "low_slide",
-      "hook": "outline_big",
-      "bar": "thin",
-      "sound": "whoosh",
-      "entrance": "flash",
-      "texture": "breathe",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "cool",
       "transition": "cut",
@@ -3508,6 +3529,18 @@
       "texture": "leak",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "vivid",
+      "transition": "fade",
+      "caption": "lower_fade",
+      "hook": "middle_zoom",
+      "bar": "bottom",
+      "sound": "whoosh_hit",
+      "entrance": "punch",
+      "texture": "grain_leak",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }

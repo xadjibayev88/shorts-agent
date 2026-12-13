@@ -1,0 +1,81 @@
+{
+  "title": "O'qishni amalga aylantirishning bir yo'li",
+  "hook": "O'QISH YETARLI EMAS",
+  "thumbnail_text": "BITTA AMAL",
+  "scenes": [
+    {
+      "text": "Nega ko'p o'qigan odam ham sezilarli o'zgarmaydi?",
+      "keywords": "young man reading sunrise"
+    },
+    {
+      "text": "Sabab bitta: sahifa soni emas, amal muhim.",
+      "keywords": "hands turning book pages"
+    },
+    {
+      "text": "Bill Geyts har yili taxminan ellikta kitob o'qishini aytgan.",
+      "keywords": "man reading library sunlight"
+    },
+    {
+      "text": "Bu raqam o'qishning o'zi yetarli emasligini eslatadi.",
+      "keywords": "woman writing notebook cafe"
+    },
+    {
+      "text": "Savol: bugun o'qiganimdan qaysi bitta amalni sinab ko'raman?",
+      "keywords": "student thinking window light"
+    },
+    {
+      "text": "Javob: bir bobdan bitta aniq qadam yozib ol.",
+      "keywords": "hand writing action plan"
+    },
+    {
+      "text": "Qadamni bugun, kichik ko'rinishda bajar.",
+      "keywords": "man starting small task"
+    },
+    {
+      "text": "Katta reja shart emas.",
+      "keywords": "sunrise runner city bridge"
+    },
+    {
+      "text": "Ertaga o'sha amalni yana takrorla.",
+      "keywords": "calendar ticking morning light"
+    },
+    {
+      "text": "Shunda o'qish bilimdan odatga aylanadi.",
+      "keywords": "businessman walking office corridor"
+    },
+    {
+      "text": "Faqat o'qish emas, bajarish ham muhim.",
+      "keywords": "mountain hiker summit sunrise"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: ko'proq o'qish yoki bitta amal qilish? Izohda bitta so'z yozing.",
+      "keywords": "woman thinking coffee cup"
+    }
+  ],
+  "description": "Bill Geyts har yili taxminan ellikta kitob o'qiganini aytgan. Bu video o'qishni bitta aniq amalga aylantirishni taklif qiladi. Bugun bir bobdan bitta qadam yozib, uni kichik ko'rinishda sinab ko'ring.\n\nManba: GatesNotes va CNBC intervyulari: Bill Geyts yiliga taxminan 50 kitob o'qishi haqida",
+  "source": "GatesNotes va CNBC intervyulari: Bill Geyts yiliga taxminan 50 kitob o'qishi haqida",
+  "tags": [
+    "kitob o'qish",
+    "Bill Geyts",
+    "odat",
+    "o'qish madaniyati",
+    "amal",
+    "motivatsiya",
+    "reading habit",
+    "Bill Gates",
+    "self improvement",
+    "productivity"
+  ],
+  "hashtags": [
+    "#kitob",
+    "#odat",
+    "#BillGeyts",
+    "#motivatsiya",
+    "#oqish"
+  ],
+  "word_count": 85,
+  "verified_by": "groq/openai/gpt-oss-120b, kilo/meta/muse-ember-1.1:free",
+  "genre": "muvaffaqiyatli odamlarning kitob o'qish odati",
+  "format": "SAVOL-JAVOB",
+  "model": "omniroute/auto"
+}
