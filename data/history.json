@@ -1113,6 +1113,27 @@
       "video_id": "nvXQtV_fU-4",
       "instagram_id": null,
       "words": 51
+    },
+    {
+      "date": "2026-12-13T19:48:37+00:00",
+      "title": "Bir qush 200 kun qo'nmay uchgan bo'lishi mumkin",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "film",
+        "transition": "wipeup",
+        "caption": "center_pop",
+        "hook": "top_slide",
+        "bar": "bottom",
+        "sound": "hit",
+        "entrance": "blur",
+        "texture": "leak",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "YYbIyQFNwg8",
+      "instagram_id": null,
+      "words": 61
     }
   ],
   "used_pexels_ids": [
@@ -1527,22 +1548,15 @@
     "pb206139",
     "pb261113",
     "pb284629",
-    "pb338283"
+    "pb338283",
+    "pb120785",
+    "pb144086",
+    "pb151440",
+    "pb298643",
+    "pb39118"
   ],
   "genre_index": 4,
   "looks": [
-    {
-      "grade": "warm",
-      "transition": "cut",
-      "caption": "upper_bounce",
-      "hook": "top_slide",
-      "bar": "thin",
-      "sound": "whoosh_hit",
-      "entrance": "punch",
-      "texture": "grain_leak",
-      "emphasis": "spring",
-      "ending": "none"
-    },
     {
       "grade": "cool",
       "transition": "smoothleft",
@@ -2010,6 +2024,18 @@
       "texture": "grain",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "film",
+      "transition": "wipeup",
+      "caption": "center_pop",
+      "hook": "top_slide",
+      "bar": "bottom",
+      "sound": "hit",
+      "entrance": "blur",
+      "texture": "leak",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
