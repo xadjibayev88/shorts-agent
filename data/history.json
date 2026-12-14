@@ -1134,6 +1134,27 @@
       "video_id": "YYbIyQFNwg8",
       "instagram_id": null,
       "words": 61
+    },
+    {
+      "date": "2026-12-14T21:47:24+00:00",
+      "title": "Fil bolasini 22 oy ko'tarib yuradi",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "vivid",
+        "transition": "zoomin",
+        "caption": "middle_rise",
+        "hook": "black_box",
+        "bar": "thin",
+        "sound": "whoosh",
+        "entrance": "flash",
+        "texture": "grain_leak",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "HEra5GxcQss",
+      "instagram_id": null,
+      "words": 50
     }
   ],
   "used_pexels_ids": [
@@ -1553,22 +1574,14 @@
     "pb144086",
     "pb151440",
     "pb298643",
-    "pb39118"
+    "pb39118",
+    "pb135035",
+    "pb244242",
+    "pb31773",
+    "pb76607"
   ],
   "genre_index": 4,
   "looks": [
-    {
-      "grade": "cool",
-      "transition": "smoothleft",
-      "caption": "lower_fade",
-      "hook": "black_box",
-      "bar": "bottom",
-      "sound": "whoosh",
-      "entrance": "flash",
-      "texture": "grain",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
     {
       "grade": "film",
       "transition": "wipeup",
@@ -2036,6 +2049,18 @@
       "texture": "leak",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "vivid",
+      "transition": "zoomin",
+      "caption": "middle_rise",
+      "hook": "black_box",
+      "bar": "thin",
+      "sound": "whoosh",
+      "entrance": "flash",
+      "texture": "grain_leak",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
