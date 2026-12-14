@@ -2302,6 +2302,27 @@
       "video_id": "BtB9V4nqJNQ",
       "instagram_id": null,
       "words": 87
+    },
+    {
+      "date": "2026-12-14T20:12:50+00:00",
+      "title": "Yetmish ikki raqami sabrni qanday o'lchaydi",
+      "genre": "murakkab foiz va sabr kuchi oddiy misolda",
+      "format": "BITTA RAQAM",
+      "look": {
+        "grade": "natural",
+        "transition": "zoomin",
+        "caption": "upper_bounce",
+        "hook": "top_slide",
+        "bar": "none",
+        "sound": "whoosh",
+        "entrance": "blur",
+        "texture": "breathe",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "D6-mAilbS3A",
+      "instagram_id": null,
+      "words": 105
     }
   ],
   "used_pexels_ids": [
@@ -3058,22 +3079,21 @@
     "pb44645",
     "pb53891",
     "pb85465",
-    "pb91069"
+    "pb91069",
+    "pb10823",
+    "pb124061",
+    "pb137688",
+    "pb175741",
+    "pb210745",
+    "pb215471",
+    "pb221180",
+    "pb229272",
+    "pb366206",
+    "pb4006",
+    "pb53305"
   ],
   "genre_index": 6,
   "looks": [
-    {
-      "grade": "cool",
-      "transition": "cut",
-      "caption": "lower_fade",
-      "hook": "middle_zoom",
-      "bar": "bottom",
-      "sound": "whoosh_hit",
-      "entrance": "punch",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "film",
       "transition": "radial",
@@ -3541,6 +3561,18 @@
       "texture": "grain_leak",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "natural",
+      "transition": "zoomin",
+      "caption": "upper_bounce",
+      "hook": "top_slide",
+      "bar": "none",
+      "sound": "whoosh",
+      "entrance": "blur",
+      "texture": "breathe",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
