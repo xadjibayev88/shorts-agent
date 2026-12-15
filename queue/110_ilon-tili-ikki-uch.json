@@ -1,0 +1,48 @@
+{
+  "title": "Ilon tilini chiqarib hid zarralarini yig'adi",
+  "hook": "Nega ilon tilini tez-tez chiqaradi?",
+  "thumbnail_text": "ILON TILI",
+  "scenes": [
+    {
+      "text": "Ilon tili bilan hid zarralarini yig'adi.",
+      "keywords": "snake flicking tongue close up",
+      "say": "Nega ilon tilini tez-tez chiqaradi? Chunki u til bilan havodagi hid zarralarini yig'adi."
+    },
+    {
+      "text": "Til havo va yerdagi kimyoviy zarralarni yig'adi.",
+      "keywords": "snake head close up",
+      "say": "Til havodagi va yerdagi kimyoviy zarralarni yig'adi."
+    },
+    {
+      "text": "Ularni og'iz tomidagi Yakobson a'zosi tahlil qiladi.",
+      "keywords": "snake mouth open",
+      "say": "Bu zarralarni og'iz tomidagi Yakobson a'zosi tahlil qiladi."
+    },
+    {
+      "text": "Olimlar fikricha, ikki uchli til hid qaysi tomondan kelayotganini bilishga yordam beradi.",
+      "keywords": "snake forked tongue slow motion",
+      "say": "Til uchi ikkiga bo'lingan. Olimlar fikricha, bu ilonga hid qaysi tomondan kelayotganini bilishga yordam beradi, xuddi ikki quloq kabi."
+    }
+  ],
+  "description": "Ilon tilini chiqarib havo va yerdagi kimyoviy zarralarni yig'adi, ularni og'iz tomidagi Yakobson (vomeronazal) a'zosi tahlil qiladi. Olimlar fikricha, ikki uchli til ikki nuqtadan namuna olib, ilonga hid yo'nalishini bilishga yordam beradi (gipoteza).\n\nQaysi hayvon haqida keyingi hikoyani xohlaysiz? Izohda yozing.",
+  "source": "Tekshiruv 2026-12-15 (WebSearch; fakt-tekshiruvchi: 1-2 da'vo TRUE, stereo hid da'vosi gipoteza sifatida yumshatildi). Xulosa: ilon tili havo/yer kimyoviy zarralarini yig'adi, ular og'iz tomidagi Yakobson (vomeronazal) a'zosiga yetadi; ikki uchli til ikki tomonlama (stereo) hid yo'nalishini aniqlashga yordam beradi (Kurt Schwenk gipotezasi, UConn). Tilda ta'm/hid retseptori yo'q, retseptorlar a'zoda; zarralar og'iz yopilganda a'zoga tegadi (rentgen video). 2024-yildan keyingi natijalar ishlatilmadi. https://www.livescience.com/47146-explainer-why-do-snakes-flick-their-tongues.html ; https://theconversation.com/explainer-why-do-snakes-flick-their-tongues-29935 ; https://today.uconn.edu/?p=174171",
+  "tags": [
+    "ilon",
+    "til",
+    "hid bilish",
+    "hayvonlar",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#hayvonlar",
+    "#uzbek"
+  ],
+  "names": {
+    "Yakobson": "Jacobson"
+  }
+}
