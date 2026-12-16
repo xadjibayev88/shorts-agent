@@ -1,17 +1,26 @@
 {
- "fetched_at": "2026-12-16T07:46:22+00:00",
+ "fetched_at": "2026-12-16T23:14:26+00:00",
  "channels": {
   "bilarmidingiz": {
    "subscribers": 7,
-   "views": 5834,
-   "videos": 75,
+   "views": 5859,
+   "videos": 76,
    "recent": [
+    {
+     "id": "KasidJaObro",
+     "title": "Quyosh tizimi massasining deyarli hammasi bitta jismda #shorts",
+     "published": "2026-12-16T15:49:56Z",
+     "duration": "PT19S",
+     "views": 2,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "GI5RcyEYGG0",
      "title": "Ilon tilini chiqarib hid zarralarini yig'adi #shorts",
      "published": "2026-12-16T00:51:59Z",
      "duration": "PT19S",
-     "views": 1,
+     "views": 4,
      "likes": 0,
      "comments": 0
     },
@@ -20,7 +29,7 @@
      "title": "Fil bolasini 22 oy ko'tarib yuradi #shorts",
      "published": "2026-12-14T21:47:48Z",
      "duration": "PT19S",
-     "views": 14,
+     "views": 16,
      "likes": 0,
      "comments": 0
     },
@@ -47,7 +56,7 @@
      "title": "Flamingo nega pushti? #shorts",
      "published": "2026-12-11T21:37:25Z",
      "duration": "PT17S",
-     "views": 16,
+     "views": 19,
      "likes": 0,
      "comments": 0
     },
@@ -56,7 +65,7 @@
      "title": "Bu hayvon kub shaklidagi axlat chiqaradi #shorts",
      "published": "2026-12-10T20:23:35Z",
      "duration": "PT19S",
-     "views": 7,
+     "views": 13,
      "likes": 0,
      "comments": 0
     },
@@ -74,7 +83,7 @@
      "title": "Markaziy Osiyodagi eng baland teleminora qayerda? #shorts",
      "published": "2026-12-08T16:05:13Z",
      "duration": "PT16S",
-     "views": 12,
+     "views": 16,
      "likes": 0,
      "comments": 0
     },
@@ -83,7 +92,7 @@
      "title": "860 volt tok chiqaradigan baliq qayerda yashaydi? #shorts",
      "published": "2026-12-07T16:27:09Z",
      "duration": "PT19S",
-     "views": 140,
+     "views": 160,
      "likes": 1,
      "comments": 0
     },
@@ -164,7 +173,7 @@
      "title": "Tanga ustiga bemalol sig'adigan umurtqali hayvon qaysi? #shorts",
      "published": "2026-11-27T14:28:35Z",
      "duration": "PT19S",
-     "views": 54,
+     "views": 55,
      "likes": 0,
      "comments": 0
     },
@@ -380,7 +389,7 @@
      "title": "Tuya o'rkachida suv emas, yog' saqlanadi #shorts",
      "published": "2026-11-03T18:12:50Z",
      "duration": "PT12S",
-     "views": 187,
+     "views": 189,
      "likes": 1,
      "comments": 0
     },
@@ -446,29 +455,29 @@
      "views": 7,
      "likes": 0,
      "comments": 0
-    },
-    {
-     "id": "eaciqtSB9kI",
-     "title": "Banan o'simligi o'zi aslida nima? #shorts",
-     "published": "2026-10-30T18:07:58Z",
-     "duration": "PT24S",
-     "views": 34,
-     "likes": 0,
-     "comments": 0
     }
    ]
   },
   "apex_wealths": {
    "subscribers": 14,
-   "views": 13744,
-   "videos": 83,
+   "views": 13748,
+   "videos": 84,
    "recent": [
+    {
+     "id": "iG4Mp9lXV1E",
+     "title": "Bir betni bugun bajariladigan ishga aylantiring #shorts",
+     "published": "2026-12-16T15:04:36Z",
+     "duration": "PT43S",
+     "views": 3,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "dPHFuC6JLCU",
      "title": "O'qishni amalga aylantirishning bir yo'li #shorts",
      "published": "2026-12-16T00:00:20Z",
      "duration": "PT43S",
-     "views": 1,
+     "views": 5,
      "likes": 0,
      "comments": 0
     },
@@ -585,7 +594,7 @@
      "title": "Vaqtni boshqarish: uchta muhim ish usuli #shorts",
      "published": "2026-12-01T22:10:01Z",
      "duration": "PT50S",
-     "views": 16,
+     "views": 17,
      "likes": 0,
      "comments": 0
     },
@@ -864,7 +873,7 @@
      "title": "1,5 million tosh sotgan odam hikoyasi #qiziqarli #biznes #shorts",
      "published": "2026-11-15T05:52:09Z",
      "duration": "PT47S",
-     "views": 25,
+     "views": 26,
      "likes": 2,
      "comments": 0
     },
@@ -902,15 +911,6 @@
      "duration": "PT27S",
      "views": 13,
      "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "WO1Y7k1m6P0",
-     "title": "1 million dollarga ham olinmagan sayt... #shorts",
-     "published": "2026-11-11T11:51:39Z",
-     "duration": "PT24S",
-     "views": 3124,
-     "likes": 10,
      "comments": 0
     }
    ]
