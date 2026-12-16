@@ -1176,6 +1176,27 @@
       "video_id": "GI5RcyEYGG0",
       "instagram_id": null,
       "words": 32
+    },
+    {
+      "date": "2026-12-16T15:49:34+00:00",
+      "title": "Quyosh tizimi massasining deyarli hammasi bitta jismda",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "natural",
+        "transition": "hblur",
+        "caption": "low_slide",
+        "hook": "top_slide",
+        "bar": "bottom",
+        "sound": "hit",
+        "entrance": "flash",
+        "texture": "grain",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "KasidJaObro",
+      "instagram_id": null,
+      "words": 41
     }
   ],
   "used_pexels_ids": [
@@ -1603,22 +1624,14 @@
     "pb102632",
     "pb111133",
     "pb111135",
-    "pb146345"
+    "pb146345",
+    "pb204153",
+    "pb226098",
+    "pb78911",
+    "pb95071"
   ],
   "genre_index": 4,
   "looks": [
-    {
-      "grade": "vivid",
-      "transition": "circleopen",
-      "caption": "center_pop",
-      "hook": "top_slide",
-      "bar": "none",
-      "sound": "whoosh_hit",
-      "entrance": "blur",
-      "texture": "breathe",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
     {
       "grade": "moody",
       "transition": "fade",
@@ -2086,6 +2099,18 @@
       "texture": "breathe",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "natural",
+      "transition": "hblur",
+      "caption": "low_slide",
+      "hook": "top_slide",
+      "bar": "bottom",
+      "sound": "hit",
+      "entrance": "flash",
+      "texture": "grain",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
