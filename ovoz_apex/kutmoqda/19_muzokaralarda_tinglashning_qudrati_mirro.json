@@ -1,0 +1,71 @@
+{
+  "title": "Muzokaralarda tinglashning qudrati: Mirroring texnikasi",
+  "hook": "NIMAGA UCHUN USTUN",
+  "thumbnail_text": "MIRRORING SIR",
+  "scenes": [
+    {
+      "text": "Muzokaralarda bir daqiqada ishonchni qanday qurish mumkin?",
+      "keywords": "negotiation confidence tip"
+    },
+    {
+      "text": "Buning sirli kaliti – mirroring texnikasi.",
+      "keywords": "mirroring technique"
+    },
+    {
+      "text": "Bu usulda siz qarshi tomondan so'zlangan oxirgi uch so'zni takrorlaysiz.",
+      "keywords": "repeat last three words"
+    },
+    {
+      "text": "Ular bu so'zlarni takrorlaganda, miyalari yanada ochiq bo'ladi.",
+      "keywords": "brain openness negotiation"
+    },
+    {
+      "text": "Natijada ular ko'proq ma'lumot berib, sizga yo'nalish ko'rsatadi.",
+      "keywords": "information gathering sales"
+    },
+    {
+      "text": "Chris Voss, sobiq FBI muzokara mutaxassisi, bu metodni kitobida tasdiqladi.",
+      "keywords": "Chris Voss negotiation book"
+    },
+    {
+      "text": "Ushbu oddiy harakatni har bir mijoz bilan suhbatda sinab ko'ring.",
+      "keywords": "practice negotiation skill"
+    },
+    {
+      "text": "Bugun, keyingi qo'ng'iroqda qarshi tomondan oxirgi uch so'zni yozib, qayta ayting.",
+      "keywords": "call practice mirroring"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: takrorlash yoki qoldirish? Bir so'z yozing.",
+      "keywords": "audience poll decision"
+    }
+  ],
+  "description": "Bu video muzokaralarda mijozni ochish uchun oddiy, ammo juda samarali mirroring texnikasini tushuntiradi. Chris Vossning tajribasiga tayanib, har bir suhbatda qanday amalda qo'llash mumkinligini ko'rsatadi.\n\nManba: Chris Voss, \"Never Split the Difference\", Penguin, 2016",
+  "source": "Chris Voss, \"Never Split the Difference\", Penguin, 2016",
+  "tags": [
+    "muzokara",
+    "savdo",
+    "mirroring",
+    "ChrisVoss",
+    "biznes",
+    "sotuv",
+    "tips",
+    "negotiation",
+    "sales",
+    "communication",
+    "psixologiya",
+    "strategy"
+  ],
+  "hashtags": [
+    "#muzokara",
+    "#mirroring",
+    "#savdo",
+    "#biznes",
+    "#tips"
+  ],
+  "word_count": 79,
+  "verified_by": "omniroute/auto, kilo/meta/muse-ember-1.1:free",
+  "genre": "sotuv va muzokara bo'yicha oddiy maslahat",
+  "format": "SAVOL-JAVOB",
+  "model": "groq/openai/gpt-oss-120b"
+}

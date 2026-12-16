@@ -2323,6 +2323,27 @@
       "video_id": "D6-mAilbS3A",
       "instagram_id": null,
       "words": 105
+    },
+    {
+      "date": "2026-12-16T00:00:26+00:00",
+      "title": "O'qishni amalga aylantirishning bir yo'li",
+      "genre": "muvaffaqiyatli odamlarning kitob o'qish odati",
+      "format": "SAVOL-JAVOB",
+      "look": {
+        "grade": "cool",
+        "transition": "smoothleft",
+        "caption": "center_shadow",
+        "hook": "white_box",
+        "bar": "bottom",
+        "sound": "hit",
+        "entrance": "flash",
+        "texture": "grain",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "dPHFuC6JLCU",
+      "instagram_id": null,
+      "words": 85
     }
   ],
   "used_pexels_ids": [
@@ -3090,22 +3111,22 @@
     "pb229272",
     "pb366206",
     "pb4006",
-    "pb53305"
+    "pb53305",
+    "pb12127",
+    "pb122355",
+    "pb133988",
+    "pb136269",
+    "pb139804",
+    "pb202982",
+    "pb21941",
+    "pb258799",
+    "pb27444",
+    "pb296169",
+    "pb49500",
+    "pb85434"
   ],
-  "genre_index": 6,
+  "genre_index": 9,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "radial",
-      "caption": "middle_rise",
-      "hook": "white_box",
-      "bar": "top",
-      "sound": "hit",
-      "entrance": "blur",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "warm",
       "transition": "fadeblack",
@@ -3573,6 +3594,18 @@
       "texture": "breathe",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "cool",
+      "transition": "smoothleft",
+      "caption": "center_shadow",
+      "hook": "white_box",
+      "bar": "bottom",
+      "sound": "hit",
+      "entrance": "flash",
+      "texture": "grain",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }

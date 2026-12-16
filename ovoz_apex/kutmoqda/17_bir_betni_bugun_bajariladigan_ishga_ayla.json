@@ -1,0 +1,83 @@
+{
+  "title": "Bir betni bugun bajariladigan ishga aylantiring",
+  "hook": "BETNI ISHGA AYLANTIR",
+  "thumbnail_text": "BESH DAQIQALIK QADAM",
+  "scenes": [
+    {
+      "text": "Nega ko'p o'qigan odam kam natija oladi?",
+      "keywords": "man turning book page"
+    },
+    {
+      "text": "Kitobni yopgach, bilim ko'pincha shunchaki esda qoladi.",
+      "keywords": "book closing hands closeup"
+    },
+    {
+      "text": "Bilim harakatga aylansa, u odatga va natijaga aylanadi.",
+      "keywords": "runner tying shoes sunrise"
+    },
+    {
+      "text": "Bill Geyts yiliga taxminan ellikta kitob o'qiydi.",
+      "keywords": "man reading library aisle"
+    },
+    {
+      "text": "Muhimi, son emas, bitta fikrni bugun qo'llash.",
+      "keywords": "hands writing notebook cafe"
+    },
+    {
+      "text": "Bugun kitobdan bitta betni tanlang.",
+      "keywords": "finger tracing book line"
+    },
+    {
+      "text": "Besh daqiqa o'qing va bitta jumlani belgilang.",
+      "keywords": "pencil marking book page"
+    },
+    {
+      "text": "Shu jumladan bugun bajaradigan bitta kichik ish yozing.",
+      "keywords": "woman writing task notebook"
+    },
+    {
+      "text": "Bu ish oddiy, chunki bitta qadam boshlashni osonlashtiradi.",
+      "keywords": "person stepping stairs morning"
+    },
+    {
+      "text": "Natijada o'qish xotirada qoladi va darhol foyda beradi.",
+      "keywords": "man walking city sunrise"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: bir bet o'qish yoki bitta ish qilish?",
+      "keywords": "hiker choosing mountain trail"
+    },
+    {
+      "text": "Izohda bitta so'z yozing.",
+      "keywords": "hands typing phone comment"
+    }
+  ],
+  "description": "Ko'p o'qishning o'zi natija bermaydi. Bugun bitta betdan bitta fikr ajratib, uni darhol bajariladigan kichik ishga aylantiring. Shu oddiy qadam bilimni harakatga bog'laydi.\n\nManba: Bill Geytsning shaxsiy sahifasidagi yiliga taxminan ellik kitob o'qish haqidagi ma'lumoti; amaliy qadam — umumiy maslaha",
+  "source": "Bill Geytsning shaxsiy sahifasidagi yiliga taxminan ellik kitob o'qish haqidagi ma'lumoti; amaliy qadam — umumiy maslahat.",
+  "tags": [
+    "kitob o'qish",
+    "odatlar",
+    "o'zini rivojlantirish",
+    "muvaffaqiyat",
+    "kichik qadam",
+    "bilim",
+    "intizom",
+    "reading habits",
+    "self improvement",
+    "small steps",
+    "productivity",
+    "learning"
+  ],
+  "hashtags": [
+    "#kitob",
+    "#odatlar",
+    "#bilim",
+    "#muvaffaqiyat",
+    "#kichikqadam"
+  ],
+  "word_count": 87,
+  "verified_by": "groq/openai/gpt-oss-120b, kilo/meta/muse-ember-1.1:free",
+  "genre": "muvaffaqiyatli odamlarning kitob o'qish odati",
+  "format": "KICHIK QADAM",
+  "model": "omniroute/auto"
+}

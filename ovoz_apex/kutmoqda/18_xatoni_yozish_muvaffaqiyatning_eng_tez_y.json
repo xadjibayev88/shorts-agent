@@ -1,0 +1,79 @@
+{
+  "title": "Xatoni yozish muvaffaqiyatning eng tez yo'li",
+  "hook": "XATO — MA'LUMOT",
+  "thumbnail_text": "BES DAQIQA",
+  "scenes": [
+    {
+      "text": "Muvaffaqiyatsizlikni qanday foydaga aylantirish mumkin? Jeyms Dayson besh ming bir yuz yigirma olti marta muvaffaqiyatsiz prototip yasadi.",
+      "keywords": "man running sunrise"
+    },
+    {
+      "text": "U har bir sinovni yozib bordi va sababini qidirdi.",
+      "keywords": "hands writing notebook"
+    },
+    {
+      "text": "O'n besh yildan keyin ishlaydigan changyutgich yaratdi.",
+      "keywords": "engineer testing prototype"
+    },
+    {
+      "text": "Bu muhim, chunki yozilmagan xato qayta takrorlanadi.",
+      "keywords": "city skyline night drone"
+    },
+    {
+      "text": "Bugun besh daqiqada oxirgi muvaffaqiyatsizligingizni yozing.",
+      "keywords": "woman working laptop cafe"
+    },
+    {
+      "text": "Uning sababini bitta oddiy gapda ayting.",
+      "keywords": "closeup pen paper"
+    },
+    {
+      "text": "Keyin bitta kichik tuzatishni darhol sinab ko'ring.",
+      "keywords": "hands adjusting machine"
+    },
+    {
+      "text": "Yozish xatoni hissiyotdan aniq ma'lumotga aylantiradi.",
+      "keywords": "mountain summit hiker"
+    },
+    {
+      "text": "Shuning uchun keyingi urinish sizga aniqroq yo'l ko'rsatadi.",
+      "keywords": "luxury car night city"
+    },
+    {
+      "text": "Besh daqiqa katta vaqt emas, ammo takroriy xatoni to'xtatadi.",
+      "keywords": "sunrise road cyclist"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: yozish yoki unutish? Izohda bitta so'z yozing.",
+      "keywords": "person thinking window light"
+    }
+  ],
+  "description": "Jeyms Dayson minglab muvaffaqiyatsiz prototipdan keyin ishlaydigan changyutgich yaratdi.\nBugun besh daqiqada xatoni yozib, bitta tuzatishni sinab ko'ring.\nXato hissiyot emas, ma'lumot bo'lsin.\n\nManba: Jeyms Daysonning 5126 muvaffaqiyatsiz prototipi haqidagi ochiq ma'lumotlar va Dyson tarixi; amaliy qadam — umumiy maslah",
+  "source": "Jeyms Daysonning 5126 muvaffaqiyatsiz prototipi haqidagi ochiq ma'lumotlar va Dyson tarixi; amaliy qadam — umumiy maslahat.",
+  "tags": [
+    "muvaffaqiyatsizlik",
+    "qayta turish",
+    "xato",
+    "intizom",
+    "o'zini rivojlantirish",
+    "biznes saboqlari",
+    "jeyms dayson",
+    "dyson",
+    "failure",
+    "comeback",
+    "discipline",
+    "learning"
+  ],
+  "hashtags": [
+    "#muvaffaqiyatsizlik",
+    "#qayta_turish",
+    "#xato",
+    "#intizom",
+    "#biznes"
+  ],
+  "word_count": 93,
+  "verified_by": "groq/openai/gpt-oss-120b, kilo/meta/muse-ember-1.1:free",
+  "genre": "muvaffaqiyatsizlikdan keyin qayta turish haqida haqiqiy misol",
+  "format": "KICHIK QADAM",
+  "model": "omniroute/auto"
+}
