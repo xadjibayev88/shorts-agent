@@ -1,0 +1,73 @@
+{
+  "title": "Telefonni boshqa xonaga qo'yish siri",
+  "hook": "DIQQAT QAYERDA",
+  "thumbnail_text": "XONA SIRI",
+  "scenes": [
+    {
+      "text": "Telefon qo'lingizda bo'lsa, diqqat qayerda qoladi?",
+      "keywords": "confused man thinking office"
+    },
+    {
+      "text": "O'zingizga savol bering: telefon menga hozir foyda beryaptimi yoki diqqatimni o'g'irlayaptimi?",
+      "keywords": "man holding phone walking"
+    },
+    {
+      "text": "Javobni darhol bermang. Avval qo'lingizdagi ishni bir qatorga yozing.",
+      "keywords": "woman writing notebook desk"
+    },
+    {
+      "text": "Keyin telefonni ko'rinmaydigan joyga qo'ying. Masalan, boshqa xonaga yoki yopiq tortmaga.",
+      "keywords": "person putting phone drawer"
+    },
+    {
+      "text": "Nega bu muhim? Telefon yonida bo'lsa, u diqqatni chalg'itishi mumkin.",
+      "keywords": "person working laptop cafe"
+    },
+    {
+      "text": "Bugun bitta qadam qiling: ish boshlashdan oldin telefonni boshqa xonaga qo'ying.",
+      "keywords": "hand placing phone cabinet"
+    },
+    {
+      "text": "Yigirma besh daqiqa xabar va qo'ng'iroqqa qaramang.",
+      "keywords": "woman typing laptop focused"
+    },
+    {
+      "text": "Qo'l cho'zilsa, avval nafas oling. Keyin vazifani bir qatorga yozing.",
+      "keywords": "man breathing window morning"
+    },
+    {
+      "text": "Shu kichik to'siq diqqatni qaytaradi.",
+      "keywords": "runner sprinting city sunrise"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: telefon stol ustida yoki boshqa xonada? Izohda bitta so'z yozing.",
+      "keywords": "two paths forest drone"
+    }
+  ],
+  "description": "Telefonni ish vaqtida boshqa xonaga qo'yish diqqatni saqlashga yordam beradi. Bugun yigirma besh daqiqalik sinovni boshlang. Natijani izohda bitta so'z bilan yozing.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "diqqat",
+    "telefon qaramligi",
+    "fokus",
+    "odat",
+    "samaradorlik",
+    "motivatsiya",
+    "attention",
+    "focus",
+    "productivity",
+    "phone habit"
+  ],
+  "hashtags": [
+    "#diqqat",
+    "#telefon",
+    "#odat",
+    "#samaradorlik",
+    "#motivatsiya"
+  ],
+  "word_count": 94,
+  "verified_by": "groq/openai/gpt-oss-120b, ovh/Meta-Llama-3_3-70B-Instruct",
+  "genre": "diqqatni jamlash va telefon qaramligidan qutulish",
+  "format": "SAVOL-JAVOB",
+  "model": "omniroute/auto"
+}

@@ -2344,6 +2344,27 @@
       "video_id": "dPHFuC6JLCU",
       "instagram_id": null,
       "words": 85
+    },
+    {
+      "date": "2026-12-16T15:04:39+00:00",
+      "title": "Bir betni bugun bajariladigan ishga aylantiring",
+      "genre": "muvaffaqiyatli odamlarning kitob o'qish odati",
+      "format": "KICHIK QADAM",
+      "look": {
+        "grade": "warm",
+        "transition": "dissolve",
+        "caption": "low_slide",
+        "hook": "outline_big",
+        "bar": "thin",
+        "sound": "whoosh_hit",
+        "entrance": "punch",
+        "texture": "leak",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "iG4Mp9lXV1E",
+      "instagram_id": null,
+      "words": 87
     }
   ],
   "used_pexels_ids": [
@@ -3123,22 +3144,22 @@
     "pb27444",
     "pb296169",
     "pb49500",
-    "pb85434"
+    "pb85434",
+    "pb135898",
+    "pb139361",
+    "pb142641",
+    "pb215093",
+    "pb22130",
+    "pb22592",
+    "pb3626",
+    "pb38916",
+    "pb38918",
+    "pb44702",
+    "pb7924",
+    "pb9085"
   ],
-  "genre_index": 9,
+  "genre_index": 10,
   "looks": [
-    {
-      "grade": "warm",
-      "transition": "fadeblack",
-      "caption": "center_pop",
-      "hook": "black_box",
-      "bar": "bottom",
-      "sound": "whoosh",
-      "entrance": "punch",
-      "texture": "breathe",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "vivid",
       "transition": "zoomin",
@@ -3606,6 +3627,18 @@
       "texture": "grain",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "warm",
+      "transition": "dissolve",
+      "caption": "low_slide",
+      "hook": "outline_big",
+      "bar": "thin",
+      "sound": "whoosh_hit",
+      "entrance": "punch",
+      "texture": "leak",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
