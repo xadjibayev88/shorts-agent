@@ -1,0 +1,49 @@
+{
+  "title": "Quyosh tizimi massasining deyarli hammasi bitta jismda",
+  "hook": "Quyosh tizimi massasining 99,86 foizi bitta jismda.",
+  "thumbnail_text": "99,86%",
+  "scenes": [
+    {
+      "text": "Quyosh tizimidagi barcha jismlarning umumiy massasini yig'sak, uning 99,86 foizi Quyoshga tegishli.",
+      "keywords": "sun solar flare",
+      "say": "Quyosh tizimidagi barcha jismlarning umumiy massasini yig'sak, uning to'qson to'qqiz butun sakson olti foizi Quyoshga tegishli."
+    },
+    {
+      "text": "Qolgan 0,14 foizning katta qismi Yupiterga to'g'ri keladi.",
+      "keywords": "jupiter planet",
+      "say": "Qolgan nol butun o'n to'rt foizning katta qismi Yupiterga to'g'ri keladi."
+    },
+    {
+      "text": "Yupiter Yerdan taxminan 318 marta og'ir.",
+      "keywords": "jupiter earth comparison",
+      "say": "Yupiter Yerdan taxminan uch yuz o'n sakkiz marta og'ir."
+    },
+    {
+      "text": "Quyoshning ichiga esa bir million uch yuz mingdan ortiq Yerga teng hajm sig'adi.",
+      "keywords": "sun earth size",
+      "say": "Quyoshning ichiga esa bir million uch yuz mingdan ortiq Yerga teng hajm sig'adi."
+    }
+  ],
+  "description": "Quyosh tizimidagi barcha jismlar massasining taxminan 99,86 foizi Quyoshga tegishli. Qolgan sayyoralar, yo'ldoshlar va asteroidlarning ulushi juda kichik; ularning katta qismi Yupiterda. Quyosh hajmiga bir million uch yuz mingdan ortiq Yer sig'adi.\n\nQaysi osmon jismi haqida keyingi hikoyani xohlaysiz? Izohda yozing.",
+  "source": "Tekshiruv 2026-12-16 (fakt-tekshiruvchi: TRUE, tuzatishlardan keyin). Quyosh Quyosh tizimi massasining 99,86 foizi; Yupiter Yerdan ~318 marta og'ir (317,83); Quyosh hajmi ~1,3 million Yer. https://en.wikipedia.org/wiki/Solar_System ; https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html ; https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html ; https://science.nasa.gov/sun/facts/",
+  "tags": [
+    "Quyosh",
+    "Quyosh tizimi",
+    "Yupiter",
+    "kosmos",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#kosmos",
+    "#uzbek"
+  ],
+  "names": {
+    "Yupiter": "Jupiter",
+    "Yupiterga": "Jupiter"
+  }
+}

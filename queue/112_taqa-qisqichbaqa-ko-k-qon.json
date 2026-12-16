@@ -1,0 +1,45 @@
+{
+  "title": "Nega bu hayvonning qoni ko'k?",
+  "hook": "Nega bu hayvonning qoni ko'k?",
+  "thumbnail_text": "KO'K QON",
+  "scenes": [
+    {
+      "text": "Taqa qisqichbaqaning qoni ko'k. Unda temir emas, mis bor.",
+      "keywords": "horseshoe crab beach",
+      "say": "Taqa qisqichbaqaning qoni ko'k. Unda temir emas, mis bor."
+    },
+    {
+      "text": "Kislorodni tashiydigan oqsil mis asosida ishlaydi, shuning uchun qon ko'k.",
+      "keywords": "blue liquid laboratory",
+      "say": "Kislorodni tashiydigan oqsil mis asosida ishlaydi. Shuning uchun qon ko'k."
+    },
+    {
+      "text": "Bu qon bakteriya zaharini sezadi, shuning uchun laboratoriyalarda ukol va dorilar tozaligini tekshirishda ishlatilgan.",
+      "keywords": "laboratory vial medicine",
+      "say": "Bu qon bakteriya zaharini sezadi. Shuning uchun laboratoriyalarda ukol va dorilar tozaligini tekshirishda ishlatilgan."
+    },
+    {
+      "text": "Bu hayvonning qadimgi qarindoshlari Yerda 400 million yildan ortiq oldin ham yashagan.",
+      "keywords": "ancient horseshoe crab",
+      "say": "Bu hayvonning qadimgi qarindoshlari Yerda to'rt yuz million yildan ortiq oldin ham yashagan."
+    }
+  ],
+  "description": "Taqa qisqichbaqaning qoni ko'k: unda kislorodni temir emas, mis tutgan oqsil tashiydi. Qonidagi moddalar bakteriya zaharini sezadi, shuning uchun laboratoriyalarda dori va ukollar tozaligini tekshirishda ishlatilgan.\n\nQaysi hayvon haqida keyingi hikoyani xohlaysiz? Izohda yozing.",
+  "source": "Tekshiruv 2026-12-16 (fakt-tekshiruvchi: TRUE, tuzatishlardan keyin; 'to'rt yuz million yildan ortiq' — Xiphosura qoldiqlari ~480 mln yil, Ordovik, faqat Wikipedia, past-o'rta ishonch). Mis asosli qon oqsili (rang haqidagi izoh olib tashlandi); LAL (amebotsit lizati) endotoksinni aniqlaydi va ukol/dori sifatini tekshirishda ishlatilgan. https://en.wikipedia.org/wiki/Horseshoe_crab ; https://blog.ansi.org/ansi/how-horseshoe-crabs-blood-keeps-medicine-safe/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6200278 ; https://www.biomerieux.com/corp/en/blog/pharmaceutical-qc/what-horseshoe-crabs-have-to-do-with-vaccine-development-and-why.html",
+  "tags": [
+    "taqa qisqichbaqa",
+    "ko'k qon",
+    "hayvonlar",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#hayvonlar",
+    "#uzbek"
+  ],
+  "names": {}
+}
