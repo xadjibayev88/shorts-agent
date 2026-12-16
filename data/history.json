@@ -1155,6 +1155,27 @@
       "video_id": "HEra5GxcQss",
       "instagram_id": null,
       "words": 50
+    },
+    {
+      "date": "2026-12-16T00:51:25+00:00",
+      "title": "Ilon tilini chiqarib hid zarralarini yig'adi",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "cool",
+        "transition": "circleopen",
+        "caption": "upper_bounce",
+        "hook": "white_box",
+        "bar": "none",
+        "sound": "whoosh_riser",
+        "entrance": "punch",
+        "texture": "breathe",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "GI5RcyEYGG0",
+      "instagram_id": null,
+      "words": 32
     }
   ],
   "used_pexels_ids": [
@@ -1578,22 +1599,14 @@
     "pb135035",
     "pb244242",
     "pb31773",
-    "pb76607"
+    "pb76607",
+    "pb102632",
+    "pb111133",
+    "pb111135",
+    "pb146345"
   ],
   "genre_index": 4,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "wipeup",
-      "caption": "center_shadow",
-      "hook": "middle_zoom",
-      "bar": "top",
-      "sound": "hit",
-      "entrance": "punch",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "none"
-    },
     {
       "grade": "vivid",
       "transition": "circleopen",
@@ -2061,6 +2074,18 @@
       "texture": "grain_leak",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "cool",
+      "transition": "circleopen",
+      "caption": "upper_bounce",
+      "hook": "white_box",
+      "bar": "none",
+      "sound": "whoosh_riser",
+      "entrance": "punch",
+      "texture": "breathe",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
