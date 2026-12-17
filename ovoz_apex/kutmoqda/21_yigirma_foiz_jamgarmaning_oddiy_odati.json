@@ -1,0 +1,83 @@
+{
+  "title": "Yigirma foiz: jamg'armaning oddiy odati",
+  "hook": "YIGIRMA FOIZ",
+  "thumbnail_text": "PUL XARITASI",
+  "scenes": [
+    {
+      "text": "Yigirma foiz — pulingizning ko'rinmas qismi.",
+      "keywords": "hands counting money"
+    },
+    {
+      "text": "Elizabet Uorren va Emiliya Uorren Tayagi ikki ming beshinchi yilda bu nisbatni ommalashtirgan.",
+      "keywords": "woman writing notebook desk"
+    },
+    {
+      "text": "Ular ellik, o'ttiz, yigirma nisbatini taklif qilgan: yarmi ehtiyoj, o'ttiz foizi xohish, yigirma foizi jamg'arma.",
+      "keywords": "city skyline night drone"
+    },
+    {
+      "text": "Bu raqam nima uchun muhim? Chunki pul ko'pincha ko'rinmas tarzda yo'qoladi.",
+      "keywords": "coffee shop receipt closeup"
+    },
+    {
+      "text": "Kichik xarajatlar odatga aylanadi va oy oxirida sezilmaydi.",
+      "keywords": "wallet opening closeup"
+    },
+    {
+      "text": "Masalan, kuniga besh ming so'm mayda xarajat oyiga bir yuz ellik ming so'm bo'ladi.",
+      "keywords": "hands sorting coins table"
+    },
+    {
+      "text": "Shuning uchun qoida xarajatni uchga ajratishni o'rgatadi.",
+      "keywords": "notebook pen planning"
+    },
+    {
+      "text": "Bugun qiladigan bitta qadam: bir haftalik xarajatlarni uchta ustunga yozing.",
+      "keywords": "calendar planner desk"
+    },
+    {
+      "text": "Majburiy, xohish va jamg'arma. Ko'p emas, faqat bir hafta.",
+      "keywords": "thoughtful man window city"
+    },
+    {
+      "text": "Bu odat pulni boshqarishni emas, qarorlaringizni ko'rishga yordam beradi.",
+      "keywords": "hands closing wallet"
+    },
+    {
+      "text": "Ertaga birinchi ustundagi ortiqcha narsani topasiz.",
+      "keywords": "silhouette walking bridge"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: yozish yoki o'ylash? Izohda bitta so'z yozing.",
+      "keywords": "young man running sunrise"
+    }
+  ],
+  "description": "Yigirma foizli jamg'arma odati haqida qisqa video. Xarajatlarni uchta ustunga ajratib, bir hafta kuzatish taklif qilinadi. Bu moliyaviy maslahat emas, oddiy odat haqida.\n\nManba: Elizabet Uorren va Emiliya Uorren Tayagi, All Your Worth: The Ultimate Lifetime Money Plan, ikki ming beshinchi yil",
+  "source": "Elizabet Uorren va Emiliya Uorren Tayagi, All Your Worth: The Ultimate Lifetime Money Plan, ikki ming beshinchi yil",
+  "tags": [
+    "jamg'arma",
+    "tejash",
+    "xarajat nazorati",
+    "pul odati",
+    "byudjet odati",
+    "shaxsiy rivojlanish",
+    "motivatsiya",
+    "saving habits",
+    "money mindset",
+    "budgeting",
+    "business habits",
+    "shorts"
+  ],
+  "hashtags": [
+    "#jamgarma",
+    "#tejash",
+    "#xarajatnazorati",
+    "#pulodati",
+    "#motivatsiya"
+  ],
+  "word_count": 118,
+  "verified_by": "groq/openai/gpt-oss-120b, ovh/Meta-Llama-3_3-70B-Instruct",
+  "genre": "pul bilan bog'liq foydali odat (tejash, xarajatni nazorat qilish, jamg'arma)",
+  "format": "BITTA RAQAM",
+  "model": "omniroute/auto"
+}

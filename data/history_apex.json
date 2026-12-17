@@ -2365,6 +2365,27 @@
       "video_id": "iG4Mp9lXV1E",
       "instagram_id": null,
       "words": 87
+    },
+    {
+      "date": "2026-12-17T10:46:16+00:00",
+      "title": "Xatoni yozish muvaffaqiyatning eng tez yo'li",
+      "genre": "muvaffaqiyatsizlikdan keyin qayta turish haqida haqiqiy misol",
+      "format": "KICHIK QADAM",
+      "look": {
+        "grade": "moody",
+        "transition": "slideup",
+        "caption": "middle_rise",
+        "hook": "black_box",
+        "bar": "top",
+        "sound": "whoosh_riser",
+        "entrance": "blur",
+        "texture": "grain_leak",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "KUiZ3lpZEu4",
+      "instagram_id": null,
+      "words": 93
     }
   ],
   "used_pexels_ids": [
@@ -3156,22 +3177,21 @@
     "pb38918",
     "pb44702",
     "pb7924",
-    "pb9085"
+    "pb9085",
+    "pb147898",
+    "pb173201",
+    "pb197483",
+    "pb203665",
+    "pb21116",
+    "pb22601",
+    "pb232696",
+    "pb46989",
+    "pb47141",
+    "pb8424",
+    "pb86242"
   ],
-  "genre_index": 10,
+  "genre_index": 1,
   "looks": [
-    {
-      "grade": "vivid",
-      "transition": "zoomin",
-      "caption": "center_shadow",
-      "hook": "top_slide",
-      "bar": "none",
-      "sound": "whoosh_hit",
-      "entrance": "flash",
-      "texture": "grain",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "cool",
       "transition": "slideup",
@@ -3639,6 +3659,18 @@
       "texture": "leak",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "moody",
+      "transition": "slideup",
+      "caption": "middle_rise",
+      "hook": "black_box",
+      "bar": "top",
+      "sound": "whoosh_riser",
+      "entrance": "blur",
+      "texture": "grain_leak",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }
