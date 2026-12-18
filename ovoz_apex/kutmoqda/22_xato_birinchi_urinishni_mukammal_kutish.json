@@ -1,0 +1,73 @@
+{
+  "title": "Xato: birinchi urinishni mukammal kutish",
+  "hook": "MUKAMMAL KUTISH",
+  "thumbnail_text": "SINOVDAN SABOQ",
+  "scenes": [
+    {
+      "text": "Birinchi muvaffaqiyatsizlik sizni to'xtatadimi?",
+      "keywords": "young man thinking window"
+    },
+    {
+      "text": "Ko'p odam birinchi versiyani darhol mukammal bo'lishini kutadi.",
+      "keywords": "frustrated designer desk"
+    },
+    {
+      "text": "Bu xato yangi g'oyani tezda tashlab ketishga olib keladi.",
+      "keywords": "person walking away city"
+    },
+    {
+      "text": "Jeyms Dayson changyutgichni yaratishda besh ming bir yuz yigirma yetti namuna sinab ko'rgan.",
+      "keywords": "engineer workshop prototype"
+    },
+    {
+      "text": "U har bir sinovdan saboq olib, keyingi namunasini yaxshilagan.",
+      "keywords": "hands repairing machine"
+    },
+    {
+      "text": "Shu sababli bu oddiy takrorlash emas, aniq yaxshilash bo'lgan.",
+      "keywords": "focused craftsman tools"
+    },
+    {
+      "text": "Bugun o'z ishingizdagi bitta kichik urinishni tanlab, uni bir kishiga ko'rsating.",
+      "keywords": "woman presenting laptop cafe"
+    },
+    {
+      "text": "Fikr oling, bitta joyni o'zgartiring va yana sinang.",
+      "keywords": "team feedback meeting"
+    },
+    {
+      "text": "Mukammallik emas, harakatdagi tuzatish sizni oldinga olib boradi.",
+      "keywords": "runner sunrise road"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: kutish yoki sinash? Izohda bitta so'z yozing.",
+      "keywords": "choice crossroads silhouette"
+    }
+  ],
+  "description": "Jeyms Dayson birinchi changyutgichni yaratishdan oldin minglab namuna sinab ko'rgan. Bu video birinchi urinishdagi xatoni va uni tuzatish yo'lini ko'rsatadi. Bugun bitta kichik urinishni sinab ko'rish mumkin.\n\nManba: James Dyson intervyulari va Dyson kompaniyasi tarixi: birinchi changyutgichgacha 5 127 namuna.",
+  "source": "James Dyson intervyulari va Dyson kompaniyasi tarixi: birinchi changyutgichgacha 5 127 namuna.",
+  "tags": [
+    "Jeyms Dayson",
+    "tadbirkorlik",
+    "xato va saboq",
+    "mahsulot yaratish",
+    "intizom",
+    "motivatsiya",
+    "biznes saboqlari",
+    "startap",
+    "shorts",
+    "reels"
+  ],
+  "hashtags": [
+    "#JeymsDayson",
+    "#tadbirkorlik",
+    "#motivatsiya",
+    "#biznes",
+    "#shorts"
+  ],
+  "word_count": 90,
+  "verified_by": "groq/openai/gpt-oss-120b, mistral/ministral-14b-2512",
+  "genre": "mashhur tadbirkorning haqiqiy hayotidan bitta saboq",
+  "format": "XATO VA SABOQ",
+  "model": "omniroute/auto"
+}

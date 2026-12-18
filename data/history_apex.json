@@ -2386,6 +2386,27 @@
       "video_id": "KUiZ3lpZEu4",
       "instagram_id": null,
       "words": 93
+    },
+    {
+      "date": "2026-12-18T10:12:28+00:00",
+      "title": "Muzokaralarda tinglashning qudrati: Mirroring texnikasi",
+      "genre": "sotuv va muzokara bo'yicha oddiy maslahat",
+      "format": "SAVOL-JAVOB",
+      "look": {
+        "grade": "vivid",
+        "transition": "fadeblack",
+        "caption": "lower_fade",
+        "hook": "middle_zoom",
+        "bar": "none",
+        "sound": "whoosh",
+        "entrance": "flash",
+        "texture": "breathe",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "8Sphe73rAbU",
+      "instagram_id": null,
+      "words": 79
     }
   ],
   "used_pexels_ids": [
@@ -3188,22 +3209,19 @@
     "pb46989",
     "pb47141",
     "pb8424",
-    "pb86242"
+    "pb86242",
+    "pb11832",
+    "pb124062",
+    "pb13053",
+    "pb1311",
+    "pb143434",
+    "pb15522",
+    "pb212001",
+    "pb44639",
+    "pb98476"
   ],
-  "genre_index": 1,
+  "genre_index": 2,
   "looks": [
-    {
-      "grade": "cool",
-      "transition": "slideup",
-      "caption": "lower_fade",
-      "hook": "middle_zoom",
-      "bar": "bottom",
-      "sound": "whoosh_riser",
-      "entrance": "blur",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "teal_orange",
       "transition": "dissolve",
@@ -3671,6 +3689,18 @@
       "texture": "grain_leak",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "vivid",
+      "transition": "fadeblack",
+      "caption": "lower_fade",
+      "hook": "middle_zoom",
+      "bar": "none",
+      "sound": "whoosh",
+      "entrance": "flash",
+      "texture": "breathe",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
