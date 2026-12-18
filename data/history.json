@@ -1218,6 +1218,27 @@
       "video_id": "UAF_5UbB9uE",
       "instagram_id": null,
       "words": 45
+    },
+    {
+      "date": "2026-12-18T10:52:58+00:00",
+      "title": "Venera o'z o'qi atrofida 243 Yer kunida aylanadi",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "warm",
+        "transition": "wipeup",
+        "caption": "center_pop",
+        "hook": "white_box",
+        "bar": "bottom",
+        "sound": "whoosh_hit",
+        "entrance": "flash",
+        "texture": "breathe",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "ejLVvg5Ffio",
+      "instagram_id": null,
+      "words": 33
     }
   ],
   "used_pexels_ids": [
@@ -1653,22 +1674,14 @@
     "pb33241",
     "pb45705",
     "pb74255",
-    "pb92545"
+    "pb92545",
+    "pb127432",
+    "pb354880",
+    "pb50034",
+    "pb9536"
   ],
   "genre_index": 4,
   "looks": [
-    {
-      "grade": "cool",
-      "transition": "cut",
-      "caption": "lower_fade",
-      "hook": "outline_big",
-      "bar": "top",
-      "sound": "hit",
-      "entrance": "punch",
-      "texture": "grain",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
     {
       "grade": "film",
       "transition": "zoomin",
@@ -2136,6 +2149,18 @@
       "texture": "leak",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "warm",
+      "transition": "wipeup",
+      "caption": "center_pop",
+      "hook": "white_box",
+      "bar": "bottom",
+      "sound": "whoosh_hit",
+      "entrance": "flash",
+      "texture": "breathe",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
