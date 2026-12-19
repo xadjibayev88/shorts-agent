@@ -1,0 +1,51 @@
+{
+ "scenes": [
+  {
+   "type": "icon",
+   "prop": "planet",
+   "sub": "VENERA",
+   "caption": "BILARMIDINGIZ?",
+   "dur": 3
+  },
+  {
+   "type": "year",
+   "value": 1970,
+   "from": 1950,
+   "top": "15-DEKABR",
+   "caption": "1970 YIL",
+   "dur": 3
+  },
+  {
+   "type": "icon",
+   "prop": "rocket",
+   "sub": "VENERA-7",
+   "caption": "BIRINCHI QO'NISH",
+   "dur": 3.2
+  },
+  {
+   "type": "number",
+   "value": 23,
+   "from": 0,
+   "suffix": " DAQ",
+   "top": "SIGNAL",
+   "label": "DAQIQA",
+   "caption": "23 DAQIQA SIGNAL",
+   "dur": 3.2
+  },
+  {
+   "type": "number",
+   "value": 450,
+   "from": 0,
+   "suffix": "°",
+   "top": "SIRTDA",
+   "label": "DARAJADAN ORTIQ",
+   "caption": "450 DARAJA ISSIQ",
+   "dur": 3.2
+  },
+  {
+   "type": "ending",
+   "caption": "OBUNA BO'LING",
+   "dur": 3.5
+  }
+ ]
+}

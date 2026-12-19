@@ -1,0 +1,80 @@
+{
+ "scenes": [
+  {
+   "type": "icon",
+   "prop": "whale",
+   "sub": "KO'K KIT",
+   "caption": "BILARMIDINGIZ?",
+   "dur": 3
+  },
+  {
+   "type": "number",
+   "value": 180,
+   "from": 0,
+   "suffix": " KG",
+   "top": "YURAGI",
+   "label": "KILOGRAMM",
+   "caption": "180 KILOGRAMM",
+   "dur": 3.2
+  },
+  {
+   "type": "icon",
+   "prop": "heart",
+   "sub": "ODAMDA: 300 G",
+   "caption": "ODAMNIKI ATIGI 300 G",
+   "dur": 3
+  },
+  {
+   "type": "split",
+   "left": {
+    "top": "ODAM",
+    "value": "0.3",
+    "label": "KG",
+    "color": [
+     255,
+     120,
+     140
+    ]
+   },
+   "right": {
+    "top": "KIT",
+    "value": "180",
+    "label": "KG",
+    "color": [
+     90,
+     170,
+     255
+    ]
+   },
+   "caption": "600 BAROBAR OG'IR",
+   "dur": 3
+  },
+  {
+   "type": "year",
+   "value": 2014,
+   "from": 1990,
+   "top": "KANADA",
+   "caption": "2014 YIL",
+   "dur": 3
+  },
+  {
+   "type": "icon",
+   "prop": "heart",
+   "sub": "SAQLAB QOLINDI",
+   "caption": "BIRINCHI MARTA",
+   "dur": 3
+  },
+  {
+   "type": "character",
+   "label": "MUZEY",
+   "arm_up": true,
+   "caption": "TORONTO MUZEYI",
+   "dur": 3
+  },
+  {
+   "type": "ending",
+   "caption": "OBUNA BO'LING",
+   "dur": 3.5
+  }
+ ]
+}

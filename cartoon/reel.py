@@ -241,10 +241,86 @@ def draw_prop(d, kind, x, y, k):
             d.rectangle([x - 60, y + yy - 12, x + 60, y + yy + 12], fill=(120, 120, 130))
 
 
+# Bilarmidingiz (faktlar) uchun qo'shimcha chizmalar (egasi 2026-12-19: faktlarni multfilm qilib).
+def draw_fact_prop(d, kind, x, y, k):
+    O = (0, 0, 0)
+    if kind == "heart":
+        d.ellipse([x - 150 * k, y - 150 * k, x + 10 * k, y + 10 * k], fill=(230, 40, 70), outline=O, width=6)
+        d.ellipse([x - 10 * k, y - 150 * k, x + 150 * k, y + 10 * k], fill=(230, 40, 70), outline=O, width=6)
+        d.polygon([(x - 146 * k, y - 50 * k), (x + 146 * k, y - 50 * k), (x, y + 170 * k)], fill=(230, 40, 70))
+        d.ellipse([x - 110 * k, y - 120 * k, x - 60 * k, y - 80 * k], fill=(255, 150, 170))
+    elif kind == "whale":
+        d.ellipse([x - 260 * k, y - 120 * k, x + 160 * k, y + 110 * k], fill=(40, 110, 200), outline=O, width=6)
+        d.polygon([(x + 140 * k, y - 10 * k), (x + 280 * k, y - 110 * k), (x + 260 * k, y + 10 * k), (x + 290 * k, y + 100 * k)], fill=(40, 110, 200), outline=O)
+        d.chord([x - 240 * k, y - 20 * k, x + 120 * k, y + 110 * k], 0, 180, fill=(170, 210, 240))
+        d.ellipse([x - 170 * k, y - 50 * k, x - 140 * k, y - 20 * k], fill=O)
+        for i in range(3):
+            d.line([x - 60 * k + i * 25 * k, y - 120 * k, x - 80 * k + i * 30 * k, y - 220 * k], fill=(150, 210, 255), width=10)
+    elif kind == "frog":
+        d.ellipse([x - 170 * k, y - 80 * k, x + 170 * k, y + 140 * k], fill=(70, 180, 80), outline=O, width=6)
+        for ex in (-90, 90):
+            d.ellipse([x + (ex - 55) * k, y - 170 * k, x + (ex + 55) * k, y - 60 * k], fill=(70, 180, 80), outline=O, width=6)
+            d.ellipse([x + (ex - 32) * k, y - 145 * k, x + (ex + 32) * k, y - 85 * k], fill=(255, 255, 255))
+            d.ellipse([x + (ex - 14) * k, y - 128 * k, x + (ex + 14) * k, y - 100 * k], fill=O)
+        d.arc([x - 100 * k, y - 20 * k, x + 100 * k, y + 70 * k], 20, 160, fill=O, width=8)
+    elif kind == "ice":
+        d.rounded_rectangle([x - 180 * k, y - 180 * k, x + 180 * k, y + 180 * k], radius=40, fill=(200, 235, 255), outline=(255, 255, 255), width=10)
+        d.line([x - 120 * k, y - 120 * k, x - 40 * k, y - 40 * k], fill=(255, 255, 255), width=14)
+        for a in range(6):
+            r = math.radians(a * 60)
+            d.line([x, y, x + math.cos(r) * 110 * k, y + math.sin(r) * 110 * k], fill=(90, 160, 230), width=10)
+    elif kind == "starfish":
+        pts = []
+        for i in range(10):
+            r = (190 if i % 2 == 0 else 75) * k
+            a = math.radians(-90 + i * 36)
+            pts.append((x + math.cos(a) * r, y + math.sin(a) * r))
+        d.polygon(pts, fill=(255, 120, 60), outline=O)
+        for i in range(0, 10, 2):
+            px, py = pts[i]
+            d.ellipse([px - 14, py - 14, px + 14, py + 14], fill=(255, 255, 255), outline=O, width=3)
+            d.ellipse([px - 6, py - 6, px + 6, py + 6], fill=O)
+    elif kind == "eye":
+        d.ellipse([x - 230 * k, y - 120 * k, x + 230 * k, y + 120 * k], fill=(255, 255, 255), outline=O, width=8)
+        d.ellipse([x - 100 * k, y - 100 * k, x + 100 * k, y + 100 * k], fill=(200, 140, 40))
+        d.ellipse([x - 45 * k, y - 45 * k, x + 45 * k, y + 45 * k], fill=O)
+        d.ellipse([x - 30 * k, y - 75 * k, x, y - 45 * k], fill=(255, 255, 255))
+    elif kind == "planet":
+        d.ellipse([x - 170 * k, y - 170 * k, x + 170 * k, y + 170 * k], fill=(240, 180, 70), outline=O, width=6)
+        d.ellipse([x - 120 * k, y - 60 * k, x - 20 * k, y], fill=(220, 150, 50))
+        d.ellipse([x + 30 * k, y + 40 * k, x + 110 * k, y + 100 * k], fill=(220, 150, 50))
+        d.ellipse([x - 150 * k, y + 60 * k, x - 90 * k, y + 110 * k], fill=(255, 215, 120))
+    elif kind == "rocket":
+        d.polygon([(x, y - 240 * k), (x + 80 * k, y - 80 * k), (x + 80 * k, y + 120 * k), (x - 80 * k, y + 120 * k), (x - 80 * k, y - 80 * k)], fill=(240, 240, 245), outline=O)
+        d.ellipse([x - 40 * k, y - 90 * k, x + 40 * k, y - 10 * k], fill=(90, 170, 255), outline=O, width=5)
+        d.polygon([(x - 80 * k, y + 40 * k), (x - 150 * k, y + 160 * k), (x - 80 * k, y + 120 * k)], fill=(220, 40, 50))
+        d.polygon([(x + 80 * k, y + 40 * k), (x + 150 * k, y + 160 * k), (x + 80 * k, y + 120 * k)], fill=(220, 40, 50))
+        d.polygon([(x - 50 * k, y + 120 * k), (x + 50 * k, y + 120 * k), (x, y + 260 * k)], fill=(255, 170, 30))
+    elif kind == "bird":
+        d.ellipse([x - 150 * k, y - 80 * k, x + 120 * k, y + 90 * k], fill=(80, 160, 240), outline=O, width=6)
+        d.polygon([(x - 40 * k, y - 20 * k), (x + 60 * k, y - 200 * k), (x + 90 * k, y - 10 * k)], fill=(50, 120, 210), outline=O)
+        d.ellipse([x + 80 * k, y - 120 * k, x + 190 * k, y - 10 * k], fill=(80, 160, 240), outline=O, width=6)
+        d.polygon([(x + 185 * k, y - 70 * k), (x + 250 * k, y - 55 * k), (x + 185 * k, y - 40 * k)], fill=(255, 180, 40))
+        d.ellipse([x + 130 * k, y - 85 * k, x + 155 * k, y - 60 * k], fill=O)
+    elif kind == "brain":
+        for cx, cy, r in ((-90, -40, 110), (60, -60, 120), (-30, 60, 110), (110, 50, 100)):
+            d.ellipse([x + (cx - r) * k, y + (cy - r) * k, x + (cx + r) * k, y + (cy + r) * k], fill=(245, 160, 180), outline=O, width=5)
+        d.line([x, y - 170 * k, x, y + 150 * k], fill=(200, 100, 130), width=8)
+    elif kind == "scale":
+        d.rectangle([x - 200 * k, y + 60 * k, x + 200 * k, y + 120 * k], fill=(120, 120, 135), outline=O, width=5)
+        d.rounded_rectangle([x - 150 * k, y - 120 * k, x + 150 * k, y + 60 * k], radius=24, fill=(230, 230, 240), outline=O, width=6)
+        d.arc([x - 100 * k, y - 90 * k, x + 100 * k, y + 50 * k], 200, 340, fill=O, width=8)
+        d.line([x, y - 20 * k, x + 50 * k, y - 70 * k], fill=(220, 40, 50), width=8)
+    else:
+        return False
+    return True
+
+
 def scene_icon(img, sc, t, dur, talk):
     d = ImageDraw.Draw(img)
     k = 1.6 * (0.6 + 0.4 * ease_out(t / 0.35))
-    draw_prop(d, sc["prop"], W / 2, 1050, k)
+    if not draw_fact_prop(d, sc["prop"], W / 2, 1050, k):
+        draw_prop(d, sc["prop"], W / 2, 1050, k)
     if sc.get("sub"):
         big_text(d, sc["sub"], 1420, 90, (255, 200, 40), 6)
 

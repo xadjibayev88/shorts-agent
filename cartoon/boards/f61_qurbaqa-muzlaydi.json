@@ -1,0 +1,54 @@
+{
+ "scenes": [
+  {
+   "type": "icon",
+   "prop": "frog",
+   "sub": "O'RMON QURBAQASI",
+   "caption": "BILARMIDINGIZ?",
+   "dur": 3
+  },
+  {
+   "type": "number",
+   "value": 65,
+   "from": 0,
+   "suffix": "%",
+   "top": "MUZLAYDI",
+   "label": "TANA SUVI",
+   "caption": "65 FOIZI MUZ",
+   "dur": 3.2
+  },
+  {
+   "type": "icon",
+   "prop": "ice",
+   "sub": "QISH",
+   "caption": "YURAGI TO'XTAYDI",
+   "dur": 3
+  },
+  {
+   "type": "icon",
+   "prop": "heart",
+   "sub": "0 ZARBA",
+   "caption": "QON HAM TO'XTAYDI",
+   "dur": 3
+  },
+  {
+   "type": "icon",
+   "prop": "brain",
+   "sub": "SHAKAR",
+   "caption": "SHAKAR HIMOYA QILADI",
+   "dur": 3
+  },
+  {
+   "type": "icon",
+   "prop": "frog",
+   "sub": "BAHOR",
+   "caption": "YANA TIRIK!",
+   "dur": 3
+  },
+  {
+   "type": "ending",
+   "caption": "OBUNA BO'LING",
+   "dur": 3.5
+  }
+ ]
+}
