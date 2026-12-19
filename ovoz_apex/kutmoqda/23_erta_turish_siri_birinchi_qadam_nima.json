@@ -1,0 +1,77 @@
+{
+  "title": "Erta turish siri: birinchi qadam nima",
+  "hook": "SAVOL SHU",
+  "thumbnail_text": "TONG QARORI",
+  "scenes": [
+    {
+      "text": "Erta turdingiz, nega baribir charchoq?",
+      "keywords": "young man waking sunrise"
+    },
+    {
+      "text": "Savol shu: ertalabki birinchi qadam kimning qo'lida?",
+      "keywords": "thoughtful man window morning"
+    },
+    {
+      "text": "Javob oddiy: uyg'onishdan keyingi birinchi harakat.",
+      "keywords": "hand turning alarm clock"
+    },
+    {
+      "text": "To'shakda telefonni ochish o'rniga, uni boshqa joyda qoldiring.",
+      "keywords": "hand placing phone drawer"
+    },
+    {
+      "text": "Birinchi qadam: ko'zni ochib, pardani oching.",
+      "keywords": "hand opening bedroom curtain"
+    },
+    {
+      "text": "Xonaga tabiiy yorug'lik kirsin. Bu tongni his qilishga yordam beradi.",
+      "keywords": "sun rays through window"
+    },
+    {
+      "text": "Ikkinchi qadam: bir stakan suv iching.",
+      "keywords": "pouring water glass kitchen"
+    },
+    {
+      "text": "Uchinchi qadam: bugungi bitta eng muhim ishni ovoz chiqarib ayting.",
+      "keywords": "man writing notebook desk"
+    },
+    {
+      "text": "Telefon esa shu ish boshlangunicha yopiq tursin.",
+      "keywords": "smartphone face down table"
+    },
+    {
+      "text": "Shunda erta turish sizga aniq yo'nalish beradi.",
+      "keywords": "young man walking sunrise"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: to'shakda yotish yoki darhol pardani ochish? Izohda bitta so'z yozing.",
+      "keywords": "runner city crossroads sunrise"
+    }
+  ],
+  "description": "Erta turish uchun birinchi qadamni savol-javob tarzida ko'rib chiqamiz. To'shakda telefonni ochish o'rniga, pardani ochib, suv iching va bitta muhim ishni ayting. Bu oddiy tartib kunni aniqroq boshlashga yordam beradi.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "erta turish",
+    "intizom",
+    "tong",
+    "odat",
+    "diqqat",
+    "motivatsiya",
+    "morning routine",
+    "discipline",
+    "self improvement",
+    "productivity"
+  ],
+  "hashtags": [
+    "#ertaturish",
+    "#intizom",
+    "#tong",
+    "#odat",
+    "#motivatsiya"
+  ],
+  "word_count": 86,
+  "verified_by": "groq/openai/gpt-oss-120b, kilo/prime-intellect/intellect-4:free",
+  "genre": "intizom va erta turish haqida amaliy maslahat",
+  "format": "SAVOL-JAVOB",
+  "model": "omniroute/auto"
+}

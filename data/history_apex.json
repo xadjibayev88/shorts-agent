@@ -2407,6 +2407,27 @@
       "video_id": "8Sphe73rAbU",
       "instagram_id": null,
       "words": 79
+    },
+    {
+      "date": "2026-12-19T09:48:10+00:00",
+      "title": "Telefonni boshqa xonaga qo'yish siri",
+      "genre": "diqqatni jamlash va telefon qaramligidan qutulish",
+      "format": "SAVOL-JAVOB",
+      "look": {
+        "grade": "teal_orange",
+        "transition": "cut",
+        "caption": "center_pop",
+        "hook": "top_slide",
+        "bar": "top",
+        "sound": "hit",
+        "entrance": "blur",
+        "texture": "leak",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "CdVlFnRI64A",
+      "instagram_id": null,
+      "words": 94
     }
   ],
   "used_pexels_ids": [
@@ -3218,22 +3239,20 @@
     "pb15522",
     "pb212001",
     "pb44639",
-    "pb98476"
+    "pb98476",
+    "pb109271",
+    "pb12794",
+    "pb149465",
+    "pb208770",
+    "pb215188",
+    "pb221299",
+    "pb273927",
+    "pb286879",
+    "pb54162",
+    "pb85432"
   ],
-  "genre_index": 2,
+  "genre_index": 3,
   "looks": [
-    {
-      "grade": "teal_orange",
-      "transition": "dissolve",
-      "caption": "low_slide",
-      "hook": "white_box",
-      "bar": "top",
-      "sound": "hit",
-      "entrance": "flash",
-      "texture": "breathe",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "natural",
       "transition": "smoothleft",
@@ -3701,6 +3720,18 @@
       "texture": "breathe",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "teal_orange",
+      "transition": "cut",
+      "caption": "center_pop",
+      "hook": "top_slide",
+      "bar": "top",
+      "sound": "hit",
+      "entrance": "blur",
+      "texture": "leak",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }
