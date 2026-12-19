@@ -12,8 +12,9 @@ from pathlib import Path
 
 from .utils import ROOT, load_config, load_history, log, save_history, setup_logging
 
-QUEUE = ROOT / "cartoon" / "publish_queue.json"
-STORIES = ROOT / "queue_apex"
+# Kanal muhitdan tanlanadi: standart apex_wealths, Bilarmidingiz uchun CARTOON_QUEUE/CARTOON_STORIES/CARTOON_CONFIG.
+QUEUE = ROOT / os.environ.get("CARTOON_QUEUE", "cartoon/publish_queue.json")
+STORIES = ROOT / os.environ.get("CARTOON_STORIES", "queue_apex")
 
 
 def _story(name: str) -> tuple[dict, Path]:
@@ -73,4 +74,6 @@ def publish_next(cfg: dict) -> dict | None:
 
 if __name__ == "__main__":
     setup_logging()
-    publish_next(load_config("config_apex.yaml"))
+    for _ in range(int(os.environ.get("CARTOON_COUNT", "1"))):
+        if not publish_next(load_config(os.environ.get("CARTOON_CONFIG", "config_apex.yaml"))):
+            break

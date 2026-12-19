@@ -1,0 +1,58 @@
+name: Bilarmidingiz multfilm joylash
+
+# Egasi (2026-12-19): fakt-tekshiruvdan o'tgan hikoyalardan yasalgan 2D multfilmlarni Bilarmidingiz YouTube kanaliga.
+# Navbat: cartoon/publish_queue_facts.json; video cartoon-out shoxidan, sarlavha/tavsif queue/ dagi hikoyadan.
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Bir ishga tushishda nechta video"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cartoon-facts-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: ffmpeg
+        timeout-minutes: 10
+        run: |
+          if ! command -v ffmpeg > /dev/null; then
+            timeout 120 sudo apt-get update -qq || true
+            timeout 180 sudo apt-get install -y -qq ffmpeg
+          fi
+      - name: Python kutubxonalari
+        run: pip install -r requirements.txt
+      - name: Navbatdagi multfilmni joylash
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VIDEO_REPO: ${{ secrets.VIDEO_REPO }}
+          VIDEO_REPO_TOKEN: ${{ secrets.VIDEO_REPO_TOKEN }}
+          HISTORY_FILE: data/history.json
+          CARTOON_QUEUE: cartoon/publish_queue_facts.json
+          CARTOON_STORIES: queue
+          CARTOON_CONFIG: config.yaml
+          CARTOON_COUNT: ${{ github.event.inputs.count || '1' }}
+        run: python -m agent.cartoon_publish
+      - name: Tarixni saqlash
+        if: always()
+        run: |
+          git config user.name "shorts-agent"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/history.json queue
+          git diff --cached --quiet || git commit -m "history: Bilarmidingiz cartoon $(date -u +%F_%H%M)"
+          git pull --rebase -q || true
+          git push || echo "push qilinmadi"
