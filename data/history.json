@@ -1263,6 +1263,27 @@
       "video_id": "h8uuQnrSVBA",
       "instagram_id": null,
       "words": 31
+    },
+    {
+      "date": "2026-12-19T10:24:06+00:00",
+      "title": "Kashalot miyasi taxminan 8 kilogramm keladi",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "vivid",
+        "transition": "slideup",
+        "caption": "center_shadow",
+        "hook": "top_slide",
+        "bar": "thin",
+        "sound": "hit",
+        "entrance": "blur",
+        "texture": "grain_leak",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "p3VU-AXRPig",
+      "instagram_id": null,
+      "words": 31
     }
   ],
   "used_pexels_ids": [
@@ -1702,22 +1723,14 @@
     "pb127432",
     "pb354880",
     "pb50034",
-    "pb9536"
+    "pb9536",
+    "pb130236",
+    "pb134093",
+    "pb13864",
+    "pb61299"
   ],
   "genre_index": 4,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "zoomin",
-      "caption": "center_shadow",
-      "hook": "black_box",
-      "bar": "bottom",
-      "sound": "whoosh_hit",
-      "entrance": "flash",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "none"
-    },
     {
       "grade": "warm",
       "transition": "fadeblack",
@@ -2185,6 +2198,18 @@
       "texture": "breathe",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "vivid",
+      "transition": "slideup",
+      "caption": "center_shadow",
+      "hook": "top_slide",
+      "bar": "thin",
+      "sound": "hit",
+      "entrance": "blur",
+      "texture": "grain_leak",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
