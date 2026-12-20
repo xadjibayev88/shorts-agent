@@ -1,0 +1,81 @@
+{
+  "title": "Do'stlaringiz maqtovi hali biznes emas",
+  "hook": "TANQID FOYDALI",
+  "thumbnail_text": "BEGONA JAVOBI",
+  "scenes": [
+    {
+      "text": "Do'stlaringiz g'oyangizni maqtasa, bu hali biznes emas.",
+      "keywords": "friends laughing cafe night"
+    },
+    {
+      "text": "Yaqinlar har doim xushmuomala bo'ladi, sizni ranjitishni xohlamaydi.",
+      "keywords": "coffee table conversation closeup"
+    },
+    {
+      "text": "Shuning uchun ularning maqtovi haqiqiy talabni ko'rsatmaydi.",
+      "keywords": "handshake business meeting room"
+    },
+    {
+      "text": "Haqiqiy javobni faqat begona odam beradi.",
+      "keywords": "stranger interview city street"
+    },
+    {
+      "text": "U sizning hislaringizga bog'lanmaydi, faqat o'z ehtiyojiga qaraydi.",
+      "keywords": "customer question shop counter"
+    },
+    {
+      "text": "Bugun besh daqiqada bitta qadam qiling.",
+      "keywords": "man writing notebook sunrise"
+    },
+    {
+      "text": "G'oyangizni bitta notanish odamga bir jumlada tushuntiring.",
+      "keywords": "young man pitching idea"
+    },
+    {
+      "text": "Va aniq savol bering: buning uchun pul to'larmidingiz.",
+      "keywords": "curious woman listening closeup"
+    },
+    {
+      "text": "Bu ishlaydi, chunki begona odam rostini aytishdan qo'rqmaydi.",
+      "keywords": "pedestrians walking city crosswalk"
+    },
+    {
+      "text": "Uning yo'q degani sizga to'g'ri yo'nalish beradi.",
+      "keywords": "thinking man window rain"
+    },
+    {
+      "text": "Bir og'iz tanqid o'nta maqtovdan foydaliroq.",
+      "keywords": "pen writing diary close"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: maqtov yoki tanqid? Izohda bitta so'z yozing.",
+      "keywords": "silhouette man sunset horizon"
+    }
+  ],
+  "description": "Do'stlarning maqtovi ko'pchilik tadbirkorni chalg'itadi. Bugun bevosita begona odamdan haqiqiy javob oling va g'oyangizni sinab ko'ring.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "biznes boshlash",
+    "tadbirkorlik",
+    "birinchi mijoz",
+    "bozor talabi",
+    "tanqid",
+    "startap maslahati",
+    "business tips",
+    "startup advice",
+    "entrepreneur mindset",
+    "customer validation"
+  ],
+  "hashtags": [
+    "#biznes",
+    "#tadbirkorlik",
+    "#startap",
+    "#motivatsiya",
+    "#apex"
+  ],
+  "word_count": 89,
+  "verified_by": "mistral/ministral-14b-2512, ovh/Meta-Llama-3_3-70B-Instruct",
+  "genre": "biznes boshlashdagi keng tarqalgan xato va undan qochish",
+  "format": "KICHIK QADAM",
+  "model": "omniroute/auto"
+}

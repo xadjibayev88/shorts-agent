@@ -2428,6 +2428,27 @@
       "video_id": "CdVlFnRI64A",
       "instagram_id": null,
       "words": 94
+    },
+    {
+      "date": "2026-12-20T09:57:05+00:00",
+      "title": "Yigirma foiz: jamg'armaning oddiy odati",
+      "genre": "pul bilan bog'liq foydali odat (tejash, xarajatni nazorat qilish, jamg'arma)",
+      "format": "BITTA RAQAM",
+      "look": {
+        "grade": "cool",
+        "transition": "radial",
+        "caption": "low_slide",
+        "hook": "white_box",
+        "bar": "thin",
+        "sound": "whoosh_riser",
+        "entrance": "punch",
+        "texture": "grain_leak",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "NxYGfG4EgtQ",
+      "instagram_id": null,
+      "words": 118
     }
   ],
   "used_pexels_ids": [
@@ -3249,22 +3270,22 @@
     "pb273927",
     "pb286879",
     "pb54162",
-    "pb85432"
+    "pb85432",
+    "pb102972",
+    "pb126803",
+    "pb140804",
+    "pb145428",
+    "pb177254",
+    "pb203251",
+    "pb215096",
+    "pb257593",
+    "pb29331",
+    "pb34826",
+    "pb388487",
+    "pb4954"
   ],
-  "genre_index": 3,
+  "genre_index": 4,
   "looks": [
-    {
-      "grade": "natural",
-      "transition": "smoothleft",
-      "caption": "center_pop",
-      "hook": "outline_big",
-      "bar": "none",
-      "sound": "whoosh_hit",
-      "entrance": "blur",
-      "texture": "grain",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "film",
       "transition": "radial",
@@ -3732,6 +3753,18 @@
       "texture": "leak",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "cool",
+      "transition": "radial",
+      "caption": "low_slide",
+      "hook": "white_box",
+      "bar": "thin",
+      "sound": "whoosh_riser",
+      "entrance": "punch",
+      "texture": "grain_leak",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
