@@ -1284,6 +1284,27 @@
       "video_id": "p3VU-AXRPig",
       "instagram_id": null,
       "words": 31
+    },
+    {
+      "date": "2026-12-20T10:30:57+00:00",
+      "title": "Delfin miyasi nega yetim qoladi?",
+      "genre": "chuqur dengiz jonzotlari va ularning g'aroyib xususiyatlari",
+      "format": "AGAR... BO'LSA",
+      "look": {
+        "grade": "natural",
+        "transition": "smoothup",
+        "caption": "low_slide",
+        "hook": "black_box",
+        "bar": "none",
+        "sound": "whoosh",
+        "entrance": "flash",
+        "texture": "leak",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "TI_Q137tnao",
+      "instagram_id": null,
+      "words": 28
     }
   ],
   "used_pexels_ids": [
@@ -1727,22 +1748,13 @@
     "pb130236",
     "pb134093",
     "pb13864",
-    "pb61299"
+    "pb61299",
+    "pb109400",
+    "pb60721",
+    "pb75348"
   ],
-  "genre_index": 4,
+  "genre_index": 5,
   "looks": [
-    {
-      "grade": "warm",
-      "transition": "fadeblack",
-      "caption": "upper_bounce",
-      "hook": "white_box",
-      "bar": "top",
-      "sound": "whoosh",
-      "entrance": "blur",
-      "texture": "grain_leak",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
     {
       "grade": "natural",
       "transition": "dissolve",
@@ -2210,6 +2222,18 @@
       "texture": "grain_leak",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "natural",
+      "transition": "smoothup",
+      "caption": "low_slide",
+      "hook": "black_box",
+      "bar": "none",
+      "sound": "whoosh",
+      "entrance": "flash",
+      "texture": "leak",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
