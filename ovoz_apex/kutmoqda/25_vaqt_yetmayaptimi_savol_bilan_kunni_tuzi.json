@@ -1,0 +1,76 @@
+{
+  "title": "Vaqt yetmayaptimi? Savol bilan kunni tuzing",
+  "hook": "BESHTA DAQIQALIK QADAM",
+  "thumbnail_text": "FOKUSNI QAYTARISH",
+  "scenes": [
+    {
+      "text": "Kuningiz nega shunday tez tugaydi?",
+      "keywords": "man checking wristwatch sunrise"
+    },
+    {
+      "text": "O'zingizga savol bering: men hozir eng muhim ishni qilyapmanmi?",
+      "keywords": "woman thinking window city"
+    },
+    {
+      "text": "Javobni darhol yozing: ha yoki yo'q.",
+      "keywords": "closeup pen writing paper"
+    },
+    {
+      "text": "Yo'q bo'lsa, telefonni chetga qo'ying va bitta vazifani tanlang.",
+      "keywords": "hands placing phone drawer"
+    },
+    {
+      "text": "Taymerni besh daqiqaga qo'yib, faqat shu ishni boshlang.",
+      "keywords": "person pressing timer desk"
+    },
+    {
+      "text": "Besh daqiqa tugagach, yana savol bering: davom etamizmi?",
+      "keywords": "young man focused laptop"
+    },
+    {
+      "text": "Ha bo'lsa, yana besh daqiqa ishlang. Yo'q bo'lsa, vazifani ikkiga bo'ling.",
+      "keywords": "woman splitting tasks notebook"
+    },
+    {
+      "text": "Bu muhim, chunki katta ish qo'rqitadi, kichik qadam esa harakatni boshlaydi.",
+      "keywords": "runner climbing stairs sunrise"
+    },
+    {
+      "text": "Bir soatda o'n ikkita shunday qadam bor.",
+      "keywords": "clock hands moving closeup"
+    },
+    {
+      "text": "Bugun bitta vazifani tanlab, taymerni besh daqiqaga qo'ying.",
+      "keywords": "feet stepping sidewalk morning"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: savol berish yoki shoshilish? Izohda bitta so'z yozing.",
+      "keywords": "two paths choice crossroads"
+    }
+  ],
+  "description": "Besh daqiqalik qadam va bitta savol vaqtni boshqarishni osonlashtiradi. Katta vazifani kichik qismga bo'ling va bugun sinab ko'ring.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "vaqtni boshqarish",
+    "fokus",
+    "samaradorlik",
+    "odat",
+    "besh daqiqa",
+    "taymer",
+    "shorts",
+    "motivation",
+    "productivity",
+    "time management"
+  ],
+  "hashtags": [
+    "#vaqtniboshqarish",
+    "#fokus",
+    "#samaradorlik",
+    "#motivatsiya"
+  ],
+  "word_count": 94,
+  "verified_by": "groq/openai/gpt-oss-120b, mistral/ministral-14b-2512",
+  "genre": "vaqtni boshqarish usuli (masalan, Pareto qoidasi yoki Eyzenxauer matritsasi)",
+  "format": "SAVOL-JAVOB",
+  "model": "omniroute/auto"
+}

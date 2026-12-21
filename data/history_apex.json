@@ -2449,6 +2449,27 @@
       "video_id": "NxYGfG4EgtQ",
       "instagram_id": null,
       "words": 118
+    },
+    {
+      "date": "2026-12-21T11:22:14+00:00",
+      "title": "Xato: birinchi urinishni mukammal kutish",
+      "genre": "mashhur tadbirkorning haqiqiy hayotidan bitta saboq",
+      "format": "XATO VA SABOQ",
+      "look": {
+        "grade": "warm",
+        "transition": "dissolve",
+        "caption": "center_shadow",
+        "hook": "outline_big",
+        "bar": "none",
+        "sound": "whoosh",
+        "entrance": "flash",
+        "texture": "breathe",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "tEZf9O0lT6k",
+      "instagram_id": null,
+      "words": 90
     }
   ],
   "used_pexels_ids": [
@@ -3282,22 +3303,20 @@
     "pb29331",
     "pb34826",
     "pb388487",
-    "pb4954"
+    "pb4954",
+    "pb127475",
+    "pb141481",
+    "pb149451",
+    "pb155018",
+    "pb200157",
+    "pb214734",
+    "pb215475",
+    "pb389660",
+    "pb40816",
+    "pb46284"
   ],
-  "genre_index": 4,
+  "genre_index": 5,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "radial",
-      "caption": "center_pop",
-      "hook": "middle_zoom",
-      "bar": "thin",
-      "sound": "whoosh_riser",
-      "entrance": "flash",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "moody",
       "transition": "wipeup",
@@ -3765,6 +3784,18 @@
       "texture": "grain_leak",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "warm",
+      "transition": "dissolve",
+      "caption": "center_shadow",
+      "hook": "outline_big",
+      "bar": "none",
+      "sound": "whoosh",
+      "entrance": "flash",
+      "texture": "breathe",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }
