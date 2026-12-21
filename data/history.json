@@ -1305,6 +1305,27 @@
       "video_id": "TI_Q137tnao",
       "instagram_id": null,
       "words": 28
+    },
+    {
+      "date": "2026-12-21T12:31:53+00:00",
+      "title": "Tanangizda bakteriya hujayradan o'n baravar ko'pmi",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "cool",
+        "transition": "fadeblack",
+        "caption": "lower_fade",
+        "hook": "middle_zoom",
+        "bar": "top",
+        "sound": "whoosh_hit",
+        "entrance": "blur",
+        "texture": "grain",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "AVxxQSY7LEU",
+      "instagram_id": null,
+      "words": 33
     }
   ],
   "used_pexels_ids": [
@@ -1751,22 +1772,13 @@
     "pb61299",
     "pb109400",
     "pb60721",
-    "pb75348"
+    "pb75348",
+    "pb148208",
+    "pb262189",
+    "pb388990"
   ],
   "genre_index": 5,
   "looks": [
-    {
-      "grade": "natural",
-      "transition": "dissolve",
-      "caption": "low_slide",
-      "hook": "outline_big",
-      "bar": "thin",
-      "sound": "whoosh_riser",
-      "entrance": "punch",
-      "texture": "grain",
-      "emphasis": "spring",
-      "ending": "none"
-    },
     {
       "grade": "teal_orange",
       "transition": "hblur",
@@ -2234,6 +2246,18 @@
       "texture": "leak",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "cool",
+      "transition": "fadeblack",
+      "caption": "lower_fade",
+      "hook": "middle_zoom",
+      "bar": "top",
+      "sound": "whoosh_hit",
+      "entrance": "blur",
+      "texture": "grain",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
