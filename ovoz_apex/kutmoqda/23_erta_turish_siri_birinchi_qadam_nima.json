@@ -5,47 +5,58 @@
   "scenes": [
     {
       "text": "Erta turdingiz, nega baribir charchoq?",
-      "keywords": "young man waking sunrise"
+      "keywords": "young man waking sunrise",
+      "say": "Erta turdingiz, nega baribir charchoq?"
     },
     {
       "text": "Savol shu: ertalabki birinchi qadam kimning qo'lida?",
-      "keywords": "thoughtful man window morning"
+      "keywords": "thoughtful man window morning",
+      "say": "Savol shu: ertalabki birinchi qadam kimning qo'lida?"
     },
     {
       "text": "Javob oddiy: uyg'onishdan keyingi birinchi harakat.",
-      "keywords": "hand turning alarm clock"
+      "keywords": "hand turning alarm clock",
+      "say": "Javob oddiy: uyg'onishdan keyingi birinchi harakat."
     },
     {
       "text": "To'shakda telefonni ochish o'rniga, uni boshqa joyda qoldiring.",
-      "keywords": "hand placing phone drawer"
+      "keywords": "hand placing phone drawer",
+      "say": "To'shakda telefonni ochish o'rniga, uni boshqa joyda qoldiring."
     },
     {
       "text": "Birinchi qadam: ko'zni ochib, pardani oching.",
-      "keywords": "hand opening bedroom curtain"
+      "keywords": "hand opening bedroom curtain",
+      "say": "Birinchi qadam: ko'zni ochib, pardani oching."
     },
     {
       "text": "Xonaga tabiiy yorug'lik kirsin. Bu tongni his qilishga yordam beradi.",
-      "keywords": "sun rays through window"
+      "keywords": "sun rays through window",
+      "say": "Xonaga tabiiy yorug'lik kirsin. Bu tongni his qilishga yordam beradi."
     },
     {
       "text": "Ikkinchi qadam: bir stakan suv iching.",
-      "keywords": "pouring water glass kitchen"
+      "keywords": "pouring water glass kitchen",
+      "say": "Ikkinchi qadam: bir stakan suv iching."
     },
     {
       "text": "Uchinchi qadam: bugungi bitta eng muhim ishni ovoz chiqarib ayting.",
-      "keywords": "man writing notebook desk"
+      "keywords": "man writing notebook desk",
+      "say": "Uchinchi qadam: bugungi bitta eng muhim ishni, ovoz chiqarib ayting."
     },
     {
       "text": "Telefon esa shu ish boshlangunicha yopiq tursin.",
-      "keywords": "smartphone face down table"
+      "keywords": "smartphone face down table",
+      "say": "Telefon esa shu ish boshlangunicha yopiq tursin."
     },
     {
       "text": "Shunda erta turish sizga aniq yo'nalish beradi.",
-      "keywords": "young man walking sunrise"
+      "keywords": "young man walking sunrise",
+      "say": "Shunda erta turish sizga aniq yo'nalish beradi."
     },
     {
       "text": "Siz qaysi birini tanlaysiz: to'shakda yotish yoki darhol pardani ochish? Izohda bitta so'z yozing.",
-      "keywords": "runner city crossroads sunrise"
+      "keywords": "runner city crossroads sunrise",
+      "say": "Siz qaysi birini tanlaysiz: to'shakda yotish yoki darhol pardani ochish? Izohda bitta so'z yozing."
     }
   ],
   "description": "Erta turish uchun birinchi qadamni savol-javob tarzida ko'rib chiqamiz. To'shakda telefonni ochish o'rniga, pardani ochib, suv iching va bitta muhim ishni ayting. Bu oddiy tartib kunni aniqroq boshlashga yordam beradi.\n\nManba: Umumiy maslahat",

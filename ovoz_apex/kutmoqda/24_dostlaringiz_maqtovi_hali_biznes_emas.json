@@ -5,51 +5,63 @@
   "scenes": [
     {
       "text": "Do'stlaringiz g'oyangizni maqtasa, bu hali biznes emas.",
-      "keywords": "friends laughing cafe night"
+      "keywords": "friends laughing cafe night",
+      "say": "Do'stlaringiz g'oyangizni maqtasa, bu hali biznes emas."
     },
     {
       "text": "Yaqinlar har doim xushmuomala bo'ladi, sizni ranjitishni xohlamaydi.",
-      "keywords": "coffee table conversation closeup"
+      "keywords": "coffee table conversation closeup",
+      "say": "Yaqinlar har doim xushmuomala bo'ladi, sizni ranjitishni xohlamaydi."
     },
     {
       "text": "Shuning uchun ularning maqtovi haqiqiy talabni ko'rsatmaydi.",
-      "keywords": "handshake business meeting room"
+      "keywords": "handshake business meeting room",
+      "say": "Shuning uchun ularning maqtovi haqiqiy talabni ko'rsatmaydi."
     },
     {
       "text": "Haqiqiy javobni faqat begona odam beradi.",
-      "keywords": "stranger interview city street"
+      "keywords": "stranger interview city street",
+      "say": "Haqiqiy javobni faqat begona odam beradi."
     },
     {
       "text": "U sizning hislaringizga bog'lanmaydi, faqat o'z ehtiyojiga qaraydi.",
-      "keywords": "customer question shop counter"
+      "keywords": "customer question shop counter",
+      "say": "U sizning hislaringizga bog'lanmaydi, faqat o'z ehtiyojiga qaraydi."
     },
     {
       "text": "Bugun besh daqiqada bitta qadam qiling.",
-      "keywords": "man writing notebook sunrise"
+      "keywords": "man writing notebook sunrise",
+      "say": "Bugun besh daqiqada bitta qadam qiling."
     },
     {
       "text": "G'oyangizni bitta notanish odamga bir jumlada tushuntiring.",
-      "keywords": "young man pitching idea"
+      "keywords": "young man pitching idea",
+      "say": "G'oyangizni bitta notanish odamga, bir jumlada tushuntiring."
     },
     {
       "text": "Va aniq savol bering: buning uchun pul to'larmidingiz.",
-      "keywords": "curious woman listening closeup"
+      "keywords": "curious woman listening closeup",
+      "say": "Va aniq savol bering: buning uchun pul to'larmidingiz?"
     },
     {
       "text": "Bu ishlaydi, chunki begona odam rostini aytishdan qo'rqmaydi.",
-      "keywords": "pedestrians walking city crosswalk"
+      "keywords": "pedestrians walking city crosswalk",
+      "say": "Bu ishlaydi, chunki begona odam rostini aytishdan qo'rqmaydi."
     },
     {
       "text": "Uning yo'q degani sizga to'g'ri yo'nalish beradi.",
-      "keywords": "thinking man window rain"
+      "keywords": "thinking man window rain",
+      "say": "Uning yo'q degani sizga to'g'ri yo'nalish beradi."
     },
     {
       "text": "Bir og'iz tanqid o'nta maqtovdan foydaliroq.",
-      "keywords": "pen writing diary close"
+      "keywords": "pen writing diary close",
+      "say": "Bir og'iz tanqid o'nta maqtovdan foydaliroq."
     },
     {
       "text": "Siz qaysi birini tanlaysiz: maqtov yoki tanqid? Izohda bitta so'z yozing.",
-      "keywords": "silhouette man sunset horizon"
+      "keywords": "silhouette man sunset horizon",
+      "say": "Siz qaysi birini tanlaysiz: maqtov yoki tanqid? Izohda bitta so'z yozing."
     }
   ],
   "description": "Do'stlarning maqtovi ko'pchilik tadbirkorni chalg'itadi. Bugun bevosita begona odamdan haqiqiy javob oling va g'oyangizni sinab ko'ring.\n\nManba: Umumiy maslahat",

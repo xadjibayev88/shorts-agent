@@ -5,47 +5,58 @@
   "scenes": [
     {
       "text": "Kuningiz nega shunday tez tugaydi?",
-      "keywords": "man checking wristwatch sunrise"
+      "keywords": "man checking wristwatch sunrise",
+      "say": "Kuningiz nega shunday tez tugaydi?"
     },
     {
       "text": "O'zingizga savol bering: men hozir eng muhim ishni qilyapmanmi?",
-      "keywords": "woman thinking window city"
+      "keywords": "woman thinking window city",
+      "say": "O'zingizga savol bering: men hozir eng muhim ishni qilyapmanmi?"
     },
     {
       "text": "Javobni darhol yozing: ha yoki yo'q.",
-      "keywords": "closeup pen writing paper"
+      "keywords": "closeup pen writing paper",
+      "say": "Javobni darhol yozing: ha yoki yo'q."
     },
     {
       "text": "Yo'q bo'lsa, telefonni chetga qo'ying va bitta vazifani tanlang.",
-      "keywords": "hands placing phone drawer"
+      "keywords": "hands placing phone drawer",
+      "say": "Yo'q bo'lsa, telefonni chetga qo'ying va bitta vazifani tanlang."
     },
     {
       "text": "Taymerni besh daqiqaga qo'yib, faqat shu ishni boshlang.",
-      "keywords": "person pressing timer desk"
+      "keywords": "person pressing timer desk",
+      "say": "Taymerni besh daqiqaga qo'yib, faqat shu ishni boshlang."
     },
     {
       "text": "Besh daqiqa tugagach, yana savol bering: davom etamizmi?",
-      "keywords": "young man focused laptop"
+      "keywords": "young man focused laptop",
+      "say": "Besh daqiqa tugagach, yana savol bering: davom etamizmi?"
     },
     {
       "text": "Ha bo'lsa, yana besh daqiqa ishlang. Yo'q bo'lsa, vazifani ikkiga bo'ling.",
-      "keywords": "woman splitting tasks notebook"
+      "keywords": "woman splitting tasks notebook",
+      "say": "Ha bo'lsa, yana besh daqiqa ishlang. Yo'q bo'lsa, vazifani ikkiga bo'ling."
     },
     {
       "text": "Bu muhim, chunki katta ish qo'rqitadi, kichik qadam esa harakatni boshlaydi.",
-      "keywords": "runner climbing stairs sunrise"
+      "keywords": "runner climbing stairs sunrise",
+      "say": "Bu muhim, chunki katta ish qo'rqitadi, kichik qadam esa harakatni boshlaydi."
     },
     {
       "text": "Bir soatda o'n ikkita shunday qadam bor.",
-      "keywords": "clock hands moving closeup"
+      "keywords": "clock hands moving closeup",
+      "say": "Bir soatda o'n ikkita shunday qadam bor."
     },
     {
       "text": "Bugun bitta vazifani tanlab, taymerni besh daqiqaga qo'ying.",
-      "keywords": "feet stepping sidewalk morning"
+      "keywords": "feet stepping sidewalk morning",
+      "say": "Bugun bitta vazifani tanlab, taymerni besh daqiqaga qo'ying."
     },
     {
       "text": "Siz qaysi birini tanlaysiz: savol berish yoki shoshilish? Izohda bitta so'z yozing.",
-      "keywords": "two paths choice crossroads"
+      "keywords": "two paths choice crossroads",
+      "say": "Siz qaysi birini tanlaysiz: savol berish yoki shoshilish? Izohda bitta so'z yozing."
     }
   ],
   "description": "Besh daqiqalik qadam va bitta savol vaqtni boshqarishni osonlashtiradi. Katta vazifani kichik qismga bo'ling va bugun sinab ko'ring.\n\nManba: Umumiy maslahat",

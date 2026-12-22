@@ -1,0 +1,47 @@
+{
+  "title": "Nega O'lik dengizda odam cho'kmaydi",
+  "hook": "Nega O'lik dengizda odam suv yuzida yotib qoladi?",
+  "thumbnail_text": "NEGA?",
+  "scenes": [
+    {
+      "text": "O'lik dengiz suvida tuz 30 foizdan ko'p.",
+      "keywords": "dead sea salt water",
+      "say": "O'lik dengiz suvida tuz o'ttiz foizdan ko'p."
+    },
+    {
+      "text": "Bu okeandan deyarli 10 baravar sho'r.",
+      "keywords": "salt crystals shore",
+      "say": "Bu okeandan deyarli o'n baravar sho'r."
+    },
+    {
+      "text": "Suv shunchalik zich, odam kuch sarflamay suzib yuradi.",
+      "keywords": "person floating dead sea",
+      "say": "Suv shunchalik zich, odam kuch sarflamay suv yuzida yotadi."
+    },
+    {
+      "text": "Uning qirg'og'i quruqlikdagi eng past joy: dengiz sathidan taxminan 435 metr pastda.",
+      "keywords": "dead sea landscape aerial",
+      "say": "Uning qirg'og'i quruqlikdagi eng past joy: dengiz sathidan taxminan to'rt yuz o'ttiz besh metr pastda."
+    }
+  ],
+  "description": "O'lik dengiz suvida tuz 30 foizdan ko'p, bu okeandan deyarli 10 baravar sho'r. Suv zich bo'lgani uchun odam yuzada yotadi. Qirg'oqlari quruqlikdagi eng past joy.\n\nQaysi joy haqida keyingi hikoyani xohlaysiz? Izohda yozing.",
+  "source": "Tekshiruv 2026-12-22. NASA Earth Observatory: tuz konsentratsiyasi 30% dan yuqori, suv okeandan deyarli 10 baravar sho'r, suv shunchalik zichki odam kuch sarflamay suzadi; sirt va qirg'oq taxminan 435 m (1430 fut) past, quruqlikdagi eng past nuqta. Wikipedia: 430,5 m (2019) — manbalar yillar bo'yicha 418-435 m beradi, shuning uchun 'taxminan'. https://science.nasa.gov/earth/earth-observatory/getting-saltier-145373/ ; https://en.wikipedia.org/wiki/Dead_Sea ; https://www.noaa.gov/jetstream/dead-max",
+  "tags": [
+    "o'lik dengiz",
+    "tuz",
+    "geografiya",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#geografiya",
+    "#uzbek"
+  ],
+  "names": {
+    "O'lik": "Dead"
+  }
+}
