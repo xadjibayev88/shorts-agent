@@ -2470,6 +2470,27 @@
       "video_id": "tEZf9O0lT6k",
       "instagram_id": null,
       "words": 90
+    },
+    {
+      "date": "2026-12-22T11:00:13+00:00",
+      "title": "Erta turish siri: birinchi qadam nima",
+      "genre": "intizom va erta turish haqida amaliy maslahat",
+      "format": "SAVOL-JAVOB",
+      "look": {
+        "grade": "moody",
+        "transition": "zoomin",
+        "caption": "middle_rise",
+        "hook": "black_box",
+        "bar": "bottom",
+        "sound": "whoosh_hit",
+        "entrance": "punch",
+        "texture": "grain",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "y5uegJ_I-9M",
+      "instagram_id": null,
+      "words": 86
     }
   ],
   "used_pexels_ids": [
@@ -3313,22 +3334,21 @@
     "pb215475",
     "pb389660",
     "pb40816",
-    "pb46284"
+    "pb46284",
+    "pb133115",
+    "pb148054",
+    "pb189813",
+    "pb21222",
+    "pb223122",
+    "pb224421",
+    "pb26536",
+    "pb36702",
+    "pb58151",
+    "pb63239",
+    "pb80"
   ],
-  "genre_index": 5,
+  "genre_index": 6,
   "looks": [
-    {
-      "grade": "moody",
-      "transition": "wipeup",
-      "caption": "lower_fade",
-      "hook": "white_box",
-      "bar": "top",
-      "sound": "whoosh",
-      "entrance": "blur",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "cool",
       "transition": "zoomin",
@@ -3796,6 +3816,18 @@
       "texture": "breathe",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "moody",
+      "transition": "zoomin",
+      "caption": "middle_rise",
+      "hook": "black_box",
+      "bar": "bottom",
+      "sound": "whoosh_hit",
+      "entrance": "punch",
+      "texture": "grain",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }

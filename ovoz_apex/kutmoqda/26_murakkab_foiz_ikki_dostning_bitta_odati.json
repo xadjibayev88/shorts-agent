@@ -1,0 +1,73 @@
+{
+  "title": "Murakkab foiz: ikki do'stning bitta odati",
+  "hook": "BIR XIL MAOSH",
+  "thumbnail_text": "SABR VA HISOB",
+  "scenes": [
+    {
+      "text": "Bir xil maosh, lekin natija har xil bo'lishi mumkin.",
+      "keywords": "two friends walking city"
+    },
+    {
+      "text": "Farqni maosh emas, bitta odat yaratadi.",
+      "keywords": "man coin jar saving"
+    },
+    {
+      "text": "Masalan, ikkalasi oyiga bir million so'm tejashga qaror qildi.",
+      "keywords": "colleagues working office desk"
+    },
+    {
+      "text": "Biri avvalo o'n foizini ajratadi. Ikkinchisi oy oxirida qolganini tejaydi.",
+      "keywords": "woman writing budget cafe"
+    },
+    {
+      "text": "Shartli misolda yiliga o'n foiz qo'shilsa, hisob shunday o'zgaradi.",
+      "keywords": "person drawing growth chart"
+    },
+    {
+      "text": "Birinchi odamning foydasi har yili summaga qo'shiladi. Ikkinchisida faqat dastlabki summa o'sadi.",
+      "keywords": "man climbing stairs sunrise"
+    },
+    {
+      "text": "O'n million so'mdan o'n yilda oddiy hisob yigirma million beradi. Murakkab hisob esa yigirma olti millionga yaqin bo'ladi.",
+      "keywords": "calculator closeup finance desk"
+    },
+    {
+      "text": "Bu kafolat emas, faqat hisob. Muhimi — sabr va bir xil qadam.",
+      "keywords": "hiker reaching mountain summit"
+    },
+    {
+      "text": "Bugun maosh tushgach, kichik bir qismni alohida joyga ajrating. Qolganini odatdagi kabi sarflang.",
+      "keywords": "hands placing envelope drawer"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: avval tejash yoki oxirida qolganini yig'ish? Izohda bitta so'z yozing.",
+      "keywords": "friends discussing city rooftop"
+    }
+  ],
+  "description": "Ikki do'st bir xil maosh bilan boshlaydi, lekin bitta odat tufayli natija farq qiladi. Video shartli misolda murakkab foizning oddiy mantiqini ko'rsatadi. Bugun qilish mumkin bo'lgan bitta kichik qadam bor.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "murakkab foiz",
+    "sabr",
+    "odat",
+    "jamg'arma",
+    "moliyaviy savodxonlik",
+    "ikki do'st",
+    "intizom",
+    "compound interest",
+    "patience",
+    "habit",
+    "saving"
+  ],
+  "hashtags": [
+    "#murakkabfoiz",
+    "#sabr",
+    "#odat",
+    "#jamgarma"
+  ],
+  "word_count": 111,
+  "verified_by": "groq/openai/gpt-oss-120b",
+  "genre": "murakkab foiz va sabr kuchi oddiy misolda",
+  "format": "IKKI ODAM",
+  "model": "omniroute/auto"
+}
