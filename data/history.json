@@ -1326,6 +1326,27 @@
       "video_id": "AVxxQSY7LEU",
       "instagram_id": null,
       "words": 33
+    },
+    {
+      "date": "2026-12-22T12:17:10+00:00",
+      "title": "Eng katta cho'l Saharadan ham kattaroq",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "moody",
+        "transition": "cut",
+        "caption": "middle_rise",
+        "hook": "white_box",
+        "bar": "none",
+        "sound": "hit",
+        "entrance": "flash",
+        "texture": "grain_leak",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "iBjK0SlWi6w",
+      "instagram_id": null,
+      "words": 36
     }
   ],
   "used_pexels_ids": [
@@ -1775,22 +1796,14 @@
     "pb75348",
     "pb148208",
     "pb262189",
-    "pb388990"
+    "pb388990",
+    "pb144078",
+    "pb213351",
+    "pb327101",
+    "pb366273"
   ],
   "genre_index": 5,
   "looks": [
-    {
-      "grade": "teal_orange",
-      "transition": "hblur",
-      "caption": "middle_rise",
-      "hook": "black_box",
-      "bar": "none",
-      "sound": "hit",
-      "entrance": "flash",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
     {
       "grade": "film",
       "transition": "cut",
@@ -2258,6 +2271,18 @@
       "texture": "grain",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "moody",
+      "transition": "cut",
+      "caption": "middle_rise",
+      "hook": "white_box",
+      "bar": "none",
+      "sound": "hit",
+      "entrance": "flash",
+      "texture": "grain_leak",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
