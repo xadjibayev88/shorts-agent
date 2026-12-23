@@ -1,0 +1,50 @@
+{
+  "title": "Oksford universiteti Tenochtitlan shahridan qadimiyroq",
+  "hook": "Maktabda aytilmagan fakt: Oksfordda dars Aztek poytaxtidan oldin boshlangan.",
+  "thumbnail_text": "1096",
+  "scenes": [
+    {
+      "text": "Oksford universiteti Angliyada joylashgan.",
+      "keywords": "oxford university old building",
+      "say": "Oksford universiteti Angliyada joylashgan."
+    },
+    {
+      "text": "Uning o'z sayti: Oksfordda dars 1096-yildayoq berilgan.",
+      "keywords": "oxford library old books",
+      "say": "Universitetning o'z saytiga ko'ra, Oksfordda dars ming to'qson oltinchi yildayoq berilgan."
+    },
+    {
+      "text": "Aztek Tenochtitlan shahri esa taxminan 1325-yilda asos solingan.",
+      "keywords": "aztec pyramid mexico ruins",
+      "say": "Aztek xalqining Tenochtitlan shahriga esa taxminan ming uch yuz yigirma beshinchi yilda asos solingan."
+    },
+    {
+      "text": "Oksfordda dars taxminan 230 yil oldin boshlangan.",
+      "keywords": "mexico city ruins temple",
+      "say": "Demak, Oksfordda dars bu shahardan taxminan ikki yuz o'ttiz yil oldin boshlangan."
+    }
+  ],
+  "description": "Oksford universiteti rasmiy tarixiga ko'ra, u yerda 1096-yilda dars berilgan, aniq tashkil etilgan sanasi esa ma'lum emas. Aztek (Mexika) xalqining Tenochtitlan shahriga taxminan 1325-yilda asos solingan. Ya'ni Oksfordda dars bu shahardan taxminan 230 yil oldin boshlangan. Eslatma: gap Aztek davlati emas, aynan Tenochtitlan shahri haqida.\n\nQaysi tarixiy taqqos haqida keyingi hikoyani xohlaysiz? Izohda yozing.",
+  "source": "Tekshiruv 2026-12-23. Oksford universiteti rasmiy sayti: universitetning aniq tashkil etilgan sanasi yo'q, lekin dars 1096-yilda berilgani ma'lum (sayt 403 berdi, qidiruv parchasi orqali ko'rildi). National Geographic Education: Tenochtitlan Aztek (Mexika) xalqi tomonidan taxminan 1325-yilda asos solingan; an'anaviy sana 1325, ba'zi manbalarda c.1320, ya'ni taxminiy. Taqqos faqat shahar bilan (Aztek Uchlik ittifoqi 1428-yilda tuzilgan, u bilan emas); 1325 - 1096 = 229, yumaloqlandi. https://www.ox.ac.uk/about/organisation/history ; https://education.nationalgeographic.org/resource/tenochtitlan ; https://www.livescience.com/34660-tenochtitlan.html",
+  "tags": [
+    "oksford",
+    "tarix",
+    "aztek",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#tarix",
+    "#uzbek"
+  ],
+  "names": {
+    "Oksford": "Oxford",
+    "Aztek": "Aztec",
+    "Tenochtitlan": "Tenochtitlan",
+    "Angliya": "England"
+  }
+}
