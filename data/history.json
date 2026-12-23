@@ -1347,6 +1347,27 @@
       "video_id": "iBjK0SlWi6w",
       "instagram_id": null,
       "words": 36
+    },
+    {
+      "date": "2026-12-23T11:55:48+00:00",
+      "title": "Bu o'simlik bir kunda 91 santimetr o'sadi",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "warm",
+        "transition": "fade",
+        "caption": "center_shadow",
+        "hook": "black_box",
+        "bar": "bottom",
+        "sound": "whoosh",
+        "entrance": "punch",
+        "texture": "breathe",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "6qiF1Z_eQGw",
+      "instagram_id": null,
+      "words": 32
     }
   ],
   "used_pexels_ids": [
@@ -1800,22 +1821,14 @@
     "pb144078",
     "pb213351",
     "pb327101",
-    "pb366273"
+    "pb366273",
+    "pb114531",
+    "pb177315",
+    "pb43238",
+    "pb85526"
   ],
   "genre_index": 5,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "cut",
-      "caption": "center_pop",
-      "hook": "white_box",
-      "bar": "thin",
-      "sound": "whoosh",
-      "entrance": "punch",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "none"
-    },
     {
       "grade": "warm",
       "transition": "fade",
@@ -2283,6 +2296,18 @@
       "texture": "grain_leak",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "warm",
+      "transition": "fade",
+      "caption": "center_shadow",
+      "hook": "black_box",
+      "bar": "bottom",
+      "sound": "whoosh",
+      "entrance": "punch",
+      "texture": "breathe",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
