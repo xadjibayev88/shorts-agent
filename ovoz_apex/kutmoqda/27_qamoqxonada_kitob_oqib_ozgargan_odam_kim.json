@@ -1,0 +1,80 @@
+{
+  "title": "Qamoqxonada kitob o'qib o'zgargan odam kim edi",
+  "hook": "QAMOQXONADA KITOB O'QIDI",
+  "thumbnail_text": "O'QISH HAYOTNI O'ZGARTIRDI",
+  "scenes": [
+    {
+      "text": "Qamoqxonada kitob o'qib o'zgargan odam kim?",
+      "keywords": "man reading library window"
+    },
+    {
+      "text": "Bu Malcolm X edi. U yigirma yoshlarida qamoqda edi.",
+      "keywords": "young man thinking window"
+    },
+    {
+      "text": "U qamoqxona kutubxonasidan tarix kitoblarini olib o'qidi.",
+      "keywords": "hands opening old book"
+    },
+    {
+      "text": "Bu haqda uning tarjimai holi kitobida yozilgan.",
+      "keywords": "old book pages turning"
+    },
+    {
+      "text": "U cheklangan imkoniyatda ham o'qishni tanladi.",
+      "keywords": "man walking sunrise street"
+    },
+    {
+      "text": "O'qish unga yangi dunyoqarash ochdi.",
+      "keywords": "hiker mountain sunrise view"
+    },
+    {
+      "text": "Bu voqea bugun ham dolzarb: vaqt topish bahona emas.",
+      "keywords": "person checking watch morning"
+    },
+    {
+      "text": "Sizga ham katta kutubxona shart emas.",
+      "keywords": "woman reading book cafe"
+    },
+    {
+      "text": "Bugun siz ham kichikdan boshlang. Telefonni chetga qo'ying.",
+      "keywords": "person placing phone away"
+    },
+    {
+      "text": "Yigirma daqiqa bitta kitobning o'n betini o'qing.",
+      "keywords": "hands holding book closeup"
+    },
+    {
+      "text": "O'qiganingizdan bitta fikrni yozing va ertaga bajaring.",
+      "keywords": "hands journaling morning light"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: kitob yoki telefon? Izohda bitta so'z yozing.",
+      "keywords": "book phone wooden table"
+    }
+  ],
+  "description": "Malcolm X qamoqxonada tarix kitoblarini o'qib, o'zini o'zgartirganini tarjimai holida yozgan. Bu hikoya cheklangan vaqtda ham o'qish mumkinligini ko'rsatadi. Bugun kichik qadam bilan boshlang.\n\nManba: Malcolm Xning tarjimai holi (1965), muallif Aleks Xeyli",
+  "source": "Malcolm Xning tarjimai holi (1965), muallif Aleks Xeyli",
+  "tags": [
+    "kitob o'qish",
+    "Malcolm X",
+    "tarjimai hol",
+    "o'zini rivojlantirish",
+    "intizom",
+    "motivatsiya",
+    "reading habit",
+    "self improvement",
+    "history books",
+    "prison library"
+  ],
+  "hashtags": [
+    "#kitob",
+    "#motivatsiya",
+    "#o'zini_rivojlantirish",
+    "#MalcolmX"
+  ],
+  "word_count": 88,
+  "verified_by": "groq/openai/gpt-oss-120b",
+  "genre": "muvaffaqiyatli odamlarning kitob o'qish odati",
+  "format": "TARIXIY VOQEA",
+  "model": "omniroute/auto"
+}

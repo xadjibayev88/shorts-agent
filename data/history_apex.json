@@ -2491,6 +2491,27 @@
       "video_id": "y5uegJ_I-9M",
       "instagram_id": null,
       "words": 86
+    },
+    {
+      "date": "2026-12-23T11:04:43+00:00",
+      "title": "Do'stlaringiz maqtovi hali biznes emas",
+      "genre": "biznes boshlashdagi keng tarqalgan xato va undan qochish",
+      "format": "KICHIK QADAM",
+      "look": {
+        "grade": "vivid",
+        "transition": "smoothleft",
+        "caption": "lower_fade",
+        "hook": "top_slide",
+        "bar": "top",
+        "sound": "whoosh_riser",
+        "entrance": "flash",
+        "texture": "leak",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "jpjz5KYV26M",
+      "instagram_id": null,
+      "words": 89
     }
   ],
   "used_pexels_ids": [
@@ -3345,22 +3366,22 @@
     "pb36702",
     "pb58151",
     "pb63239",
-    "pb80"
+    "pb80",
+    "pb107242",
+    "pb122232",
+    "pb130979",
+    "pb132131",
+    "pb134547",
+    "pb136554",
+    "pb159164",
+    "pb161062",
+    "pb197530",
+    "pb225948",
+    "pb363823",
+    "pb51237"
   ],
-  "genre_index": 6,
+  "genre_index": 7,
   "looks": [
-    {
-      "grade": "cool",
-      "transition": "zoomin",
-      "caption": "middle_rise",
-      "hook": "black_box",
-      "bar": "thin",
-      "sound": "hit",
-      "entrance": "flash",
-      "texture": "breathe",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "teal_orange",
       "transition": "cut",
@@ -3828,6 +3849,18 @@
       "texture": "grain",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "vivid",
+      "transition": "smoothleft",
+      "caption": "lower_fade",
+      "hook": "top_slide",
+      "bar": "top",
+      "sound": "whoosh_riser",
+      "entrance": "flash",
+      "texture": "leak",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }
