@@ -5,51 +5,63 @@
   "scenes": [
     {
       "text": "Qamoqxonada kitob o'qib o'zgargan odam kim?",
-      "keywords": "man reading library window"
+      "keywords": "man reading library window",
+      "say": "Qamoqxonada kitob o'qib o'zgargan odam kim?"
     },
     {
       "text": "Bu Malcolm X edi. U yigirma yoshlarida qamoqda edi.",
-      "keywords": "young man thinking window"
+      "keywords": "young man thinking window",
+      "say": "Bu Malkolm Eks edi. U yigirma yoshlarida qamoqda edi."
     },
     {
       "text": "U qamoqxona kutubxonasidan tarix kitoblarini olib o'qidi.",
-      "keywords": "hands opening old book"
+      "keywords": "hands opening old book",
+      "say": "U qamoqxona kutubxonasidan tarix kitoblarini olib o'qidi."
     },
     {
       "text": "Bu haqda uning tarjimai holi kitobida yozilgan.",
-      "keywords": "old book pages turning"
+      "keywords": "old book pages turning",
+      "say": "Bu haqda uning tarjimai holi kitobida yozilgan."
     },
     {
       "text": "U cheklangan imkoniyatda ham o'qishni tanladi.",
-      "keywords": "man walking sunrise street"
+      "keywords": "man walking sunrise street",
+      "say": "U cheklangan imkoniyatda ham o'qishni tanladi."
     },
     {
       "text": "O'qish unga yangi dunyoqarash ochdi.",
-      "keywords": "hiker mountain sunrise view"
+      "keywords": "hiker mountain sunrise view",
+      "say": "O'qish unga yangi dunyoqarash ochdi."
     },
     {
       "text": "Bu voqea bugun ham dolzarb: vaqt topish bahona emas.",
-      "keywords": "person checking watch morning"
+      "keywords": "person checking watch morning",
+      "say": "Bu voqea bugun ham dolzarb: vaqt topish bahona emas."
     },
     {
       "text": "Sizga ham katta kutubxona shart emas.",
-      "keywords": "woman reading book cafe"
+      "keywords": "woman reading book cafe",
+      "say": "Sizga ham katta kutubxona shart emas."
     },
     {
       "text": "Bugun siz ham kichikdan boshlang. Telefonni chetga qo'ying.",
-      "keywords": "person placing phone away"
+      "keywords": "person placing phone away",
+      "say": "Bugun siz ham kichikdan boshlang. Telefonni chetga qo'ying."
     },
     {
       "text": "Yigirma daqiqa bitta kitobning o'n betini o'qing.",
-      "keywords": "hands holding book closeup"
+      "keywords": "hands holding book closeup",
+      "say": "Yigirma daqiqa bitta kitobning o'n betini o'qing."
     },
     {
       "text": "O'qiganingizdan bitta fikrni yozing va ertaga bajaring.",
-      "keywords": "hands journaling morning light"
+      "keywords": "hands journaling morning light",
+      "say": "O'qiganingizdan bitta fikrni yozing va ertaga bajaring."
     },
     {
       "text": "Siz qaysi birini tanlaysiz: kitob yoki telefon? Izohda bitta so'z yozing.",
-      "keywords": "book phone wooden table"
+      "keywords": "book phone wooden table",
+      "say": "Siz qaysi birini tanlaysiz: kitob yoki telefon? Izohda bitta so'z yozing."
     }
   ],
   "description": "Malcolm X qamoqxonada tarix kitoblarini o'qib, o'zini o'zgartirganini tarjimai holida yozgan. Bu hikoya cheklangan vaqtda ham o'qish mumkinligini ko'rsatadi. Bugun kichik qadam bilan boshlang.\n\nManba: Malcolm Xning tarjimai holi (1965), muallif Aleks Xeyli",

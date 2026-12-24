@@ -1,0 +1,48 @@
+{
+  "title": "Pluton kashf etilgandan beri Quyosh atrofida bitta ham to'liq aylanish qilmagan",
+  "hook": "Nega Pluton kashf etilganiga ancha bo'lsa ham, hali bir yilini yashab bo'lmagan?",
+  "thumbnail_text": "248 YIL",
+  "scenes": [
+    {
+      "text": "Pluton 1930-yil 18-fevralda Klayd Tombo tomonidan kashf etilgan.",
+      "keywords": "pluto planet",
+      "say": "Pluton ming to'qqiz yuz o'ttizinchi yil o'n sakkizinchi fevralda Klayd Tombo tomonidan kashf etilgan."
+    },
+    {
+      "text": "Uning Quyosh atrofidagi bitta aylanishi taxminan 248 Yer yiliga teng.",
+      "keywords": "solar system orbit",
+      "say": "Uning Quyosh atrofidagi bitta aylanishi taxminan ikki yuz qirq sakkiz Yer yiliga teng."
+    },
+    {
+      "text": "Demak, kashfdan beri Pluton bitta yilining hatto yarmini ham yashamagan.",
+      "keywords": "pluto surface space",
+      "say": "Demak, kashf etilganidan beri Pluton o'zining bitta yilining hatto yarmini ham yashamagan."
+    },
+    {
+      "text": "Kashf etilgan joyiga u faqat 2178-yilda qaytadi.",
+      "keywords": "telescope night sky",
+      "say": "Kashf etilgan joyiga u faqat ikki ming bir yuz yetmish sakkizinchi yilda qaytadi."
+    }
+  ],
+  "description": "Pluton 1930-yil 18-fevralda kashf etilgan. Uning Quyosh atrofida to'liq aylanish davri taxminan 248 Yer yili. Shuning uchun kashfdan beri Pluton o'z yilining yarmiga ham yetmagan va kashf etilgan nuqtaga taxminan 2178-yilda qaytadi.\n\nKeyingi hikoya qaysi sayyora haqida bo'lsin? Izohda yozing.",
+  "source": "Tekshiruv 2026-12-24 (fakt-tekshiruvchi: TRUE). Kashf: 1930-yil 18-fevral, Klayd Tombo. Orbital davr 247,94 Yer yili (Wikipedia; Live Science 248,09 deydi, shuning uchun 'taxminan 248'). Hisob: 1930+248=2178, taxminiy; 2026 da ~96 yil o'tgan, bu davrning ~39 foizi (vaqt bo'yicha, masofa bo'yicha emas). https://en.wikipedia.org/wiki/Pluto ; https://www.livescience.com/33390-pluto-first-complete-orbit.html ; https://www.astronomy.com/science/celebrating-plutos-discovery/",
+  "tags": [
+    "pluton",
+    "kosmos",
+    "astronomiya",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#kosmos",
+    "#uzbek"
+  ],
+  "names": {
+    "Pluton": "Pluto",
+    "Klayd Tombo": "Clyde Tombaugh"
+  }
+}
