@@ -2512,6 +2512,27 @@
       "video_id": "jpjz5KYV26M",
       "instagram_id": null,
       "words": 89
+    },
+    {
+      "date": "2026-12-24T11:06:18+00:00",
+      "title": "Vaqt yetmayaptimi? Savol bilan kunni tuzing",
+      "genre": "vaqtni boshqarish usuli (masalan, Pareto qoidasi yoki Eyzenxauer matritsasi)",
+      "format": "SAVOL-JAVOB",
+      "look": {
+        "grade": "natural",
+        "transition": "hblur",
+        "caption": "low_slide",
+        "hook": "middle_zoom",
+        "bar": "thin",
+        "sound": "whoosh",
+        "entrance": "blur",
+        "texture": "grain_leak",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "-cN0srJRxHE",
+      "instagram_id": null,
+      "words": 94
     }
   ],
   "used_pexels_ids": [
@@ -3378,22 +3399,21 @@
     "pb197530",
     "pb225948",
     "pb363823",
-    "pb51237"
+    "pb51237",
+    "pb11001",
+    "pb133743",
+    "pb136272",
+    "pb146169",
+    "pb159030",
+    "pb170068",
+    "pb227567",
+    "pb23263",
+    "pb279187",
+    "pb298105",
+    "pb335040"
   ],
   "genre_index": 7,
   "looks": [
-    {
-      "grade": "teal_orange",
-      "transition": "cut",
-      "caption": "upper_bounce",
-      "hook": "outline_big",
-      "bar": "none",
-      "sound": "whoosh_riser",
-      "entrance": "punch",
-      "texture": "grain",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "film",
       "transition": "smoothup",
@@ -3861,6 +3881,18 @@
       "texture": "leak",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "natural",
+      "transition": "hblur",
+      "caption": "low_slide",
+      "hook": "middle_zoom",
+      "bar": "thin",
+      "sound": "whoosh",
+      "entrance": "blur",
+      "texture": "grain_leak",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
