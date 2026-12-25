@@ -1,0 +1,73 @@
+{
+  "title": "Deyl Karnegi tinglashni qanday o'rgatdi",
+  "hook": "TINGLASH SOTADI",
+  "thumbnail_text": "SAVOL BERING",
+  "scenes": [
+    {
+      "text": "Muzokarada eng kuchli vosita nima?",
+      "keywords": "business meeting handshake closeup"
+    },
+    {
+      "text": "Bir ming to'qqiz yuz o'ttiz oltinchi yilda Deyl Karnegi mashhur kitobini chiqardi.",
+      "keywords": "vintage book pages closeup"
+    },
+    {
+      "text": "Kitobning asosiy g'oyalaridan biri tinglashni o'rganish edi.",
+      "keywords": "man reading old book"
+    },
+    {
+      "text": "U odamlarni gapirishga undash muhimligini ta'kidladi.",
+      "keywords": "two people conversation cafe"
+    },
+    {
+      "text": "Nega bu muhim: mijoz o'z ehtiyojini aytganda, siz aniq taklif tuzasiz.",
+      "keywords": "customer talking salesperson office"
+    },
+    {
+      "text": "Savol bermasangiz, siz taxmin qilasiz va taklif xato bo'ladi.",
+      "keywords": "notebook pen question closeup"
+    },
+    {
+      "text": "Bugun bitta qadam qiling: keyingi suhbatda bitta ochiq savol bering.",
+      "keywords": "man asking question meeting"
+    },
+    {
+      "text": "Masalan: «Sizga eng muhimi nima?» deb so'rang.",
+      "keywords": "businessman listening client office"
+    },
+    {
+      "text": "Javobdan keyin uch soniya jim turing va tinglang.",
+      "keywords": "silent pause clock closeup"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: gapirish yoki tinglash? Izohda bitta so'z yozing.",
+      "keywords": "city skyline sunrise drone"
+    }
+  ],
+  "description": "Deyl Karnegi kitobidagi tinglash g'oyasi sotuvda qanday ishlaydi. Bugun bitta ochiq savol bering va javobni jim tinglang. Bu kichik qadam muzokarani aniqroq qiladi.\n\nManba: Deyl Karnegi, «Do'st orttirish va odamlarga ta'sir o'tkazish san'ati» (1936).",
+  "source": "Deyl Karnegi, «Do'st orttirish va odamlarga ta'sir o'tkazish san'ati» (1936).",
+  "tags": [
+    "sotuv",
+    "muzokara",
+    "tinglash",
+    "Deyl Karnegi",
+    "sales tips",
+    "negotiation",
+    "listening skills",
+    "business advice",
+    "short video",
+    "o'zbekcha"
+  ],
+  "hashtags": [
+    "#sotuv",
+    "#muzokara",
+    "#tinglash",
+    "#biznes",
+    "#DeylKarnegi"
+  ],
+  "word_count": 86,
+  "verified_by": "groq/openai/gpt-oss-120b, ovh/Meta-Llama-3_3-70B-Instruct",
+  "genre": "sotuv va muzokara bo'yicha oddiy maslahat",
+  "format": "TARIXIY VOQEA",
+  "model": "omniroute/auto"
+}

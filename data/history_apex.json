@@ -2533,6 +2533,27 @@
       "video_id": "-cN0srJRxHE",
       "instagram_id": null,
       "words": 94
+    },
+    {
+      "date": "2026-12-25T11:21:25+00:00",
+      "title": "Murakkab foiz: ikki do'stning bitta odati",
+      "genre": "murakkab foiz va sabr kuchi oddiy misolda",
+      "format": "IKKI ODAM",
+      "look": {
+        "grade": "cool",
+        "transition": "circleopen",
+        "caption": "center_shadow",
+        "hook": "white_box",
+        "bar": "top",
+        "sound": "hit",
+        "entrance": "punch",
+        "texture": "grain",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "Z_AD9jppaEA",
+      "instagram_id": null,
+      "words": 111
     }
   ],
   "used_pexels_ids": [
@@ -3410,22 +3431,20 @@
     "pb23263",
     "pb279187",
     "pb298105",
-    "pb335040"
+    "pb335040",
+    "pb120422",
+    "pb138317",
+    "pb174007",
+    "pb219053",
+    "pb223578",
+    "pb22634",
+    "pb23796",
+    "pb38919",
+    "pb40811",
+    "pb71125"
   ],
-  "genre_index": 7,
+  "genre_index": 9,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "smoothup",
-      "caption": "low_slide",
-      "hook": "middle_zoom",
-      "bar": "bottom",
-      "sound": "whoosh",
-      "entrance": "flash",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "warm",
       "transition": "fadeblack",
@@ -3893,6 +3912,18 @@
       "texture": "grain_leak",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "cool",
+      "transition": "circleopen",
+      "caption": "center_shadow",
+      "hook": "white_box",
+      "bar": "top",
+      "sound": "hit",
+      "entrance": "punch",
+      "texture": "grain",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }

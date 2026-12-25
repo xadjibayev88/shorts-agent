@@ -1,0 +1,75 @@
+{
+  "title": "Xato va saboq: birinchi urinishdan keyin to'xtamang",
+  "hook": "XATO HUKM EMAS",
+  "thumbnail_text": "BIRINCHI SINOV",
+  "scenes": [
+    {
+      "text": "Birinchi muvaffaqiyatsizlikdan keyin to'xtash qanchalik qimmat?",
+      "keywords": "young man sunrise running"
+    },
+    {
+      "text": "Ko'p odam birinchi urinishni yakuniy hukm deb biladi. Bu esa eng qimmat xato.",
+      "keywords": "frustrated businessman city night"
+    },
+    {
+      "text": "Aslida xato faqat bitta variantni tekshirishdir. U sizga yo'lni ko'rsatadi.",
+      "keywords": "hands sketching notebook cafe"
+    },
+    {
+      "text": "Jeyms Dayson changyutgichni yaratishda besh mingdan ortiq prototip sinab ko'rdi.",
+      "keywords": "engineer testing vacuum prototype"
+    },
+    {
+      "text": "Bu raqam mag'lubiyat emas, qayta sinovlar soni. U sabrni o'lchaydi.",
+      "keywords": "workshop tools closeup motion"
+    },
+    {
+      "text": "U har safar natijani o'lchab, keyingi urinishni o'zgartirdi.",
+      "keywords": "man measuring results workshop"
+    },
+    {
+      "text": "Bugun bitta xatoni yozib qo'ying: nimani o'zgartirasiz? Javobni bir qatorga yozing.",
+      "keywords": "woman writing notebook desk"
+    },
+    {
+      "text": "Keyingi sinovni kichik qilib belgilang va vaqtini yozing. Ertaga birinchi qadam bo'lsin.",
+      "keywords": "calendar timer planning desk"
+    },
+    {
+      "text": "Muvaffaqiyat bir urinishda emas, tuzatishlar ketma-ketligida tug'iladi.",
+      "keywords": "mountain summit hiker sunrise"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: to'xtash yoki tuzatish? Javob bitta so'z.",
+      "keywords": "road fork aerial drone"
+    }
+  ],
+  "description": "Birinchi xatodan keyin to'xtash eng qimmat xato. Dayson misolida ko'ring: har bir sinov keyingi tuzatishga yo'l ochadi. Bugun bitta kichik sinovni rejalashtiring.\n\nManba: James Dyson intervyulari va Dyson kompaniyasi tarixi; 5 126 prototip haqidagi ma'lumot",
+  "source": "James Dyson intervyulari va Dyson kompaniyasi tarixi; 5 126 prototip haqidagi ma'lumot",
+  "tags": [
+    "muvaffaqiyatsizlik",
+    "xatodan saboq",
+    "qayta turish",
+    "intizom",
+    "biznes saboqlari",
+    "james dyson",
+    "dyson",
+    "failure",
+    "resilience",
+    "mindset",
+    "motivation",
+    "shorts"
+  ],
+  "hashtags": [
+    "#xatodansaboq",
+    "#qaytaturish",
+    "#motivatsiya",
+    "#biznes",
+    "#shorts"
+  ],
+  "word_count": 98,
+  "verified_by": "groq/openai/gpt-oss-120b, mistral/ministral-14b-2512",
+  "genre": "muvaffaqiyatsizlikdan keyin qayta turish haqida haqiqiy misol",
+  "format": "XATO VA SABOQ",
+  "model": "omniroute/auto"
+}
