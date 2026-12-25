@@ -1,0 +1,45 @@
+{
+  "title": "Oddiy banan ham kuchsiz radioaktiv",
+  "hook": "Bilarmidingiz? Do'konda sotiladigan banan radioaktiv.",
+  "thumbnail_text": "BANAN",
+  "scenes": [
+    {
+      "text": "Banan tarkibida kaliy bor, kaliyning juda oz qismi esa radioaktiv kaliy-40 izotopidir.",
+      "keywords": "banana fruit",
+      "say": "Banan tarkibida kaliy bor. Kaliyning juda oz qismi esa radioaktiv kaliy qirq izotopidir."
+    },
+    {
+      "text": "Shuning uchun har bir banan o'zidan juda kuchsiz nurlanish chiqaradi.",
+      "keywords": "bananas market",
+      "say": "Shuning uchun har bir banan o'zidan juda kuchsiz nurlanish chiqaradi."
+    },
+    {
+      "text": "Bitta banandan olinadigan doza taxminan 0,1 mikrozivert, ya'ni norasmiy «banan dozasi». Bu xavfsiz.",
+      "keywords": "science laboratory",
+      "say": "Bitta banandan olinadigan doza taxminan nol butun bir mikrozivert. Buni norasmiy banan dozasi deyishadi. Bu xavfsiz."
+    },
+    {
+      "text": "Taqqoslash uchun: tabiiy fondan kuniga o'rtacha taxminan 6,6-8,2 mikrozivert olamiz.",
+      "keywords": "nature background",
+      "say": "Taqqoslash uchun: tabiiy fondan biz kuniga o'rtacha taxminan olti butun olti dan sakkiz butun ikki mikrozivertgacha olamiz."
+    }
+  ],
+  "description": "Banan tarkibidagi kaliyning oz qismi radioaktiv kaliy-40. Bitta banan taxminan 0,1 mikrozivert doza beradi, bu xavfsiz va kunlik tabiiy fondan ancha kam.\n\nKeyingi hikoya qaysi mahsulot haqida bo'lsin? Izohda yozing.",
+  "source": "Tekshiruv 2026-12-25 (fakt-tekshiruvchi: TRUE, 3-da'vo tuzatildi). K-40 = 0,0117% tabiiy kaliy; banan ekvivalent dozasi ~0,1 uSv (norasmiy birlik, doza yig'ilmaydi); tabiiy fon 2,4-3,0 mSv/yil = 6,6-8,2 uSv/kun. https://en.wikipedia.org/wiki/Isotopes_of_potassium ; https://en.wikipedia.org/wiki/Banana_equivalent_dose ; https://www.rug.nl/education/courses/other-education/radiation-protection/a-z/a-z-data/banana-equivalent-dose ; https://www.cnsc-ccsn.gc.ca/eng/resources/fact-sheets/natural-background-radiation/",
+  "tags": [
+    "banan",
+    "radioaktivlik",
+    "fizika",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#fan",
+    "#uzbek"
+  ],
+  "names": {}
+}
