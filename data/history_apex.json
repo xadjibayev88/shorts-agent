@@ -2554,6 +2554,27 @@
       "video_id": "Z_AD9jppaEA",
       "instagram_id": null,
       "words": 111
+    },
+    {
+      "date": "2026-12-26T10:47:51+00:00",
+      "title": "Qamoqxonada kitob o'qib o'zgargan odam kim edi",
+      "genre": "muvaffaqiyatli odamlarning kitob o'qish odati",
+      "format": "TARIXIY VOQEA",
+      "look": {
+        "grade": "warm",
+        "transition": "slideup",
+        "caption": "upper_bounce",
+        "hook": "black_box",
+        "bar": "bottom",
+        "sound": "whoosh_riser",
+        "entrance": "flash",
+        "texture": "breathe",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "jgq53mJEM_s",
+      "instagram_id": null,
+      "words": 88
     }
   ],
   "used_pexels_ids": [
@@ -3441,22 +3462,22 @@
     "pb23796",
     "pb38919",
     "pb40811",
-    "pb71125"
+    "pb71125",
+    "pb122233",
+    "pb129291",
+    "pb130985",
+    "pb137656",
+    "pb148053",
+    "pb154140",
+    "pb18390",
+    "pb272632",
+    "pb304330",
+    "pb736",
+    "pb84006",
+    "pb99964"
   ],
   "genre_index": 9,
   "looks": [
-    {
-      "grade": "warm",
-      "transition": "fadeblack",
-      "caption": "lower_fade",
-      "hook": "white_box",
-      "bar": "none",
-      "sound": "hit",
-      "entrance": "punch",
-      "texture": "breathe",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "vivid",
       "transition": "wipeup",
@@ -3924,6 +3945,18 @@
       "texture": "grain",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "warm",
+      "transition": "slideup",
+      "caption": "upper_bounce",
+      "hook": "black_box",
+      "bar": "bottom",
+      "sound": "whoosh_riser",
+      "entrance": "flash",
+      "texture": "breathe",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
