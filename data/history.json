@@ -1410,6 +1410,27 @@
       "video_id": "ruVd0vd5f8w",
       "instagram_id": null,
       "words": 35
+    },
+    {
+      "date": "2026-12-26T11:21:34+00:00",
+      "title": "Kleopatra piramidadan ko'ra Oyga qo'nishga yaqinroq yashagan",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "vivid",
+        "transition": "zoomin",
+        "caption": "lower_fade",
+        "hook": "outline_big",
+        "bar": "none",
+        "sound": "whoosh_hit",
+        "entrance": "punch",
+        "texture": "breathe",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "RD5s2p9OFbc",
+      "instagram_id": null,
+      "words": 34
     }
   ],
   "used_pexels_ids": [
@@ -1875,22 +1896,14 @@
     "pb127440",
     "pb15629",
     "pb156816",
-    "pb15728"
+    "pb15728",
+    "pb223565",
+    "pb262458",
+    "pb326739",
+    "pb37997"
   ],
   "genre_index": 5,
   "looks": [
-    {
-      "grade": "cool",
-      "transition": "smoothleft",
-      "caption": "middle_rise",
-      "hook": "white_box",
-      "bar": "thin",
-      "sound": "whoosh",
-      "entrance": "flash",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
     {
       "grade": "moody",
       "transition": "circleopen",
@@ -2358,6 +2371,18 @@
       "texture": "grain_leak",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "vivid",
+      "transition": "zoomin",
+      "caption": "lower_fade",
+      "hook": "outline_big",
+      "bar": "none",
+      "sound": "whoosh_hit",
+      "entrance": "punch",
+      "texture": "breathe",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
