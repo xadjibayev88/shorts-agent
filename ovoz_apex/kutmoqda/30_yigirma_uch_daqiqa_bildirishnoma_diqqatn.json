@@ -1,0 +1,85 @@
+{
+  "title": "Yigirma uch daqiqa: bildirishnoma diqqatni buzadi",
+  "hook": "YIGIRMA UCH DAQIQA",
+  "thumbnail_text": "BIR VAZIFA",
+  "scenes": [
+    {
+      "text": "Yigirma uch daqiqa o'n besh soniya — diqqatni qaytarish vaqti.",
+      "keywords": "young man sunrise running"
+    },
+    {
+      "text": "Bu raqamni Kaliforniya universiteti tadqiqotchisi Gloriya Mark o'lchagan.",
+      "keywords": "scientist lab research"
+    },
+    {
+      "text": "Ya'ni bitta chalg'ish ishni yigirma daqiqadan ko'proq to'xtatadi.",
+      "keywords": "woman distracted office"
+    },
+    {
+      "text": "Siz esa telefonga kuniga ko'p marta qaraysiz.",
+      "keywords": "hand reaching smartphone"
+    },
+    {
+      "text": "Bitta bildirishnoma butun ish ritmini buzadi.",
+      "keywords": "busy man desk papers"
+    },
+    {
+      "text": "Har safar diqqatni qaytadan yig'ish kerak bo'ladi.",
+      "keywords": "city traffic time lapse"
+    },
+    {
+      "text": "Bu vaqt ishga emas, qaytadan kirishishga ketadi.",
+      "keywords": "hands writing notebook"
+    },
+    {
+      "text": "Shuning uchun eng muhim ishni tanlang.",
+      "keywords": "phone notification screen closeup"
+    },
+    {
+      "text": "Bildirishnomalarni yigirma besh daqiqaga o'chiring.",
+      "keywords": "focused woman laptop cafe"
+    },
+    {
+      "text": "Taymer qo'ying va faqat shu ishni qiling.",
+      "keywords": "timer desk workspace"
+    },
+    {
+      "text": "Bu oddiy qadam chalg'ishni kamaytiradi.",
+      "keywords": "calm person window thinking"
+    },
+    {
+      "text": "Keyin telefonga qarang.",
+      "keywords": "hand checking smartphone"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: taymer yoki bildirishnoma? Izohda bitta so'z yozing.",
+      "keywords": "two paths choice road"
+    }
+  ],
+  "description": "Gloriya Mark tadqiqoti chalg'ishdan keyin diqqatni qaytarish o'rtacha yigirma uch daqiqa o'n besh soniya olishini ko'rsatdi. Bugun bitta muhim ishga yigirma besh daqiqalik taymer qo'ying va bildirishnomalarni o'chiring.\n\nManba: Gloriya Mark, Kaliforniya universiteti (Irvayn) tadqiqoti",
+  "source": "Gloriya Mark, Kaliforniya universiteti (Irvayn) tadqiqoti",
+  "tags": [
+    "diqqat",
+    "telefon qaramligi",
+    "diqqatni jamlash",
+    "fokus",
+    "productivity",
+    "focus",
+    "phone addiction",
+    "deep work",
+    "odatlar",
+    "motivatsiya"
+  ],
+  "hashtags": [
+    "#diqqat",
+    "#telefonqaramligi",
+    "#fokus",
+    "#odatlar",
+    "#motivatsiya"
+  ],
+  "word_count": 89,
+  "verified_by": "groq/openai/gpt-oss-120b, ovh/Meta-Llama-3_3-70B-Instruct",
+  "genre": "diqqatni jamlash va telefon qaramligidan qutulish",
+  "format": "BITTA RAQAM",
+  "model": "omniroute/auto"
+}

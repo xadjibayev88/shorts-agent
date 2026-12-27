@@ -2575,6 +2575,27 @@
       "video_id": "jgq53mJEM_s",
       "instagram_id": null,
       "words": 88
+    },
+    {
+      "date": "2026-12-27T10:53:12+00:00",
+      "title": "Xato va saboq: birinchi urinishdan keyin to'xtamang",
+      "genre": "muvaffaqiyatsizlikdan keyin qayta turish haqida haqiqiy misol",
+      "format": "XATO VA SABOQ",
+      "look": {
+        "grade": "moody",
+        "transition": "zoomin",
+        "caption": "middle_rise",
+        "hook": "top_slide",
+        "bar": "thin",
+        "sound": "whoosh_hit",
+        "entrance": "blur",
+        "texture": "grain_leak",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "4-ILZOLsKK4",
+      "instagram_id": null,
+      "words": 98
     }
   ],
   "used_pexels_ids": [
@@ -3474,22 +3495,20 @@
     "pb304330",
     "pb736",
     "pb84006",
-    "pb99964"
+    "pb99964",
+    "pb167889",
+    "pb168811",
+    "pb172894",
+    "pb174324",
+    "pb20072",
+    "pb22354",
+    "pb26788",
+    "pb3612",
+    "pb42701",
+    "pb62524"
   ],
-  "genre_index": 9,
+  "genre_index": 1,
   "looks": [
-    {
-      "grade": "vivid",
-      "transition": "wipeup",
-      "caption": "center_shadow",
-      "hook": "outline_big",
-      "bar": "top",
-      "sound": "whoosh_hit",
-      "entrance": "blur",
-      "texture": "grain_leak",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "natural",
       "transition": "smoothleft",
@@ -3957,6 +3976,18 @@
       "texture": "breathe",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "moody",
+      "transition": "zoomin",
+      "caption": "middle_rise",
+      "hook": "top_slide",
+      "bar": "thin",
+      "sound": "whoosh_hit",
+      "entrance": "blur",
+      "texture": "grain_leak",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }

@@ -1,0 +1,71 @@
+{
+  "title": "Pul yashirin odat: bitta yozuv bilan farq",
+  "hook": "PULNI TOXTATING",
+  "thumbnail_text": "YASHIRIN ODAT",
+  "scenes": [
+    {
+      "text": "Siz hali pul to'play olmaysizmi? Bosh sabab shu. Bitta kichik qadam.",
+      "keywords": "man checking watch wrist"
+    },
+    {
+      "text": "Har kuni bir xarajatni yozing. Faqat bittasini tanlang.",
+      "keywords": "hand writing notebook cafe"
+    },
+    {
+      "text": "Bu odat ko'zdan qochgan xarajatlarni ko'rsatadi. Siz uni his qilmaysiz.",
+      "keywords": "shallow water stone skipping"
+    },
+    {
+      "text": "Haftada yig'ilib, ularni o'qish. So'zma so'z emas, tendensiya izlang.",
+      "keywords": "woman reading phone dark room"
+    },
+    {
+      "text": "Narx oshayotgan sohani aniqlash. Bu sizni vaziyatga chiqaradi.",
+      "keywords": "city traffic lights night"
+    },
+    {
+      "text": "Hammasini nazorat qilish shart emas. Faqat eng katta to'siqni olish kifoya.",
+      "keywords": "person walking bridge fog"
+    },
+    {
+      "text": "Har oy ikki baravar nazorat qiling. Intizom harakatsizlikdan yaxshi.",
+      "keywords": "sunrise calm ocean wave"
+    },
+    {
+      "text": "Kichik qadamlar katta jamg'arma yaratadi. Bugun dastak bering.",
+      "keywords": "hands holding transparent coin glass"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: tahlil qilish yoki kutish? Izohda bitta so'z yozing.",
+      "keywords": "man looking out window rain"
+    }
+  ],
+  "description": "Har kuni bitta xarajadni yozish kulgili ko'rinishi mumkin. Lekin bu kichik odat pul oqimini oshiradi va tejamkorlikni o'rgatadi.\n\nManba: Umumiy maslahat: xarajatlarni kuzatish (spending tracking) amaliyoti",
+  "source": "Umumiy maslahat: xarajatlarni kuzatish (spending tracking) amaliyoti",
+  "tags": [
+    "pul tejash",
+    "moliya",
+    "odatlar",
+    "biznes",
+    "jamg'arma",
+    "xarajat nazorati",
+    "personal finance",
+    "money habits",
+    "saving tips",
+    "budgeting",
+    "discipline",
+    "mindset"
+  ],
+  "hashtags": [
+    "#pul",
+    "#tejamkorlik",
+    "#odat",
+    "#moliya",
+    "#biznes"
+  ],
+  "word_count": 86,
+  "verified_by": "omniroute/auto, mistral/ministral-14b-2512",
+  "genre": "pul bilan bog'liq foydali odat (tejash, xarajatni nazorat qilish, jamg'arma)",
+  "format": "KICHIK QADAM",
+  "model": "groq/qwen/qwen3.8-27b"
+}
