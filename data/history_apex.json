@@ -2596,6 +2596,27 @@
       "video_id": "4-ILZOLsKK4",
       "instagram_id": null,
       "words": 98
+    },
+    {
+      "date": "2026-12-28T12:42:35+00:00",
+      "title": "Deyl Karnegi tinglashni qanday o'rgatdi",
+      "genre": "sotuv va muzokara bo'yicha oddiy maslahat",
+      "format": "TARIXIY VOQEA",
+      "look": {
+        "grade": "natural",
+        "transition": "wipeup",
+        "caption": "center_pop",
+        "hook": "middle_zoom",
+        "bar": "top",
+        "sound": "whoosh",
+        "entrance": "punch",
+        "texture": "grain",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "pbsIHapEWI4",
+      "instagram_id": null,
+      "words": 86
     }
   ],
   "used_pexels_ids": [
@@ -3505,22 +3526,20 @@
     "pb26788",
     "pb3612",
     "pb42701",
-    "pb62524"
+    "pb62524",
+    "pb130209",
+    "pb137258",
+    "pb15604",
+    "pb198887",
+    "pb286644",
+    "pb322472",
+    "pb39802",
+    "pb41820",
+    "pb46285",
+    "pb84007"
   ],
-  "genre_index": 1,
+  "genre_index": 2,
   "looks": [
-    {
-      "grade": "natural",
-      "transition": "smoothleft",
-      "caption": "upper_bounce",
-      "hook": "top_slide",
-      "bar": "thin",
-      "sound": "whoosh_riser",
-      "entrance": "punch",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "film",
       "transition": "dissolve",
@@ -3988,6 +4007,18 @@
       "texture": "grain_leak",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "natural",
+      "transition": "wipeup",
+      "caption": "center_pop",
+      "hook": "middle_zoom",
+      "bar": "top",
+      "sound": "whoosh",
+      "entrance": "punch",
+      "texture": "grain",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }

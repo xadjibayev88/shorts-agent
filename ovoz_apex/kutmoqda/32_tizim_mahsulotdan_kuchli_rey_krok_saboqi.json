@@ -1,0 +1,79 @@
+{
+  "title": "Tizim mahsulotdan kuchli: Rey Krok saboqi",
+  "hook": "TIZIM MUHIM",
+  "thumbnail_text": "BARQAROR NATIJA",
+  "scenes": [
+    {
+      "text": "Nega bitta mahsulot emas, tizim muhim?",
+      "keywords": "city skyline sunrise drone"
+    },
+    {
+      "text": "Ko'p odam biznesni bitta buyum deb o'ylaydi.",
+      "keywords": "man walking office corridor"
+    },
+    {
+      "text": "Mahsulot yaxshi bo'lsa, o'zi sotiladi, deb kutadi.",
+      "keywords": "shop owner arranging shelves"
+    },
+    {
+      "text": "Bu xato. Bozor mahsulotni emas, barqaror natijani sotib oladi.",
+      "keywords": "market crowd fast motion"
+    },
+    {
+      "text": "Mijoz har safar bir xil sifat kutsa, qaytib keladi.",
+      "keywords": "customer returning shop smile"
+    },
+    {
+      "text": "Bir ming to'qqiz yuz ellik to'rt yilda Rey Krok San-Bernardinodagi McDonald'sga bordi.",
+      "keywords": "vintage diner neon night"
+    },
+    {
+      "text": "U mahsulotdan ko'ra tizimni ko'rdi: tezlik, tozalik, bir xil ta'm.",
+      "keywords": "chef cooking fast kitchen"
+    },
+    {
+      "text": "Bir ming to'qqiz yuz ellik besh yilda Des-Pleynsda birinchi shoxobchasini ochdi. Keyin bu tizim butun mamlakatga tarqaldi.",
+      "keywords": "storefront opening morning"
+    },
+    {
+      "text": "Natija: bir xil sifat har shaharda takrorlandi, savdo o'sdi.",
+      "keywords": "busy lunch counter service"
+    },
+    {
+      "text": "Bugun bitta qadam qiling: ishingizdagi bitta takrorlanadigan jarayonni uch qator qilib yozing. Ertaga uni aynan takrorlang.",
+      "keywords": "hands writing notebook desk"
+    },
+    {
+      "text": "Siz nima tanlaysiz: mahsulot yoki tizim? Izohda bitta so'z yozing.",
+      "keywords": "two paths choice silhouette"
+    }
+  ],
+  "description": "Ko'p odam yaxshi mahsulot o'zi sotadi deb kutadi. Rey Krok McDonald'sda mahsulot emas, barqaror tizimni ko'rdi. Bugun bitta takrorlanadigan jarayonni uch qatorga yozib, ertaga aynan takrorlang.\n\nManba: Ray Kroc, Grinding It Out: The Making of McDonald's avtobiografiyasi; McDonald's rasmiy tarixi",
+  "source": "Ray Kroc, Grinding It Out: The Making of McDonald's avtobiografiyasi; McDonald's rasmiy tarixi",
+  "tags": [
+    "Ray Kroc",
+    "McDonald's tarixi",
+    "tadbirkorlik saboqi",
+    "biznes tizimi",
+    "xato va saboq",
+    "intizom",
+    "muvaffaqiyat",
+    "entrepreneur lesson",
+    "business system",
+    "fast food history",
+    "motivation Uzbekistan",
+    "shorts"
+  ],
+  "hashtags": [
+    "#tadbirkorlik",
+    "#xatovasaboq",
+    "#biznes",
+    "#motivatsiya",
+    "#shorts"
+  ],
+  "word_count": 114,
+  "verified_by": "groq/openai/gpt-oss-120b, mistral/ministral-14b-2512",
+  "genre": "mashhur tadbirkorning haqiqiy hayotidan bitta saboq",
+  "format": "XATO VA SABOQ",
+  "model": "omniroute/auto"
+}
