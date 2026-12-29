@@ -1473,6 +1473,27 @@
       "video_id": "wFu2U1v-zXE",
       "instagram_id": null,
       "words": 50
+    },
+    {
+      "date": "2026-12-29T13:14:16+00:00",
+      "title": "Okean kvahogi 500 yildan ortiq yashaydi",
+      "genre": "hayvonlar rekordlari: eng tez, eng katta, eng uzoq yashaydigan",
+      "format": "UCH BOSQICH",
+      "look": {
+        "grade": "moody",
+        "transition": "wipeup",
+        "caption": "center_shadow",
+        "hook": "top_slide",
+        "bar": "thin",
+        "sound": "whoosh",
+        "entrance": "blur",
+        "texture": "grain",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "19XAC97cafo",
+      "instagram_id": null,
+      "words": 27
     }
   ],
   "used_pexels_ids": [
@@ -1950,22 +1971,13 @@
     "pb149478",
     "pb1643",
     "pb197483",
-    "pb247208"
+    "pb247208",
+    "pb153849",
+    "pb273312",
+    "pb33194"
   ],
-  "genre_index": 5,
+  "genre_index": 6,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "hblur",
-      "caption": "center_pop",
-      "hook": "white_box",
-      "bar": "thin",
-      "sound": "whoosh",
-      "entrance": "punch",
-      "texture": "leak",
-      "emphasis": "spring",
-      "ending": "none"
-    },
     {
       "grade": "cool",
       "transition": "zoomin",
@@ -2433,6 +2445,18 @@
       "texture": "grain_leak",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "moody",
+      "transition": "wipeup",
+      "caption": "center_shadow",
+      "hook": "top_slide",
+      "bar": "thin",
+      "sound": "whoosh",
+      "entrance": "blur",
+      "texture": "grain",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
