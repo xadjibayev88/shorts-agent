@@ -1,0 +1,77 @@
+{
+  "title": "Kechqurun besh daqiqa: ertalabki tanlovni kamaytir",
+  "hook": "BESH DAQIQA",
+  "thumbnail_text": "KIYIM VA REJA",
+  "scenes": [
+    {
+      "text": "Ertalab nima uchun tanlashga vaqt ketadi?",
+      "keywords": "man waking alarm sunrise"
+    },
+    {
+      "text": "Kiyim, telefon va bitta vazifa tayyor bo'lsa, ertalab tanlash shart emas.",
+      "keywords": "clothes chair night lamp"
+    },
+    {
+      "text": "Jeyms Klir «Atom odatlar» kitobida muhitni soddalashtirishni tavsiya qiladi. Kitobda muhit muhim omil sifatida ko'rsatiladi.",
+      "keywords": "book pages desk lamp"
+    },
+    {
+      "text": "Bugun kechqurun besh daqiqa ajrating. Faqat shu qadamni sinab ko'ring.",
+      "keywords": "woman timer kitchen night"
+    },
+    {
+      "text": "Kiyimni karavot yoniga qo'ying.",
+      "keywords": "hands folding shirt bed"
+    },
+    {
+      "text": "Telefonni boshqa xonaga qo'ying.",
+      "keywords": "phone shelf hallway night"
+    },
+    {
+      "text": "Bir stakan suv va bitta aniq ish nomini yozib qo'ying.",
+      "keywords": "water glass notebook writing"
+    },
+    {
+      "text": "Ertalab tayyor narsa ko'z oldingizda bo'ladi.",
+      "keywords": "man walking corridor sunrise"
+    },
+    {
+      "text": "Shuning uchun tanlash shart bo'lmaydi.",
+      "keywords": "runner tying shoes sunrise"
+    },
+    {
+      "text": "Bu kichik qadam kunni soddalashtiradi.",
+      "keywords": "city skyline sunrise drone"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: ertalab izlash yoki kechqurun tayyorlash? Izohda bitta so'z yozing.",
+      "keywords": "commuter walking city morning"
+    }
+  ],
+  "description": "Kechqurun besh daqiqa ajratib, kiyim, telefon va bitta vazifani tayyorlab qo'ying. Ertalab tanlash shart bo'lmaydi. Bu kichik qadam kunni soddalashtiradi.\n\nManba: Umumiy maslahat; muhitni soddalashtirish tamoyili Jeyms Klirning «Atom odatlar» kitobida tasvirlangan.",
+  "source": "Umumiy maslahat; muhitni soddalashtirish tamoyili Jeyms Klirning «Atom odatlar» kitobida tasvirlangan.",
+  "tags": [
+    "erta turish",
+    "intizom",
+    "odat",
+    "vaqtni boshqarish",
+    "kechki tayyorgarlik",
+    "morning routine",
+    "discipline",
+    "habits",
+    "productivity",
+    "self improvement"
+  ],
+  "hashtags": [
+    "#ertaturish",
+    "#intizom",
+    "#odat",
+    "#vaqtni_boshqarish",
+    "#motivatsiya"
+  ],
+  "word_count": 89,
+  "verified_by": "groq/openai/gpt-oss-120b, ovh/Meta-Llama-3_3-70B-Instruct",
+  "genre": "intizom va erta turish haqida amaliy maslahat",
+  "format": "KICHIK QADAM",
+  "model": "omniroute/auto"
+}

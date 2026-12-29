@@ -2617,6 +2617,27 @@
       "video_id": "pbsIHapEWI4",
       "instagram_id": null,
       "words": 86
+    },
+    {
+      "date": "2026-12-29T11:52:23+00:00",
+      "title": "Yigirma uch daqiqa: bildirishnoma diqqatni buzadi",
+      "genre": "diqqatni jamlash va telefon qaramligidan qutulish",
+      "format": "BITTA RAQAM",
+      "look": {
+        "grade": "vivid",
+        "transition": "fade",
+        "caption": "low_slide",
+        "hook": "black_box",
+        "bar": "thin",
+        "sound": "whoosh_riser",
+        "entrance": "blur",
+        "texture": "breathe",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "kbA-45L39-A",
+      "instagram_id": null,
+      "words": 89
     }
   ],
   "used_pexels_ids": [
@@ -3536,22 +3557,23 @@
     "pb39802",
     "pb41820",
     "pb46285",
-    "pb84007"
+    "pb84007",
+    "pb1110",
+    "pb1112",
+    "pb133699",
+    "pb137186",
+    "pb148493",
+    "pb160702",
+    "pb161739",
+    "pb202277",
+    "pb258796",
+    "pb44510",
+    "pb46688",
+    "pb49808",
+    "pb62004"
   ],
-  "genre_index": 2,
+  "genre_index": 3,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "dissolve",
-      "caption": "center_shadow",
-      "hook": "middle_zoom",
-      "bar": "bottom",
-      "sound": "whoosh",
-      "entrance": "flash",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "warm",
       "transition": "circleopen",
@@ -4019,6 +4041,18 @@
       "texture": "grain",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "vivid",
+      "transition": "fade",
+      "caption": "low_slide",
+      "hook": "black_box",
+      "bar": "thin",
+      "sound": "whoosh_riser",
+      "entrance": "blur",
+      "texture": "breathe",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }
