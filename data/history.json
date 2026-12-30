@@ -1494,6 +1494,27 @@
       "video_id": "19XAC97cafo",
       "instagram_id": null,
       "words": 27
+    },
+    {
+      "date": "2026-12-30T12:31:52+00:00",
+      "title": "Algoritm so'zi qayerdan olingan? Kutilmagan javob",
+      "genre": "O'zbekiston tarixi va buyuk olimlari (Ibn Sino, Al-Xorazmiy, Ulug'bek, Beruniy) haqida aniq fakt",
+      "format": "AFSONA VA HAQIQAT",
+      "look": {
+        "grade": "teal_orange",
+        "transition": "cut",
+        "caption": "lower_fade",
+        "hook": "outline_big",
+        "bar": "top",
+        "sound": "whoosh_hit",
+        "entrance": "punch",
+        "texture": "breathe",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "VqoIvYDZ1_E",
+      "instagram_id": null,
+      "words": 36
     }
   ],
   "used_pexels_ids": [
@@ -1974,22 +1995,15 @@
     "pb247208",
     "pb153849",
     "pb273312",
-    "pb33194"
+    "pb33194",
+    "pb107189",
+    "pb10822",
+    "pb128424",
+    "pb4733",
+    "pb4878"
   ],
-  "genre_index": 6,
+  "genre_index": 7,
   "looks": [
-    {
-      "grade": "cool",
-      "transition": "zoomin",
-      "caption": "center_pop",
-      "hook": "middle_zoom",
-      "bar": "none",
-      "sound": "whoosh_hit",
-      "entrance": "blur",
-      "texture": "grain_leak",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
     {
       "grade": "moody",
       "transition": "fadeblack",
@@ -2457,6 +2471,18 @@
       "texture": "grain",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "teal_orange",
+      "transition": "cut",
+      "caption": "lower_fade",
+      "hook": "outline_big",
+      "bar": "top",
+      "sound": "whoosh_hit",
+      "entrance": "punch",
+      "texture": "breathe",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
