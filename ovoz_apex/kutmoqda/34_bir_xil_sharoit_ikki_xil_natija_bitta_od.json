@@ -1,0 +1,77 @@
+{
+  "title": "Bir xil sharoit, ikki xil natija: bitta odat",
+  "hook": "IKKI XIL HAMYON",
+  "thumbnail_text": "AJRAT YOKI ARALASHTIR",
+  "scenes": [
+    {
+      "text": "Bir xil sharoit nega ikki xil natija beradi?",
+      "keywords": "city skyline sunrise drone"
+    },
+    {
+      "text": "Bir xil sharoitdagi ikki tadbirkorni olaylik.",
+      "keywords": "small workshop craftsman working"
+    },
+    {
+      "text": "Biri har kuni tushumni shaxsiy hamyoniga aralashtirdi.",
+      "keywords": "hands counting cash counter"
+    },
+    {
+      "text": "Ikkinchisi biznes pulini alohida saqlab, o'ziga belgilangan maosh berdi.",
+      "keywords": "hands sorting banknotes envelope"
+    },
+    {
+      "text": "Bu odat muhim, chunki aralashgan pulda foyda ko'rinmaydi.",
+      "keywords": "shop owner checking receipts"
+    },
+    {
+      "text": "Masalan, pul qutisi bitta, lekin uy xarajati ham o'sha yerdan ketadi.",
+      "keywords": "family bills kitchen table"
+    },
+    {
+      "text": "Natijada qaysi mahsulot foyda berayotganini bilish qiyinlashadi.",
+      "keywords": "stressed businessman paperwork night"
+    },
+    {
+      "text": "Ikkinchi do'st esa har oy qancha ishlaganini aniq ko'radi.",
+      "keywords": "woman bookkeeping laptop cafe"
+    },
+    {
+      "text": "Bugun bitta qadam qiling: biznes va shaxsiy pul uchun alohida konvert oching.",
+      "keywords": "hands opening envelopes desk"
+    },
+    {
+      "text": "Har kuni kun oxirida pul qutisini bir daqiqa sanab yozib qo'ying.",
+      "keywords": "shop owner closing register"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: aralashtirish yoki ajratish? Izohda bitta so'z yozing.",
+      "keywords": "entrepreneur looking city window"
+    }
+  ],
+  "description": "Bir xil sharoitda boshlagan ikki tadbirkorning farqi bitta odatda bo'lishi mumkin. Biznes va shaxsiy pulni aralashtirmaslik foydani ko'rishga yordam beradi. Bugun alohida konvert ochib, kun oxiri hisobni yozib qo'ying.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "biznes",
+    "tadbirkorlik",
+    "biznes boshlash",
+    "pul boshqaruvi",
+    "odat",
+    "intizom",
+    "small business",
+    "business tips",
+    "entrepreneur habits",
+    "shorts"
+  ],
+  "hashtags": [
+    "#biznes",
+    "#tadbirkorlik",
+    "#odat",
+    "#intizom",
+    "#motivatsiya"
+  ],
+  "word_count": 99,
+  "verified_by": "groq/qwen/qwen3.8-27b, ovh/Meta-Llama-3_3-70B-Instruct",
+  "genre": "biznes boshlashdagi keng tarqalgan xato va undan qochish",
+  "format": "IKKI ODAM",
+  "model": "omniroute/auto"
+}
