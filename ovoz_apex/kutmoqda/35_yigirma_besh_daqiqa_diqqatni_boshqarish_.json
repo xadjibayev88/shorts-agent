@@ -1,0 +1,87 @@
+{
+  "title": "Yigirma besh daqiqa: diqqatni boshqarish usuli",
+  "hook": "YIGIRMA BESH DAQIQA",
+  "thumbnail_text": "BIR VAZIFA",
+  "scenes": [
+    {
+      "text": "Yigirma besh daqiqa bir kunning eng katta kuchimi?",
+      "keywords": "young man running sunrise"
+    },
+    {
+      "text": "Bu mashhur diqqat usulining asosiy o'lchovi.",
+      "keywords": "woman working laptop cafe"
+    },
+    {
+      "text": "Uni yigirmanchi asrning saksoninchi yillarida Franchesko Chirillo ishlab chiqqan.",
+      "keywords": "hands writing notebook closeup"
+    },
+    {
+      "text": "U talaba bo'lganda o'qishga diqqatini qaytarish uchun taymerdan foydalangan.",
+      "keywords": "student studying library desk"
+    },
+    {
+      "text": "Usulning mantiqi oddiy: bir vaqtda faqat bitta aniq ish.",
+      "keywords": "focused man office window"
+    },
+    {
+      "text": "Yigirma besh daqiqa davomida chalg'itadigan narsalarni chetga surasiz.",
+      "keywords": "closeup hand pressing timer"
+    },
+    {
+      "text": "Keyin besh daqiqa dam olasiz.",
+      "keywords": "person stretching office break"
+    },
+    {
+      "text": "Nega bu muhim? Noaniq vazifa boshlashni qiyinlashtiradi.",
+      "keywords": "mountain summit hiker clouds"
+    },
+    {
+      "text": "Aniq muddat esa boshlashni osonlashtiradi.",
+      "keywords": "city skyline night drone"
+    },
+    {
+      "text": "Bugun eng muhim ishingizni tanlab, taymerni yigirma besh daqiqaga qo'ying.",
+      "keywords": "businessman planning calendar desk"
+    },
+    {
+      "text": "Shu vaqt ichida faqat shu ish bilan shug'ullaning.",
+      "keywords": "woman writing whiteboard office"
+    },
+    {
+      "text": "Birinchi qadam kichik bo'lsa ham, boshlash osonlashadi.",
+      "keywords": "cyclist riding bridge fast"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: uzun reja yoki bitta taymer? Izohda bitta so'z yozing.",
+      "keywords": "man looking horizon rooftop"
+    }
+  ],
+  "description": "Bir vaqtda faqat bitta aniq ishga yigirma besh daqiqa ajrating. Bu oddiy taymer usuli diqqatni qaytarishga yordam beradi. Bugun eng muhim ishingizdan boshlang.\n\nManba: Franchesko Chirillo tomonidan saksoninchi yillarda ishlab chiqilgan Pomodoro texnikasi",
+  "source": "Franchesko Chirillo tomonidan saksoninchi yillarda ishlab chiqilgan Pomodoro texnikasi",
+  "tags": [
+    "vaqtni boshqarish",
+    "diqqat",
+    "pomodoro",
+    "taymer",
+    "samaradorlik",
+    "odat",
+    "kun tartibi",
+    "time management",
+    "focus",
+    "productivity",
+    "self discipline",
+    "25 minutes"
+  ],
+  "hashtags": [
+    "#vaqt",
+    "#diqqat",
+    "#taymer",
+    "#samaradorlik",
+    "#odat"
+  ],
+  "word_count": 104,
+  "verified_by": "groq/openai/gpt-oss-120b, ovh/Mistral-Small-3.2-24B-Instruct-2506",
+  "genre": "vaqtni boshqarish usuli (masalan, Pareto qoidasi yoki Eyzenxauer matritsasi)",
+  "format": "BITTA RAQAM",
+  "model": "omniroute/auto"
+}

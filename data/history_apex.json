@@ -2659,6 +2659,27 @@
       "video_id": "ULhfLsu5ofE",
       "instagram_id": null,
       "words": 86
+    },
+    {
+      "date": "2026-12-31T11:47:26+00:00",
+      "title": "Tizim mahsulotdan kuchli: Rey Krok saboqi",
+      "genre": "mashhur tadbirkorning haqiqiy hayotidan bitta saboq",
+      "format": "XATO VA SABOQ",
+      "look": {
+        "grade": "teal_orange",
+        "transition": "smoothleft",
+        "caption": "center_shadow",
+        "hook": "middle_zoom",
+        "bar": "top",
+        "sound": "whoosh_hit",
+        "entrance": "punch",
+        "texture": "grain",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "PjwdCEr_Pbk",
+      "instagram_id": null,
+      "words": 114
     }
   ],
   "used_pexels_ids": [
@@ -3600,22 +3621,21 @@
     "pb286272",
     "pb3974",
     "pb64980",
-    "pb78640"
+    "pb78640",
+    "pb1192",
+    "pb136273",
+    "pb1735",
+    "pb185329",
+    "pb19498",
+    "pb31960",
+    "pb320747",
+    "pb33256",
+    "pb51803",
+    "pb85433",
+    "pb98824"
   ],
-  "genre_index": 4,
+  "genre_index": 5,
   "looks": [
-    {
-      "grade": "teal_orange",
-      "transition": "fade",
-      "caption": "center_pop",
-      "hook": "white_box",
-      "bar": "thin",
-      "sound": "whoosh_riser",
-      "entrance": "flash",
-      "texture": "grain_leak",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "natural",
       "transition": "cut",
@@ -4083,6 +4103,18 @@
       "texture": "grain_leak",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "teal_orange",
+      "transition": "smoothleft",
+      "caption": "center_shadow",
+      "hook": "middle_zoom",
+      "bar": "top",
+      "sound": "whoosh_hit",
+      "entrance": "punch",
+      "texture": "grain",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }
