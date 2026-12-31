@@ -1515,6 +1515,27 @@
       "video_id": "VqoIvYDZ1_E",
       "instagram_id": null,
       "words": 36
+    },
+    {
+      "date": "2026-12-31T12:50:43+00:00",
+      "title": "Marsdagi Olympus Mons yigirma ikki kilometr baland",
+      "genre": "koinot, sayyoralar va yulduzlar haqida hayratlanarli fakt",
+      "format": "KUTILMAGAN BURILISH",
+      "look": {
+        "grade": "warm",
+        "transition": "dissolve",
+        "caption": "center_pop",
+        "hook": "black_box",
+        "bar": "none",
+        "sound": "hit",
+        "entrance": "blur",
+        "texture": "grain_leak",
+        "emphasis": "spring",
+        "ending": "none"
+      },
+      "video_id": "4stJ6UTpF-k",
+      "instagram_id": null,
+      "words": 29
     }
   ],
   "used_pexels_ids": [
@@ -2000,22 +2021,13 @@
     "pb10822",
     "pb128424",
     "pb4733",
-    "pb4878"
+    "pb4878",
+    "pb152174",
+    "pb2116",
+    "pb47663"
   ],
-  "genre_index": 7,
+  "genre_index": 8,
   "looks": [
-    {
-      "grade": "moody",
-      "transition": "fadeblack",
-      "caption": "low_slide",
-      "hook": "top_slide",
-      "bar": "bottom",
-      "sound": "hit",
-      "entrance": "punch",
-      "texture": "grain",
-      "emphasis": "spring",
-      "ending": "none"
-    },
     {
       "grade": "warm",
       "transition": "dissolve",
@@ -2483,6 +2495,18 @@
       "texture": "breathe",
       "emphasis": "pop",
       "ending": "zoom"
+    },
+    {
+      "grade": "warm",
+      "transition": "dissolve",
+      "caption": "center_pop",
+      "hook": "black_box",
+      "bar": "none",
+      "sound": "hit",
+      "entrance": "blur",
+      "texture": "grain_leak",
+      "emphasis": "spring",
+      "ending": "none"
     }
   ]
 }
