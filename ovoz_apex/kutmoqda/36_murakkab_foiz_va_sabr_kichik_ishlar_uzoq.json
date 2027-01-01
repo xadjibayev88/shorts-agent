@@ -1,0 +1,72 @@
+{
+  "title": "Murakkab foiz va sabr: kichik ishlar uzoq vaqtda kuchayadi",
+  "hook": "NATIYA HALI YO'Q",
+  "thumbnail_text": "NATIYA SEZILARLI",
+  "scenes": [
+    {
+      "text": "Kichik qadamlar uzoq vaqtda nima qiladi?",
+      "keywords": "man walking sunrise"
+    },
+    {
+      "text": "Ko'p odamlar bir kunda natija chiqishi kerakdek kutadi.",
+      "keywords": "person writing notebook"
+    },
+    {
+      "text": "Murakkab foizda o'sish o'z-o'zini qo'shadi; shu sababli uzoq vaqt muhim.",
+      "keywords": "hands planning calendar"
+    },
+    {
+      "text": "Qisqa muddatda bu ko'rinmasligi normal, chunki kichik qo'shimchalar yig'indada kuchayadi.",
+      "keywords": "student reading library"
+    },
+    {
+      "text": "Xato tez natija kutish; to'g'ri yo'l kichik ishni uzoq muddat takrorlash.",
+      "keywords": "runner city bridge"
+    },
+    {
+      "text": "Masalan, har kuni bitta sahifa o'qish kichik bo'lsa-da, ustda boradi.",
+      "keywords": "worker laptop focus"
+    },
+    {
+      "text": "Bu odat bir kunda katta natija bermaydi, lekin o'z ichida barqarorlik qo'shadi.",
+      "keywords": "hiker mountain trail"
+    },
+    {
+      "text": "Siz ham shu yo'lni tanlansa, natija hali ko'rinmasa ham to'xtamang.",
+      "keywords": "team meeting office"
+    },
+    {
+      "text": "Bugun bitta kichik qadamni belgilang, ertangi kuchini uni bajarishga qoldiring.",
+      "keywords": "person crossing street"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: tejash yoki ishlash, izohda bitta so'z yozing?",
+      "keywords": "forest path footsteps"
+    }
+  ],
+  "description": "Murakkab foizning sezilarli natijasi o'zdan chiqishini kuzatish uchun sabr kerak. Ko'pchilik tez natija kutib, kichik takrorlarni e'tibordan chetga qo'yadi. Bugun bitta kichik qadamni tanlang va uzoq muddatga ushlasak, natija izchil ravishda paydo bo'ladi.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "murakkab foiz",
+    "sabr",
+    "davom etish",
+    "kichik qadam",
+    "odat",
+    "murakkab foiz nima",
+    "patience",
+    "compound interest",
+    "small steps",
+    "discipline"
+  ],
+  "hashtags": [
+    "#sabr",
+    "#murakkabfoiz",
+    "#kichikqadam",
+    "#odat"
+  ],
+  "word_count": 100,
+  "verified_by": "groq/openai/gpt-oss-120b, mistral/ministral-14b-2512",
+  "genre": "murakkab foiz va sabr kuchi oddiy misolda",
+  "format": "XATO VA SABOQ",
+  "model": "omniroute/auto"
+}

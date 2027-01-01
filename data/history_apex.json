@@ -2680,6 +2680,27 @@
       "video_id": "PjwdCEr_Pbk",
       "instagram_id": null,
       "words": 114
+    },
+    {
+      "date": "2027-01-01T12:02:13+00:00",
+      "title": "Kechqurun besh daqiqa: ertalabki tanlovni kamaytir",
+      "genre": "intizom va erta turish haqida amaliy maslahat",
+      "format": "KICHIK QADAM",
+      "look": {
+        "grade": "moody",
+        "transition": "fadeblack",
+        "caption": "middle_rise",
+        "hook": "black_box",
+        "bar": "bottom",
+        "sound": "whoosh",
+        "entrance": "flash",
+        "texture": "grain",
+        "emphasis": "spring",
+        "ending": "zoom"
+      },
+      "video_id": "CVx6iBDHZE0",
+      "instagram_id": null,
+      "words": 89
     }
   ],
   "used_pexels_ids": [
@@ -3632,22 +3653,21 @@
     "pb33256",
     "pb51803",
     "pb85433",
-    "pb98824"
+    "pb98824",
+    "pb110238",
+    "pb144013",
+    "pb148",
+    "pb205216",
+    "pb209665",
+    "pb220338",
+    "pb223581",
+    "pb250395",
+    "pb320748",
+    "pb59291",
+    "pb90453"
   ],
-  "genre_index": 5,
+  "genre_index": 6,
   "looks": [
-    {
-      "grade": "natural",
-      "transition": "cut",
-      "caption": "middle_rise",
-      "hook": "top_slide",
-      "bar": "top",
-      "sound": "whoosh",
-      "entrance": "blur",
-      "texture": "breathe",
-      "emphasis": "spring",
-      "ending": "zoom"
-    },
     {
       "grade": "film",
       "transition": "smoothleft",
@@ -4115,6 +4135,18 @@
       "texture": "grain",
       "emphasis": "pop",
       "ending": "none"
+    },
+    {
+      "grade": "moody",
+      "transition": "fadeblack",
+      "caption": "middle_rise",
+      "hook": "black_box",
+      "bar": "bottom",
+      "sound": "whoosh",
+      "entrance": "flash",
+      "texture": "grain",
+      "emphasis": "spring",
+      "ending": "zoom"
     }
   ]
 }
