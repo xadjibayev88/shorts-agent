@@ -29,10 +29,13 @@ CAPTIONS = {
     "upper_bounce": {"y": 820,  "size": 100, "anim": "bounce", "active": "none"},
     "low_slide":    {"y": 1420, "size": 84,  "anim": "slide", "active": "scale"},
     "center_shadow": {"y": 1100, "size": 94, "anim": "fade",  "active": "underline"},
+    # egasi 2027-01-01: yozuv xiradan tiniqlashadi (status-videos/docs/motion-vexio-usullari.md)
+    "center_focus": {"y": 1120, "size": 94,  "anim": "focus", "active": "scale"},
+    "lower_focus":  {"y": 1300, "size": 88,  "anim": "focus", "active": "none"},
 }
 
 # Hook (ekran tepasidagi yozuv)
-HOOKS = ["white_box", "black_box", "outline_big", "middle_zoom", "top_slide"]
+HOOKS = ["white_box", "black_box", "outline_big", "middle_zoom", "top_slide", "focus_big"]
 
 # Progress bar: (joy, qalinlik) yoki None
 BARS = {"bottom": ("bottom", 14), "top": ("top", 10), "thin": ("bottom", 6), "none": None}
@@ -66,7 +69,7 @@ def pick_look(history: dict, rng: random.Random | None = None) -> dict:
         pool = [o for o in options if o not in recent] or options
         look[axis] = rng.choice(pool)
     # O'rtadagi katta hook yuqoridagi subtitr bilan ustma-ust tushmasin
-    if look["hook"] == "middle_zoom" and CAPTIONS[look["caption"]]["y"] < 1000:
+    if look["hook"] in ("middle_zoom", "focus_big") and CAPTIONS[look["caption"]]["y"] < 1000:
         look["caption"] = rng.choice([c for c, v in CAPTIONS.items() if v["y"] >= 1000])
     return fix_look(look, rng)
 

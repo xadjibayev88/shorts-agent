@@ -89,7 +89,7 @@ def _groups(words: list[dict], per_line: int) -> list[list[dict]]:
 
 
 # Hook uslublari: (ASS style qatori, matn oldidagi teglar). {x} {top} — joy.
-HOOK_BASE = {"black_box": 92, "outline_big": 96, "middle_zoom": 110, "top_slide": 92, "white_box": 92}
+HOOK_BASE = {"black_box": 92, "outline_big": 96, "middle_zoom": 110, "top_slide": 92, "white_box": 92, "focus_big": 108}
 HOOK_MIN = 54
 CHAR_W = 0.72           # qalin katta harf o'rtacha kengligi / shrift o'lchami (taxmin)
 LINE_LIMIT_PX = 940     # subtitr qatori shu kenglikdan oshmasin
@@ -124,6 +124,9 @@ def _hook_style(kind: str, font: str, size: int = 92) -> tuple[str, str]:
     if kind == "middle_zoom":
         return (f"Style: Hook,{font},{size},&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,9,4,5,70,70,0,1",
                 "\\pos({x},560)\\fad(80,220)\\fscx55\\fscy55\\t(0,220,\\fscx100\\fscy100)")
+    if kind == "focus_big":  # xira va katta holatdan tiniqlashadi, xiralashib ketadi
+        return (f"Style: Hook,{font},{size},&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,8,4,5,70,70,0,1",
+                "\\pos({x},560)\\fad(60,240)\\bord0\\blur24\\fscx114\\fscy114\\t(0,360,0.6,\\blur0\\fscx100\\fscy100)\\t(330,420,\\bord8)")
     if kind == "top_slide":
         return (f"Style: Hook,{font},{size},&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,1,0,3,18,0,8,80,80,260,1",
                 "\\move({x},120,{x},{top},0,200)\\fad(0,200)")
@@ -132,13 +135,14 @@ def _hook_style(kind: str, font: str, size: int = 92) -> tuple[str, str]:
             "\\fad(120,200)\\fscx85\\fscy85\\t(0,140,\\fscx100\\fscy100)")
 
 
-def _enter(anim: str, x: int, y: int) -> str:
+def _enter(anim: str, x: int, y: int, bord: int = 6) -> str:
     """Yangi qator paydo bo'lish animatsiyasi (faqat qatorning 1-so'zida)."""
     return {
         "pop": f"\\pos({x},{y})\\fscx80\\fscy80\\t(0,90,\\fscx100\\fscy100)",
         "rise": f"\\move({x},{y + 45},{x},{y},0,130)\\fad(90,0)",
         "fade": f"\\pos({x},{y})\\fad(110,0)",
         "bounce": f"\\pos({x},{y})\\fscx122\\fscy122\\t(0,80,\\fscx94\\fscy94)\\t(80,160,\\fscx100\\fscy100)",
+        "focus": f"\\pos({x},{y})\\fad(70,0)\\bord0\\blur16\\fscx107\\fscy107\\t(0,190,0.6,\\blur0\\fscx100\\fscy100)\\t(170,230,\\bord{bord})",  # hoshiya bo'lsa libass harfni xiralashtirmaydi
         "slide": f"\\move({x - 70},{y},{x},{y},0,120)\\fad(80,0)",
     }.get(anim, f"\\pos({x},{y})")
 
@@ -202,7 +206,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     parts.append(f"{{\\u1}}{txt}{{\\u0}}")
                 else:
                     parts.append(txt)
-            tags = _enter(cap["anim"], x, y) if k == 0 else f"\\pos({x},{y})"
+            tags = _enter(cap["anim"], x, y, s['outline']) if k == 0 else f"\\pos({x},{y})"
             if has_pop:
                 # pop bor qatorning barcha hodisalarida bir xil: qayta o'ralmasin, sakramasin
                 tags += "\\q2"
