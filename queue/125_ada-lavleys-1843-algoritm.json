@@ -1,0 +1,50 @@
+{
+  "title": "Kompyuter hali yo'q edi, dastur esa yozilgan",
+  "hook": "1843-yilda hali qurilmagan mashina uchun algoritm chop etilgan.",
+  "thumbnail_text": "1843-YIL",
+  "scenes": [
+    {
+      "text": "1843-yilda hali qurilmagan mashina uchun algoritm chop etilgan.",
+      "keywords": "vintage mechanical gears",
+      "say": "1843-yilda hali qurilmagan mashina uchun algoritm chop etilgan."
+    },
+    {
+      "text": "Uni ingliz matematigi Ada Lavleys o'z izohlarida e'lon qilgan.",
+      "keywords": "old manuscript writing",
+      "say": "Uni ingliz matematigi Ada Lavleys o'z izohlarida e'lon qilgan."
+    },
+    {
+      "text": "Algoritm Charlz Bebbijning Analitik mashinasi uchun mo'ljallangan edi.",
+      "keywords": "brass machine gears",
+      "say": "Algoritm Charlz Bebbijning Analitik mashinasi uchun mo'ljallangan edi."
+    },
+    {
+      "text": "Mashina qurilmay qoldi, lekin bu ish ko'pincha birinchi kompyuter dasturi deb ataladi.",
+      "keywords": "computer code screen",
+      "say": "Mashina qurilmay qoldi, lekin bu ish ko'pincha birinchi kompyuter dasturi deb ataladi."
+    }
+  ],
+  "description": "1843-yilda hali qurilmagan mashina uchun algoritm chop etilgan. Uni ingliz matematigi Ada Lavleys o'z izohlarida e'lon qilgan. Algoritm Charlz Bebbijning Analitik mashinasi uchun mo'ljallangan edi. Mashina qurilmay qoldi, lekin bu ish ko'pincha birinchi kompyuter dasturi deb ataladi.\n\nDasturlashni o'rganishni xohlaysizmi? Izohda yozing.",
+  "source": "Fact-checked 2027-01-01 (search excerpts). Note G (1843): published algorithm for Bernoulli numbers for Babbage's never-built Analytical Engine; often called the first computer program, authorship partly disputed (Bromley, Swade), so worded 'often called'. https://en.wikipedia.org/wiki/Note_G ; https://www.cs.ox.ac.uk/people/alex.rogers/2020/01/20/bernoulli.html ; https://arxiv.org/pdf/2402.00749",
+  "tags": [
+    "Ada Lavleys",
+    "dasturlash",
+    "kompyuter tarixi",
+    "Charlz Bebbij",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#texnologiya",
+    "#uzbek"
+  ],
+  "names": {
+    "Ada Lavleys": "Ada Lovelace",
+    "Charlz Bebbij": "Charles Babbage",
+    "Analitik mashina": "Analytical Engine"
+  }
+}

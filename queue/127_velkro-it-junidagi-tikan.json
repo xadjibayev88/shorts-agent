@@ -1,0 +1,49 @@
+{
+  "title": "Yopishqoq tasma it junidan ilhomlanib yaratilgan",
+  "hook": "Kiyimdagi yopishqoq tasma g'oyasi it juniga yopishgan tikanlardan boshlangan.",
+  "thumbnail_text": "IT JUNI",
+  "scenes": [
+    {
+      "text": "Kiyimdagi yopishqoq tasma g'oyasi it juniga yopishgan tikanlardan boshlangan.",
+      "keywords": "dog running field",
+      "say": "Kiyimdagi yopishqoq tasma g'oyasi it juniga yopishgan tikanlardan boshlangan."
+    },
+    {
+      "text": "Shveytsariyalik muhandis Jorj de Mestral ovdan qaytib, tikanlarni mikroskopda ko'rdi.",
+      "keywords": "burdock burr macro",
+      "say": "Shveytsariyalik muhandis Jorj de Mestral ovdan qaytib, tikanlarni mikroskopda ko'rdi."
+    },
+    {
+      "text": "Ularning uchida yuzlab mayda ilgaklar bor edi.",
+      "keywords": "microscope closeup plant",
+      "say": "Ularning uchida yuzlab mayda ilgaklar bor edi."
+    },
+    {
+      "text": "U shu usulni takrorlab, ilgak va halqadan iborat Velcro tasmasini yaratdi.",
+      "keywords": "velcro close up",
+      "say": "U shu usulni takrorlab, ilgak va halqadan iborat Velcro tasmasini yaratdi."
+    }
+  ],
+  "description": "Kiyimdagi yopishqoq tasma g'oyasi it juniga yopishgan tikanlardan boshlangan. Shveytsariyalik muhandis Jorj de Mestral ovdan qaytib, tikanlarni mikroskopda ko'rdi. Ularning uchida yuzlab mayda ilgaklar bor edi. U shu usulni takrorlab, ilgak va halqadan iborat Velcro tasmasini yaratdi.\n\nUyingizda bunday tasma bormi? Izohda yozing.",
+  "source": "Fact-checked 2027-01-01 (search excerpts). George de Mestral, Swiss engineer, burdock burrs on his trousers and dog's fur after a hunting trip, hundreds of tiny hooks under the microscope, hook-and-loop fastener named Velcro (velours + crochet). Year of the walk (1941/1948) differs between sources, so omitted. https://lemelson.mit.edu/resources/george-de-mestral ; https://en.wikipedia.org/wiki/George_de_Mestral ; https://mcgill.ca/oss/article/under-microscope-velcro",
+  "tags": [
+    "Velcro",
+    "ixtirolar",
+    "Jorj de Mestral",
+    "tabiat",
+    "bilarmidingiz",
+    "qiziqarli faktlar",
+    "faktlar"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#bilarmidingiz",
+    "#qiziqarlifaktlar",
+    "#ixtiro",
+    "#uzbek"
+  ],
+  "names": {
+    "Jorj de Mestral": "George de Mestral",
+    "Velcro": "Velcro"
+  }
+}
