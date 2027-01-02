@@ -1,0 +1,68 @@
+{
+  "title": "Kitobni ko'p o'qish emas, bitta fikrni amalga oshirish",
+  "hook": "KO'P KITOB KAM AMALIYOT",
+  "thumbnail_text": "BITTA FIKR",
+  "scenes": [
+    {
+      "text": "Ko'p odamlar ko'p kitob o'qishni qiziqadi, ammo o'qishning maqsadi o'qish emas.",
+      "keywords": "person reading sunny window"
+    },
+    {
+      "text": "Bu xato o'qishni yig'imga aylantiradi: uchta kitob bir vaqtda, ammo bitta fikr amalda qolmaydi.",
+      "keywords": "woman stacking books light"
+    },
+    {
+      "text": "To'g'ri yo'l: bitta kitobni tanlab, undan bitta muhim fikrni yozing.",
+      "keywords": "man writing notebook sunlight"
+    },
+    {
+      "text": "Misol sifatida, kitobdan olingan fikr bo'lsa, u bugun kichik bir ishga qo'llang.",
+      "keywords": "hands writing warm light"
+    },
+    {
+      "text": "Masalan, tamoyilni eslab, kunlik ishda bitta kichik o'zgarishni amalga oshirish kifoya.",
+      "keywords": "person planning workspace sunlight"
+    },
+    {
+      "text": "Bugun uch daqiqa sinov qiling: kitobni yopib, yozilgan fikrga qaytamingiz.",
+      "keywords": "student reviewing page library"
+    },
+    {
+      "text": "Bu odat o'qishni faqat o'qishga emas, amalga oshirishga bog'laydi.",
+      "keywords": "businessman walking cafe morning"
+    },
+    {
+      "text": "Shunday qilinsa, kitob o'qish hayotda ishlatiladigan vosita bo'ladi.",
+      "keywords": "hiker climbing mountain sunrise"
+    },
+    {
+      "text": "Siz qaysi birini tanlaysiz: bitta kitobni bugun o'qish yoki uchta kitobni bir vaqtda, izohda bitta so'z yozing?",
+      "keywords": "person choosing shelf window"
+    }
+  ],
+  "description": "Kitob o'qishni ko'p kitob yig'ish emas, bitta fikrni amalga oshirishga bog'lash kerak. Bugun bitta kitobdan bitta fikrni yozib, u kichik ishga qo'llang.\n\nManba: Umumiy maslahat",
+  "source": "Umumiy maslahat",
+  "tags": [
+    "kitob o'qish",
+    "o'qish odatlari",
+    "maqsadli o'qish",
+    "kichik qadam",
+    "o'zgarish",
+    "productivity",
+    "learning",
+    "habit",
+    "uzbek",
+    "self improvement"
+  ],
+  "hashtags": [
+    "#kitob",
+    "#odatlar",
+    "#productivity",
+    "#learning"
+  ],
+  "word_count": 102,
+  "verified_by": "groq/openai/gpt-oss-120b, mistral/ministral-14b-2512",
+  "genre": "muvaffaqiyatli odamlarning kitob o'qish odati",
+  "format": "XATO VA SABOQ",
+  "model": "omniroute/auto"
+}

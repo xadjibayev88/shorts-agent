@@ -2701,6 +2701,27 @@
       "video_id": "CVx6iBDHZE0",
       "instagram_id": null,
       "words": 89
+    },
+    {
+      "date": "2027-01-02T11:00:58+00:00",
+      "title": "Bir xil sharoit, ikki xil natija: bitta odat",
+      "genre": "biznes boshlashdagi keng tarqalgan xato va undan qochish",
+      "format": "IKKI ODAM",
+      "look": {
+        "grade": "natural",
+        "transition": "hblur",
+        "caption": "low_slide",
+        "hook": "top_slide",
+        "bar": "thin",
+        "sound": "hit",
+        "entrance": "blur",
+        "texture": "leak",
+        "emphasis": "pop",
+        "ending": "none"
+      },
+      "video_id": "t1MjejichVw",
+      "instagram_id": null,
+      "words": 99
     }
   ],
   "used_pexels_ids": [
@@ -3664,22 +3685,21 @@
     "pb250395",
     "pb320748",
     "pb59291",
-    "pb90453"
+    "pb90453",
+    "pb1006",
+    "pb107243",
+    "pb109146",
+    "pb11610",
+    "pb166808",
+    "pb212632",
+    "pb28236",
+    "pb285663",
+    "pb36733",
+    "pb4730",
+    "pb87146"
   ],
-  "genre_index": 6,
+  "genre_index": 7,
   "looks": [
-    {
-      "grade": "film",
-      "transition": "smoothleft",
-      "caption": "center_shadow",
-      "hook": "black_box",
-      "bar": "bottom",
-      "sound": "hit",
-      "entrance": "flash",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "none"
-    },
     {
       "grade": "cool",
       "transition": "dissolve",
@@ -4147,6 +4167,18 @@
       "texture": "grain",
       "emphasis": "spring",
       "ending": "zoom"
+    },
+    {
+      "grade": "natural",
+      "transition": "hblur",
+      "caption": "low_slide",
+      "hook": "top_slide",
+      "bar": "thin",
+      "sound": "hit",
+      "entrance": "blur",
+      "texture": "leak",
+      "emphasis": "pop",
+      "ending": "none"
     }
   ]
 }
