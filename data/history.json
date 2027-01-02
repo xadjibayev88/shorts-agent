@@ -1536,6 +1536,27 @@
       "video_id": "4stJ6UTpF-k",
       "instagram_id": null,
       "words": 29
+    },
+    {
+      "date": "2027-01-02T11:52:37+00:00",
+      "title": "Tarixdagi eng qisqa urush 38 daqiqa davom etgan",
+      "genre": null,
+      "format": null,
+      "look": {
+        "grade": "cool",
+        "transition": "zoomin",
+        "caption": "lower_focus",
+        "hook": "top_slide",
+        "bar": "top",
+        "sound": "whoosh",
+        "entrance": "punch",
+        "texture": "leak",
+        "emphasis": "pop",
+        "ending": "zoom"
+      },
+      "video_id": "j64WYx-AT9Q",
+      "instagram_id": null,
+      "words": 43
     }
   ],
   "used_pexels_ids": [
@@ -2024,22 +2045,14 @@
     "pb4878",
     "pb152174",
     "pb2116",
-    "pb47663"
+    "pb47663",
+    "pb114145",
+    "pb163817",
+    "pb42891",
+    "pb61621"
   ],
   "genre_index": 8,
   "looks": [
-    {
-      "grade": "warm",
-      "transition": "dissolve",
-      "caption": "center_shadow",
-      "hook": "black_box",
-      "bar": "top",
-      "sound": "whoosh_riser",
-      "entrance": "blur",
-      "texture": "leak",
-      "emphasis": "pop",
-      "ending": "zoom"
-    },
     {
       "grade": "teal_orange",
       "transition": "smoothup",
@@ -2507,6 +2520,18 @@
       "texture": "grain_leak",
       "emphasis": "spring",
       "ending": "none"
+    },
+    {
+      "grade": "cool",
+      "transition": "zoomin",
+      "caption": "lower_focus",
+      "hook": "top_slide",
+      "bar": "top",
+      "sound": "whoosh",
+      "entrance": "punch",
+      "texture": "leak",
+      "emphasis": "pop",
+      "ending": "zoom"
     }
   ]
 }
